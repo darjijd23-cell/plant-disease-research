@@ -1,0 +1,14 @@
+{
+  "plant": "peach",
+  "model": "gpt-5.6-terra",
+  "protocol": "five labeled in-context reference images per class, one held-out query image per request; no weight fine-tuning",
+  "support_per_class": 5,
+  "support_images_total": 10,
+  "test_images_total": 167,
+  "test_images_by_class": {
+    "Peach___Bacterial_spot": 84,
+    "Peach___healthy": 83
+  },
+  "seed": 42,
+  "planned_api_calls": 167
+}

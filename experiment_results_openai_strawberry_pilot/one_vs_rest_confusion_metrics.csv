@@ -1,0 +1,2 @@
+target_class,target_disease,threshold,positive_images,negative_images,TP,TN,FP,FN,precision,recall,f1,specificity,accuracy
+Strawberry___Leaf_scorch,Leaf scorch,0.7,10,10,10,10,0,0,1.0,1.0,1.0,1.0,1.0

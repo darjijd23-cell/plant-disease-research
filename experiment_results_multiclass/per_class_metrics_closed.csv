@@ -1,0 +1,5 @@
+class,precision,recall,f1,support
+Grape___Black_rot,0.0,0.0,0.0,3
+Grape___Esca,0.0,0.0,0.0,8
+Grape___Leaf_blight,0.0,0.0,0.0,4
+Grape___healthy,1.0,0.5,0.6666666666666666,6

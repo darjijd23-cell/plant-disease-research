@@ -1,0 +1,16 @@
+{
+  "model": "OpenAI vision",
+  "threshold": 0.7,
+  "images_evaluated": 20,
+  "label_count": 4,
+  "labelwise_accuracy": 0.65,
+  "exact_match_accuracy": 0.2,
+  "hamming_loss": 0.35,
+  "micro_precision": 0.85,
+  "micro_recall": 0.40476190476190477,
+  "micro_f1": 0.5483870967741935,
+  "macro_precision": 0.40625,
+  "macro_recall": 0.275,
+  "macro_f1": 0.3263888888888889,
+  "note": "Multi-label metrics. Healthy is an instance-presence label and can coexist with disease labels. Model confidence is not calibrated."
+}

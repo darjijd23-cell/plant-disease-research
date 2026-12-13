@@ -1,0 +1,33 @@
+{
+  "annotations_file": "datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco\\valid\\_annotations.coco.json",
+  "images_in_split": 21,
+  "annotations_in_split": 526,
+  "categories": {
+    "0": "grape-disease-sam3-sept2026-zeg7",
+    "1": "black_rot",
+    "2": "esca",
+    "3": "healthy",
+    "4": "powdery_mildew"
+  },
+  "ignored_category_names": [],
+  "dataset_root": "datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco",
+  "split": "valid",
+  "selected_images": 20,
+  "seed": 42,
+  "sampling": "All disease-positive validation images retained; omitted one seeded healthy-only image (color_1784752220470781261_png.rf.baa1486ffdf40174c69faededbf0a080.jpg).",
+  "label_prevalence": {
+    "black_rot": 9,
+    "esca": 3,
+    "powdery_mildew": 10,
+    "healthy": 20
+  },
+  "labels_evaluated": [
+    "black_rot",
+    "esca",
+    "powdery_mildew",
+    "healthy"
+  ],
+  "detection_semantics": "Image-level presence if at least one COCO instance annotation of that category is present.",
+  "model": "gpt-5.6-terra",
+  "threshold": 0.7
+}

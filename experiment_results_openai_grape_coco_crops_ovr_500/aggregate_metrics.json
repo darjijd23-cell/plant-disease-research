@@ -1,0 +1,14 @@
+{
+  "images_scored": 500,
+  "threshold": 0.7,
+  "top1_accuracy": 0.388,
+  "exact_match_accuracy": 0.296,
+  "labelwise_accuracy": 0.715,
+  "macro_precision": 0.4425379455962176,
+  "macro_recall": 0.29600000000000004,
+  "macro_f1": 0.3092736140412866,
+  "note": "Each category is evaluated one-vs-rest at image-crop level. COCO box category is crop-level reference; this is not box localization mAP.",
+  "planned_test_crops": 500,
+  "images_unscored": 0,
+  "run_complete": true
+}

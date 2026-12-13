@@ -1,0 +1,16 @@
+{
+  "model": "google/siglip2-base-patch16-224",
+  "plant": "Strawberry",
+  "classes": [
+    "Strawberry___Leaf_scorch",
+    "Strawberry___healthy"
+  ],
+  "prompts": [
+    "a strawberry leaf with leaf scorch, purple red spots and brown scorched areas",
+    "a healthy strawberry leaf with no visible disease lesions"
+  ],
+  "threshold": 0.5,
+  "images": 400,
+  "test_accuracy": 0.9675,
+  "device": "cpu"
+}

@@ -1,0 +1,6 @@
+image_id,file_name,image_path,actual_labels
+261,color_1784755067486742834_png.rf.ff42bde65aebee6e9d174e8170bd9160.jpg,datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco\train\color_1784755067486742834_png.rf.ff42bde65aebee6e9d174e8170bd9160.jpg,"[""black_rot"", ""esca"", ""healthy"", ""powdery_mildew""]"
+195,color_1788719181314816862_png.rf.85826d69d4ee43224a33a60f52bdac05.jpg,datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco\train\color_1788719181314816862_png.rf.85826d69d4ee43224a33a60f52bdac05.jpg,"[""black_rot"", ""esca"", ""healthy"", ""powdery_mildew""]"
+617,color_1788719487759913255_png.rf.17d114e8736c5c65e9c15bce91dc8cfa.jpg,datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco\train\color_1788719487759913255_png.rf.17d114e8736c5c65e9c15bce91dc8cfa.jpg,"[""black_rot"", ""esca"", ""healthy"", ""powdery_mildew""]"
+101,color_1788719636659033818_png.rf.1a7d30614a8267d78e8ebd4ae822671b.jpg,datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco\train\color_1788719636659033818_png.rf.1a7d30614a8267d78e8ebd4ae822671b.jpg,"[""black_rot"", ""esca"", ""healthy"", ""powdery_mildew""]"
+500,color_1788720342003028425_png.rf.834b69729d5d22650d037332ac39c837.jpg,datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco\train\color_1788720342003028425_png.rf.834b69729d5d22650d037332ac39c837.jpg,"[""black_rot"", ""esca"", ""healthy"", ""powdery_mildew""]"

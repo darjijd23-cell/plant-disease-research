@@ -1,0 +1,16 @@
+image_path,class_name,class_display
+datasets/PlantVillage/raw/color\Potato___Early_blight\91008080-0b15-41f0-ab72-5b6a3582239d___RS_Early.B 6954.JPG,Potato___Early_blight,Early blight
+datasets/PlantVillage/raw/color\Potato___Early_blight\b2e6d502-8a02-4493-ae91-34bad50b6040___RS_Early.B 7537.JPG,Potato___Early_blight,Early blight
+datasets/PlantVillage/raw/color\Potato___Early_blight\b549ab3b-06f1-45ef-bf34-86071552d870___RS_Early.B 8576.JPG,Potato___Early_blight,Early blight
+datasets/PlantVillage/raw/color\Potato___Early_blight\a938ba0c-780a-41e0-b26c-3c6b87047ac6___RS_Early.B 6878.JPG,Potato___Early_blight,Early blight
+datasets/PlantVillage/raw/color\Potato___Early_blight\5a6f3209-223e-43e5-8680-41dd3d5091ce___RS_Early.B 7288.JPG,Potato___Early_blight,Early blight
+datasets/PlantVillage/raw/color\Potato___Late_blight\8acd2e1a-f965-4abb-bd16-8c0a4e918d2c___RS_LB 4644.JPG,Potato___Late_blight,Late blight
+datasets/PlantVillage/raw/color\Potato___Late_blight\f477f5a9-90cf-416b-8a3d-782ea2365c9f___RS_LB 3884.JPG,Potato___Late_blight,Late blight
+datasets/PlantVillage/raw/color\Potato___Late_blight\259a9b63-d100-43bd-b611-1c707b9e8842___RS_LB 4562.JPG,Potato___Late_blight,Late blight
+datasets/PlantVillage/raw/color\Potato___Late_blight\c4aec622-2e7b-49f6-bab3-6c4dce29f155___RS_LB 3118.JPG,Potato___Late_blight,Late blight
+datasets/PlantVillage/raw/color\Potato___Late_blight\83f821e6-0924-4bbe-8977-0e11c220aed0___RS_LB 5011.JPG,Potato___Late_blight,Late blight
+datasets/PlantVillage/raw/color\Potato___healthy\144d2475-21ab-4bdc-a67c-9672a9b711e6___RS_HL 5376.JPG,Potato___healthy,Healthy
+datasets/PlantVillage/raw/color\Potato___healthy\d325e580-5faa-4aea-927d-2700f52cc343___RS_HL 1872.JPG,Potato___healthy,Healthy
+datasets/PlantVillage/raw/color\Potato___healthy\2ccb9ee9-faac-4d32-9af5-29497fa2e028___RS_HL 1837.JPG,Potato___healthy,Healthy
+datasets/PlantVillage/raw/color\Potato___healthy\aa04db6d-645f-4e8a-88dc-c9f9396f0800___RS_HL 1975.JPG,Potato___healthy,Healthy
+datasets/PlantVillage/raw/color\Potato___healthy\5e19b1f4-fd65-4c4d-bcd2-18c8c519eddb___RS_HL 1965.JPG,Potato___healthy,Healthy

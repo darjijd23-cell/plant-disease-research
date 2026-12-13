@@ -1,0 +1,2 @@
+model,experiment,total_images,valid_predictions,invalid_or_error_predictions,accuracy,macro_precision,macro_recall,macro_f1
+Gemini,closed,5,4,1,0.8,1.0,0.8333333333333333,0.9

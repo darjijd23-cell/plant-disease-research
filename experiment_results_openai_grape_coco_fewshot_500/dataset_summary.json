@@ -1,0 +1,41 @@
+{
+  "annotations_file": "datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco\\train\\_annotations.coco.json",
+  "images_in_split": 679,
+  "annotations_in_split": 17049,
+  "categories": {
+    "0": "grape-disease-sam3-sept2026-zeg7",
+    "1": "black_rot",
+    "2": "esca",
+    "3": "healthy",
+    "4": "powdery_mildew"
+  },
+  "ignored_category_names": [],
+  "dataset_root": "datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco",
+  "source_split": "train",
+  "selected_test_images": 500,
+  "seed": 42,
+  "test_sampling": "Seeded random sample from source split, excluding all support images.",
+  "support_images_unique": 5,
+  "support_examples_per_category": 5,
+  "support_positive_example_counts": {
+    "black_rot": 5,
+    "esca": 5,
+    "powdery_mildew": 5,
+    "healthy": 5
+  },
+  "test_label_prevalence": {
+    "black_rot": 292,
+    "esca": 182,
+    "powdery_mildew": 232,
+    "healthy": 498
+  },
+  "categories_used": [
+    "black_rot",
+    "esca",
+    "powdery_mildew",
+    "healthy"
+  ],
+  "model": "gpt-5.6-terra",
+  "threshold": 0.7,
+  "method": "Each API query includes the selected labeled support images and one held-out test image; no model weight fine-tuning."
+}

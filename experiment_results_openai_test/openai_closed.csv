@@ -1,0 +1,161 @@
+experiment_id,image_path,actual_class,actual_disease,plant_prediction,disease_prediction,health_status,predicted_class,confidence,reason,parse_error,raw_response
+1,datasets/PlantVillage/raw/color\Grape___healthy\97c0552c-1cd6-4813-9608-3735b9867f98___Mt.N.V_HL 6046.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.97,"Leaf is uniformly green with no visible necrotic spots, interveinal discoloration, or blight.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.97,
+  ""reason"": ""Leaf is uniformly green with no visible necrotic spots, interveinal discoloration, or blight.""
+}"
+2,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\2105463c-cf7a-411f-8254-6618685b4147___FAM_B.Msls 0948.JPG,Grape___Esca,Esca,Grape,Black rot, diseased,Grape___Black_rot,0.84,"Multiple tan-brown necrotic spots with dark reddish borders, some merging into larger lesions near the leaf edge.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Black rot"",
+  ""health_status"": "" diseased"",
+  ""predicted_class"": ""Grape___Black_rot"",
+  ""confidence"": 0.84,
+  ""reason"": ""Multiple tan-brown necrotic spots with dark reddish borders, some merging into larger lesions near the leaf edge.""
+}"
+3,datasets/PlantVillage/raw/color\Grape___Black_rot\6e894a5f-a531-47b6-8aae-cea0471d3442___FAM_B.Rot 3282.JPG,Grape___Black_rot,Black rot,Grape,Black rot,diseased,Grape___Black_rot,0.9,"Several discrete, circular brown lesions with pale centers and dark borders appear on an otherwise green leaf.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Black rot"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Black_rot"",
+  ""confidence"": 0.9,
+  ""reason"": ""Several discrete, circular brown lesions with pale centers and dark borders appear on an otherwise green leaf.""
+}"
+4,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\119f836d-93b0-4eca-8b86-4c3374072c26___FAM_L.Blight 1672.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,diseased,Grape___Leaf_blight,0.86,"Numerous irregular dark brown necrotic spots, some merging near leaf margins, are consistent with leaf blight.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Leaf blight"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Leaf_blight"",
+  ""confidence"": 0.86,
+  ""reason"": ""Numerous irregular dark brown necrotic spots, some merging near leaf margins, are consistent with leaf blight.""
+}"
+5,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\cfcc76d1-21b3-4ba2-935a-79bc9b5bc013___FAM_L.Blight 4913.JPG,Grape___Leaf_blight,Leaf blight,Grape,Black rot,diseased,Grape___Black_rot,0.87,"Multiple discrete brown lesions with dark margins and scattered black specks, consistent with black rot.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Black rot"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Black_rot"",
+  ""confidence"": 0.87,
+  ""reason"": ""Multiple discrete brown lesions with dark margins and scattered black specks, consistent with black rot.""
+}"
+6,datasets/PlantVillage/raw/color\Grape___healthy\4a2e44c5-aa80-4052-bc4a-5d6324ae5f3e___Mt.N.V_HL 6207.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.97,"Leaf is predominantly green with no distinct necrotic lesions, interveinal discoloration, or other clear disease symptoms.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.97,
+  ""reason"": ""Leaf is predominantly green with no distinct necrotic lesions, interveinal discoloration, or other clear disease symptoms.""
+}"
+7,datasets/PlantVillage/raw/color\Grape___Black_rot\0aff8add-93ad-4099-97ae-23515744e620___FAM_B.Rot 0748.JPG,Grape___Black_rot,Black rot,Grape,Black rot,diseased,Grape___Black_rot,0.91,Scattered circular tan lesions with dark brown borders and localized marginal necrosis are characteristic of black rot.,,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Black rot"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Black_rot"",
+  ""confidence"": 0.91,
+  ""reason"": ""Scattered circular tan lesions with dark brown borders and localized marginal necrosis are characteristic of black rot.""
+}"
+8,datasets/PlantVillage/raw/color\Grape___healthy\0ac4ff49-7fbf-4644-98a4-4dc596e2fa87___Mt.N.V_HL 9004.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"Leaf is uniformly green with no visible necrotic spots, interveinal discoloration, or blighted areas.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""Leaf is uniformly green with no visible necrotic spots, interveinal discoloration, or blighted areas.""
+}"
+9,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\34178501-152f-49b7-aaf6-cc16131cdb72___FAM_B.Msls 1220.JPG,Grape___Esca,Esca,Grape,Unknown,diseased,Unknown,0.78,"Localized brown blemishes are visible, but lack distinctive patterns needed to confidently identify a listed disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Unknown"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Unknown"",
+  ""confidence"": 0.78,
+  ""reason"": ""Localized brown blemishes are visible, but lack distinctive patterns needed to confidently identify a listed disease.""
+}"
+10,datasets/PlantVillage/raw/color\Grape___healthy\abf00723-a8e1-41e9-9fa6-0c73be7d0854___Mt.N.V_HL 6208.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.97,"Leaf is uniformly green with no distinct necrotic lesions, interveinal discoloration, or blight.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.97,
+  ""reason"": ""Leaf is uniformly green with no distinct necrotic lesions, interveinal discoloration, or blight.""
+}"
+11,datasets/PlantVillage/raw/color\Grape___Black_rot\7e623a79-a7da-48b1-afeb-09e9962d2813___FAM_B.Rot 0365.JPG,Grape___Black_rot,Black rot,Grape,Black rot,diseased,Grape___Black_rot,0.94,"Multiple discrete, circular brown lesions with pale centers and dark margins are characteristic of black rot.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Black rot"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Black_rot"",
+  ""confidence"": 0.94,
+  ""reason"": ""Multiple discrete, circular brown lesions with pale centers and dark margins are characteristic of black rot.""
+}"
+12,datasets/PlantVillage/raw/color\Grape___Black_rot\32ccb28a-15a7-4358-8806-a052914b00e0___FAM_B.Rot 0523.JPG,Grape___Black_rot,Black rot,Grape,Black rot,diseased,Grape___Black_rot,0.91,"Multiple discrete brown necrotic spots with dark borders, some coalescing near the leaf base, are characteristic of black rot.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Black rot"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Black_rot"",
+  ""confidence"": 0.91,
+  ""reason"": ""Multiple discrete brown necrotic spots with dark borders, some coalescing near the leaf base, are characteristic of black rot.""
+}"
+13,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\1051c60f-8823-4743-8c96-7ba4808f784f___FAM_L.Blight 4542.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,diseased,Grape___Leaf_blight,0.86,Scattered irregular dark-brown lesions and marginal necrosis favor leaf blight over circular black rot spots or Esca striping.,,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Leaf blight"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Leaf_blight"",
+  ""confidence"": 0.86,
+  ""reason"": ""Scattered irregular dark-brown lesions and marginal necrosis favor leaf blight over circular black rot spots or Esca striping.""
+}"
+14,datasets/PlantVillage/raw/color\Grape___Black_rot\65fb7d1a-293a-4580-ab2b-405a1a9dfe1a___FAM_B.Rot 0733.JPG,Grape___Black_rot,Black rot,Grape,Unknown,diseased,Unknown,0.78,Single rounded brown lesion on an otherwise green leaf; insufficient distinctive evidence to identify a listed disease confidently.,,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Unknown"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Unknown"",
+  ""confidence"": 0.78,
+  ""reason"": ""Single rounded brown lesion on an otherwise green leaf; insufficient distinctive evidence to identify a listed disease confidently.""
+}"
+15,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\dfccf859-9e06-4331-9bf0-0c5a51dfe5ec___FAM_B.Msls 1293.JPG,Grape___Esca,Esca,Grape,Black rot,diseased,Grape___Black_rot,0.91,Multiple discrete tan-brown leaf spots with dark reddish margins are characteristic of black rot.,,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Black rot"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Black_rot"",
+  ""confidence"": 0.91,
+  ""reason"": ""Multiple discrete tan-brown leaf spots with dark reddish margins are characteristic of black rot.""
+}"
+16,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\6b292622-5311-475d-a929-d7f124b6e48a___FAM_L.Blight 4964.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,diseased,Grape___Leaf_blight,0.86,"Numerous irregular brown lesions coalesce along leaf margins, with widespread yellowing consistent with leaf blight.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Leaf blight"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Leaf_blight"",
+  ""confidence"": 0.86,
+  ""reason"": ""Numerous irregular brown lesions coalesce along leaf margins, with widespread yellowing consistent with leaf blight.""
+}"
+17,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\cfb8bc8a-aa2e-4e56-a858-3c02cd20ff36___FAM_B.Msls 4269.JPG,Grape___Esca,Esca,Grape,Black rot,diseased,Grape___Black_rot,0.87,"Multiple discrete, rounded brown lesions with darker margins scattered across an otherwise green leaf.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Black rot"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Black_rot"",
+  ""confidence"": 0.87,
+  ""reason"": ""Multiple discrete, rounded brown lesions with darker margins scattered across an otherwise green leaf.""
+}"
+18,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\309ef2cf-0aec-4b91-bf93-7002b1fc8d96___FAM_L.Blight 1559.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,diseased,Grape___Leaf_blight,0.86,"Irregular dark brown leaf spots, scattered angular lesions, and marginal necrosis with yellowing are consistent with leaf blight.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Leaf blight"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Leaf_blight"",
+  ""confidence"": 0.86,
+  ""reason"": ""Irregular dark brown leaf spots, scattered angular lesions, and marginal necrosis with yellowing are consistent with leaf blight.""
+}"
+19,datasets/PlantVillage/raw/color\Grape___healthy\b6c49725-ccb9-46a9-abca-c99f51e13d0a___Mt.N.V_HL 6026.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"Leaf is uniformly green with no visible necrotic spots, interveinal discoloration, or blight symptoms.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""Leaf is uniformly green with no visible necrotic spots, interveinal discoloration, or blight symptoms.""
+}"
+20,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\26501e64-7ac8-4060-8a99-e7636c9a58e3___FAM_B.Msls 4379.JPG,Grape___Esca,Esca,Grape,Leaf blight,diseased,Grape___Leaf_blight,0.87,"Irregular reddish-brown lesions cluster along the leaf margin, consistent with leaf blight; characteristic Esca striping is absent.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Leaf blight"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Leaf_blight"",
+  ""confidence"": 0.87,
+  ""reason"": ""Irregular reddish-brown lesions cluster along the leaf margin, consistent with leaf blight; characteristic Esca striping is absent.""
+}"

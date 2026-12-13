@@ -1,0 +1,2 @@
+experiment_id,image_path,actual_class,actual_disease,plant_prediction,disease_prediction,health_status,predicted_class,confidence,reason,parse_error,raw_response
+1,datasets/PlantVillage/raw/color\Grape___healthy\9d298426-9f1f-4d43-a568-f38790eaff75___Mt.N.V_HL 9025.JPG,Grape___healthy,Healthy,,,,API_ERROR,,,Gemini API failed after 5 attempts: [Errno 11001] getaddrinfo failed,

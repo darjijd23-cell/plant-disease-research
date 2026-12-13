@@ -1,0 +1,4 @@
+image_path,actual_class,predicted_class,confidence,probability_Apple___Apple_scab,probability_Apple___Black_rot,probability_Apple___Cedar_apple_rust
+.\plantvillage_disease_subset_200\Apple___Apple_scab\00075aa8-d81a-4184-8541-b692b78d398a___FREC_Scab 3335.JPG,Apple___Apple_scab,Apple___Apple_scab,0.49763033,0.49763033,0.47028947,0.032080177
+.\plantvillage_disease_subset_200\Apple___Black_rot\00e909aa-e3ae-4558-9961-336bb0f35db3___JR_FrgE.S 8593.JPG,Apple___Black_rot,Apple___Black_rot,0.49520954,0.40327653,0.49520954,0.10151388
+.\plantvillage_disease_subset_200\Apple___Cedar_apple_rust\025b2b9a-0ec4-4132-96ac-7f2832d0db4a___FREC_C.Rust 3655.JPG,Apple___Cedar_apple_rust,Apple___Apple_scab,0.6222197,0.6222197,0.09171441,0.28606594

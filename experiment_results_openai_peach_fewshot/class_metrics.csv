@@ -1,0 +1,3 @@
+class,display_name,support,precision,recall,f1-score,specificity,TP,TN,FP,FN
+Peach___Bacterial_spot,Bacterial spot,25,1.0,1.0,1.0,1.0,25,25,0,0
+Peach___healthy,Healthy,25,1.0,1.0,1.0,1.0,25,25,0,0

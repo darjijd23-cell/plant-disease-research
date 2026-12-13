@@ -1,0 +1,23 @@
+{
+  "dataset": "plantvillage_disease_subset_200",
+  "plant": "Strawberry",
+  "output": "experiment_results_resnet_strawberry",
+  "epochs": 5,
+  "batch_size": 16,
+  "image_size": 224,
+  "learning_rate": 0.0003,
+  "seed": 42,
+  "workers": 0,
+  "no_pretrained": false,
+  "classes": [
+    "Strawberry___Leaf_scorch",
+    "Strawberry___healthy"
+  ],
+  "class_to_index": {
+    "Strawberry___Leaf_scorch": 0,
+    "Strawberry___healthy": 1
+  },
+  "best_validation_loss": 6.144172972805488e-05,
+  "device": "cpu",
+  "test_accuracy": 1.0
+}

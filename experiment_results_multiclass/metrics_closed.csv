@@ -1,0 +1,2 @@
+model,experiment,total_images,valid_predictions,rejected_or_error_predictions,healthy_false_positives,healthy_false_positive_rate,diseased_rejected_or_error,accuracy,macro_precision,macro_recall,macro_f1
+Gemini,closed,21,3,18,0,0.0,15,0.14285714285714285,0.25,0.125,0.16666666666666666

@@ -1,0 +1,34 @@
+experiment_id,image_path,actual_class,actual_disease,plant_prediction,disease_prediction,health_status,predicted_class,confidence,reason,parse_error,raw_response
+1,datasets/PlantVillage/raw/color\Grape___healthy\e51ee2ab-a7f5-4558-83e3-7bf6d0364c63___Mt.N.V_HL 6064.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.99,"The leaf displays a uniform green color with no visible lesions, chlorosis, or necrotic patches characteristic of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.99,
+  ""reason"": ""The leaf displays a uniform green color with no visible lesions, chlorosis, or necrotic patches characteristic of Esca disease.""
+}"
+2,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\0ac7f7a3-2748-4f58-ae8d-426cdc5113f4___FAM_B.Msls 4432.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.99,The grape leaf displays prominent dark reddish-brown necrotic spots and interveinal lesions typical of Esca (Black Measles) disease.,,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.99,
+  ""reason"": ""The grape leaf displays prominent dark reddish-brown necrotic spots and interveinal lesions typical of Esca (Black Measles) disease.""
+}"
+3,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f18ca6c7-365a-49a7-bea2-4b1928c1fedd___FAM_B.Msls 4470.JPG,Grape___Esca,Esca,,,,API_ERROR,,,"Gemini API failed after 5 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+4,datasets/PlantVillage/raw/color\Grape___healthy\52bb5946-964f-4dce-a8b8-8c01bdd8737d___Mt.N.V_HL 6078.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.99,"The leaf shows a uniform green surface with no necrotic lesions, chlorosis, or tiger-stripe patterns characteristic of Esca.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.99,
+  ""reason"": ""The leaf shows a uniform green surface with no necrotic lesions, chlorosis, or tiger-stripe patterns characteristic of Esca.""
+}"
+5,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\29aa9647-37c9-4f10-8afd-1d06168d871c___FAM_B.Msls 4482.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.98,"Presence of distinct necrotic brown lesions and spots on the upper left lobe of the leaf, characteristic of early Esca (Black Measles) symptoms.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.98,
+  ""reason"": ""Presence of distinct necrotic brown lesions and spots on the upper left lobe of the leaf, characteristic of early Esca (Black Measles) symptoms.""
+}"

@@ -1,0 +1,25 @@
+{
+  "dataset": "plantvillage_disease_subset_200",
+  "plant": "Apple",
+  "output": "experiment_results_resnet_apple",
+  "epochs": 5,
+  "batch_size": 16,
+  "image_size": 224,
+  "learning_rate": 0.0003,
+  "seed": 42,
+  "workers": 0,
+  "no_pretrained": false,
+  "classes": [
+    "Apple___Apple_scab",
+    "Apple___Black_rot",
+    "Apple___Cedar_apple_rust"
+  ],
+  "class_to_index": {
+    "Apple___Apple_scab": 0,
+    "Apple___Black_rot": 1,
+    "Apple___Cedar_apple_rust": 2
+  },
+  "best_validation_loss": 0.0029125049335157705,
+  "device": "cpu",
+  "test_accuracy": 0.9888888888888889
+}

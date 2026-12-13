@@ -1,0 +1,11 @@
+image_path,class_name,class_display
+datasets/PlantVillage/raw/color\Peach___Bacterial_spot\ae831d28-a455-4d9f-b24a-2faa8a397aec___Rutg._Bact.S 1604.JPG,Peach___Bacterial_spot,Bacterial spot
+datasets/PlantVillage/raw/color\Peach___Bacterial_spot\be66b1b1-97d9-497c-b50b-58902e4a2a74___Rut._Bact.S 1452.JPG,Peach___Bacterial_spot,Bacterial spot
+datasets/PlantVillage/raw/color\Peach___Bacterial_spot\e57360c9-2230-4db4-bcfe-8634583ce52b___Rutg._Bact.S 2165.JPG,Peach___Bacterial_spot,Bacterial spot
+datasets/PlantVillage/raw/color\Peach___Bacterial_spot\c10c6dbd-9165-40de-b82d-3ff586f7647b___Rut._Bact.S 1230.JPG,Peach___Bacterial_spot,Bacterial spot
+datasets/PlantVillage/raw/color\Peach___Bacterial_spot\10db8907-e305-4623-943a-198e560ced42___Rut._Bact.S 0810.JPG,Peach___Bacterial_spot,Bacterial spot
+datasets/PlantVillage/raw/color\Peach___healthy\5809f92c-0271-4001-8529-28eb0d706527___Rutg._HL 3522.JPG,Peach___healthy,Healthy
+datasets/PlantVillage/raw/color\Peach___healthy\e01a2a7d-49cd-43b0-9afa-cdcd59aaa558___Rutg._HL 2409.JPG,Peach___healthy,Healthy
+datasets/PlantVillage/raw/color\Peach___healthy\91f847f3-3016-45a4-b8ac-4cf47cc40430___Rutg._HL 3700.JPG,Peach___healthy,Healthy
+datasets/PlantVillage/raw/color\Peach___healthy\0330bd7f-3401-4dd5-9462-5300a6e19b7c___Rutg._HL 3621.JPG,Peach___healthy,Healthy
+datasets/PlantVillage/raw/color\Peach___healthy\293d1635-ff8f-4005-b057-1a539ad2cf0d___Rutg._HL 2474.JPG,Peach___healthy,Healthy

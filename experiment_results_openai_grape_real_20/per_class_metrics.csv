@@ -1,0 +1,5 @@
+class,display_name,support_positive,support_negative,threshold,accuracy,precision,recall,f1,specificity,balanced_accuracy,TP,TN,FP,FN
+black_rot,Black rot,9,11,0.7,0.55,0.0,0.0,0.0,1.0,0.5,0,11,0,9
+esca,Esca,3,17,0.7,0.85,0.0,0.0,0.0,1.0,0.5,0,17,0,3
+powdery_mildew,Powdery mildew,10,10,0.7,0.6,0.625,0.5,0.5555555555555556,0.7,0.6,5,7,3,5
+healthy,Healthy leaf instance,20,0,0.7,0.6,1.0,0.6,0.75,,,12,0,0,8

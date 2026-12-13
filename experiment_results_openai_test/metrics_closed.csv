@@ -1,0 +1,2 @@
+model,experiment,total_images,valid_predictions,rejected_or_error_predictions,healthy_false_positives,healthy_false_positive_rate,diseased_rejected_or_error,accuracy,macro_precision,macro_recall,macro_f1
+OpenAI,closed,20,18,2,0,0.0,2,0.65,0.575,0.65,0.6038461538461539

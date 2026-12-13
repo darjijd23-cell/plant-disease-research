@@ -1,0 +1,13 @@
+numpy
+pandas
+Pillow
+matplotlib
+scikit-learn
+scipy
+openai
+python-dotenv
+python-docx
+python-pptx
+torch
+torchvision
+transformers

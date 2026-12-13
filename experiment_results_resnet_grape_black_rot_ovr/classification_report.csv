@@ -1,0 +1,6 @@
+,precision,recall,f1-score,support
+Other grape classes,1.0,1.0,1.0,433.0
+Grape___Black_rot,1.0,1.0,1.0,177.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,610.0
+weighted avg,1.0,1.0,1.0,610.0

@@ -1,0 +1,335 @@
+experiment_id,image_path,actual_class,actual_disease,plant_prediction,disease_prediction,health_status,predicted_class,confidence,reason,parse_error,raw_response
+1,datasets/PlantVillage/raw/color\Grape___healthy\8a5dff69-180d-4a14-b8e1-b9e1374202c5___Mt.N.V_HL 6098.JPG,Grape___healthy,Healthy,Grape,,healthy,Grape___healthy,0.98,"The grape leaf displays a uniform green color with no visible lesions, spots, or discoloration typically associated with Esca disease or any other ailment.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf displays a uniform green color with no visible lesions, spots, or discoloration typically associated with Esca disease or any other ailment.""
+}"
+2,datasets/PlantVillage/raw/color\Grape___healthy\c24fe968-c13f-46ca-add1-c03828f54cd3___Mt.N.V_HL 9103.JPG,Grape___healthy,Healthy,Grape,,healthy,Grape___healthy,0.98,"The leaf exhibits uniform green coloration across its surface with no visible signs of chlorosis, necrosis, or any other symptoms typically associated with Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The leaf exhibits uniform green coloration across its surface with no visible signs of chlorosis, necrosis, or any other symptoms typically associated with Esca disease.""
+}"
+3,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\a2cdc1fc-ca0c-4c69-ba44-2b4609af30e8___FAM_B.Msls 4237.JPG,Grape___Esca,Esca,,,,Unknown,,,Invalid JSON,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf displays"
+4,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\6fc7a638-e56d-4282-87f0-f9ecbb724ef8___FAM_B.Msls 4196.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The leaf displays reddish-brown necrotic spots and discoloration, particularly along the margins, which are characteristic symptoms of a disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The leaf displays reddish-brown necrotic spots and discoloration, particularly along the margins, which are characteristic symptoms of a disease.""
+}
+"
+5,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\0cca45be-2eef-4629-b515-0c78ce5119d1___FAM_B.Msls 4283.JPG,Grape___Esca,Esca,,,,Unknown,,,Invalid JSON,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf exhibits numerous reddish-brown necrotic spots and patches, particularly along the margins and between veins, which are characteristic symptoms of a diseased leaf, consistent with"
+6,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\116c6549-0f11-4649-b50f-c0555fa88f6b___FAM_B.Msls 4278.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf displays multiple reddish-brown spots and blotches across its surface, which are characteristic symptoms of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf displays multiple reddish-brown spots and blotches across its surface, which are characteristic symptoms of Esca disease.""
+}"
+7,datasets/PlantVillage/raw/color\Grape___healthy\2dd116dc-661a-45dd-9c22-8729914ac0dd___Mt.N.V_HL 6047.JPG,Grape___healthy,Healthy,Grape,,healthy,Grape___healthy,0.98,"The leaf exhibits uniform green coloration with no visible signs of lesions, necrosis, or discoloration characteristic of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The leaf exhibits uniform green coloration with no visible signs of lesions, necrosis, or discoloration characteristic of Esca disease.""
+}"
+8,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\0ac7f7a3-2748-4f58-ae8d-426cdc5113f4___FAM_B.Msls 4432.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.98,"The grape leaf displays numerous dark reddish-brown spots and necrotic lesions scattered across its surface, which are characteristic symptoms of a diseased state, specifically Esca, rather than a healthy appearance.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf displays numerous dark reddish-brown spots and necrotic lesions scattered across its surface, which are characteristic symptoms of a diseased state, specifically Esca, rather than a healthy appearance.""
+}"
+9,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\2ffcdbee-105e-4c6e-801f-fd6475e4aaa0___FAM_B.Msls 4358.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf displays numerous dark red/brown spots and lesions across its surface, which are characteristic symptoms of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf displays numerous dark red/brown spots and lesions across its surface, which are characteristic symptoms of Esca disease.""
+}"
+10,datasets/PlantVillage/raw/color\Grape___healthy\30ef1555-5cbf-4516-a2ee-aa2f43343810___Mt.N.V_HL 9120.JPG,Grape___healthy,Healthy,Grape,,healthy,Grape___healthy,0.98,"The grape leaf displays uniform green coloration and no visible signs of discoloration, lesions, or other symptoms associated with Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf displays uniform green coloration and no visible signs of discoloration, lesions, or other symptoms associated with Esca disease.""
+}"
+11,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\df5215b9-85f0-4476-a0a7-45753599f41a___FAM_B.Msls 1768.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf shows distinct reddish-brown necrotic spots and discoloration, particularly along the veins and margins, which are characteristic symptoms of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf shows distinct reddish-brown necrotic spots and discoloration, particularly along the veins and margins, which are characteristic symptoms of Esca disease.""
+}
+"
+12,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\29aa9647-37c9-4f10-8afd-1d06168d871c___FAM_B.Msls 4482.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf displays distinct reddish-brown necrotic spots, particularly on the upper left lobe, which are characteristic symptoms of a disease rather than a healthy leaf.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf displays distinct reddish-brown necrotic spots, particularly on the upper left lobe, which are characteristic symptoms of a disease rather than a healthy leaf.""
+}"
+13,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\ad3b45fa-50b9-4abb-9e24-bcbbcb0f33d3___FAM_B.Msls 4419.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The leaf displays reddish-brown necrotic lesions and discoloration, particularly along the veins and margins, which are characteristic symptoms of a diseased state, consistent with Esca.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The leaf displays reddish-brown necrotic lesions and discoloration, particularly along the veins and margins, which are characteristic symptoms of a diseased state, consistent with Esca.""
+}"
+14,datasets/PlantVillage/raw/color\Grape___healthy\d1d71d89-a456-4ac7-9388-9d9871691382___Mt.N.V_HL 6205.JPG,Grape___healthy,Healthy,Grape,,healthy,Grape___healthy,0.98,"The grape leaf displays uniform green coloration across its surface with no visible signs of chlorosis, necrosis, or any other symptoms indicative of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf displays uniform green coloration across its surface with no visible signs of chlorosis, necrosis, or any other symptoms indicative of Esca disease.""
+}"
+15,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f751baa1-2fd5-48b4-9cf2-5a730c92f92a___FAM_B.Msls 3993.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf exhibits numerous reddish-brown spots and discoloration across its surface, which are characteristic symptoms of Esca disease, rather than a healthy leaf.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf exhibits numerous reddish-brown spots and discoloration across its surface, which are characteristic symptoms of Esca disease, rather than a healthy leaf.""
+}"
+16,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\cc40d22e-41ff-433f-a36f-57cd9dab83c3___FAM_B.Msls 4093.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.9,"The leaf exhibits numerous reddish-brown spots scattered across its surface, which are indicative of a disease rather than a healthy state. Given the closed-world classification, these symptoms align with Grape___Esca.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.9,
+  ""reason"": ""The leaf exhibits numerous reddish-brown spots scattered across its surface, which are indicative of a disease rather than a healthy state. Given the closed-world classification, these symptoms align with Grape___Esca.""
+}"
+17,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\2105463c-cf7a-411f-8254-6618685b4147___FAM_B.Msls 0948.JPG,Grape___Esca,Esca,,,,Unknown,,,Invalid JSON,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+"
+18,datasets/PlantVillage/raw/color\Grape___healthy\61a531ba-3d52-4af3-8828-c2dbba4d3b1d___Mt.N.V_HL 8941.JPG,Grape___healthy,Healthy,Grape,,healthy,Grape___healthy,0.98,"The grape leaf exhibits a uniform green color with no visible lesions, discoloration, or other symptoms indicative of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf exhibits a uniform green color with no visible lesions, discoloration, or other symptoms indicative of Esca disease.""
+}"
+19,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\6859994c-de46-4b2a-9efd-9ae52f56f1c7___FAM_B.Msls 0972.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf exhibits characteristic reddish-brown spots and blotches, particularly interveinal necrosis, consistent with symptoms of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf exhibits characteristic reddish-brown spots and blotches, particularly interveinal necrosis, consistent with symptoms of Esca disease.""
+}"
+20,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\a1c1aa92-4836-4b07-ade1-9da06a7b6f71___FAM_B.Msls 1015.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf exhibits multiple reddish-brown spots scattered across its surface, which are indicative of disease symptoms rather than a healthy leaf.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf exhibits multiple reddish-brown spots scattered across its surface, which are indicative of disease symptoms rather than a healthy leaf.""
+}"
+21,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\516e48d7-37c1-4c21-8ac8-d0a1659bbdde___FAM_B.Msls 0979.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf displays numerous small, reddish-brown spots scattered across its surface, which are indicative of a disease rather than a healthy state.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf displays numerous small, reddish-brown spots scattered across its surface, which are indicative of a disease rather than a healthy state.""
+}"
+22,datasets/PlantVillage/raw/color\Grape___healthy\6cf81f1f-7f6b-4e06-a0b5-c466e840feed___Mt.N.V_HL 8930.JPG,Grape___healthy,Healthy,Grape,,healthy,Grape___healthy,0.98,"The grape leaf exhibits a uniform green color with no visible spots, lesions, discoloration, or necrosis typically associated with Esca disease. It appears vibrant and healthy.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf exhibits a uniform green color with no visible spots, lesions, discoloration, or necrosis typically associated with Esca disease. It appears vibrant and healthy.""
+}"
+23,datasets/PlantVillage/raw/color\Grape___healthy\515937e8-f329-406e-8d77-c9ddba3e399b___Mt.N.V_HL 9098.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"The leaf displays uniform green coloration and lacks any visible symptoms such as spots, necrosis, or discoloration associated with Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The leaf displays uniform green coloration and lacks any visible symptoms such as spots, necrosis, or discoloration associated with Esca disease.""
+}"
+24,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\81a1b9ac-4e0e-4bd0-aa3a-ffa4448e34ff___FAM_B.Msls 1828.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf displays multiple small, reddish-brown spots, particularly on the left side, which are indicative of a disease rather than a healthy state.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf displays multiple small, reddish-brown spots, particularly on the left side, which are indicative of a disease rather than a healthy state.""
+}"
+25,datasets/PlantVillage/raw/color\Grape___healthy\f20a3d64-bee7-4bb7-a74b-8cfc8c78fd43___Mt.N.V_HL 6200.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"The leaf displays a uniform green color with no visible signs of chlorosis, necrosis, or other characteristic symptoms of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The leaf displays a uniform green color with no visible signs of chlorosis, necrosis, or other characteristic symptoms of Esca disease.""
+}"
+26,datasets/PlantVillage/raw/color\Grape___healthy\3c93bbb2-e1cc-4a12-9758-e6a9ff0e70dc___Mt.N.V_HL 8916.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"The leaf displays a uniform green color without any visible necrotic spots, chlorosis, or other characteristic symptoms of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The leaf displays a uniform green color without any visible necrotic spots, chlorosis, or other characteristic symptoms of Esca disease.""
+}"
+27,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\1e8bbe2c-7889-4fd1-8e77-dd01959007ab___FAM_B.Msls 0858.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The leaf displays multiple reddish-brown necrotic spots scattered across its surface, which are characteristic symptoms of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The leaf displays multiple reddish-brown necrotic spots scattered across its surface, which are characteristic symptoms of Esca disease.""
+}"
+28,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\528cda88-683f-4fe6-b039-fba2fc93add7___FAM_B.Msls 0830.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The leaf displays distinct reddish-brown necrotic spots and lesions, particularly interveinal and along the margins, which are characteristic symptoms of Esca disease in grape leaves.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The leaf displays distinct reddish-brown necrotic spots and lesions, particularly interveinal and along the margins, which are characteristic symptoms of Esca disease in grape leaves.""
+}"
+29,datasets/PlantVillage/raw/color\Grape___healthy\57540d89-7300-46fa-bd28-1aa3733e0757___Mt.N.V_HL 9039.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"The grape leaf exhibits uniform green coloration across its surface with no visible spots, lesions, or discoloration indicative of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf exhibits uniform green coloration across its surface with no visible spots, lesions, or discoloration indicative of Esca disease.""
+}"
+30,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\90ae3d0b-88b7-4fa5-b55f-bcce83587cfc___FAM_B.Msls 4348.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf exhibits distinct reddish-brown necrotic lesions and discoloration, particularly on the right side, which are characteristic symptoms of Esca disease rather than a healthy state.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf exhibits distinct reddish-brown necrotic lesions and discoloration, particularly on the right side, which are characteristic symptoms of Esca disease rather than a healthy state.""
+}"
+31,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\5c124bf5-c993-48a4-9e84-9c545324a57c___FAM_B.Msls 1795.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The leaf displays distinct reddish-brown necrotic spots and discoloration, which are clear symptoms of a disease and not indicative of a healthy leaf.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The leaf displays distinct reddish-brown necrotic spots and discoloration, which are clear symptoms of a disease and not indicative of a healthy leaf.""
+}"
+32,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\0db65255-6c76-4685-93fe-2967f9040e78___FAM_B.Msls 1176.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The leaf displays numerous reddish-brown spots and lesions scattered across its surface, which are characteristic symptoms of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The leaf displays numerous reddish-brown spots and lesions scattered across its surface, which are characteristic symptoms of Esca disease.""
+}"
+33,datasets/PlantVillage/raw/color\Grape___healthy\12ad3257-385c-43f3-bed7-629d15c7d581___Mt.N.V_HL 6104.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,1.0,"The leaf exhibits uniform green coloration with no visible spots, discoloration, or necrotic areas indicative of disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 1.0,
+  ""reason"": ""The leaf exhibits uniform green coloration with no visible spots, discoloration, or necrotic areas indicative of disease.""
+}"
+34,datasets/PlantVillage/raw/color\Grape___healthy\5385fa4e-cf2a-431e-8f30-459d7e05bd7a___Mt.N.V_HL 9005.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"The grape leaf exhibits a uniform green color without any visible signs of chlorosis, necrosis, spots, or other lesions typically associated with Esca disease. Its appearance is consistent with a healthy leaf.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf exhibits a uniform green color without any visible signs of chlorosis, necrosis, spots, or other lesions typically associated with Esca disease. Its appearance is consistent with a healthy leaf.""
+}"
+35,datasets/PlantVillage/raw/color\Grape___healthy\b80580f7-8e3e-4a81-ae32-df854d6ae3a8___Mt.N.V_HL 8978.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"The leaf exhibits a uniform green color with no visible lesions, spots, or discoloration indicative of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The leaf exhibits a uniform green color with no visible lesions, spots, or discoloration indicative of Esca disease.""
+}"
+36,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\258f5fc8-e002-4270-933e-b7b12027122c___FAM_B.Msls 4316.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The leaf displays distinct reddish-brown necrotic spots and discoloration, particularly along the margins and between veins, which are characteristic symptoms of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The leaf displays distinct reddish-brown necrotic spots and discoloration, particularly along the margins and between veins, which are characteristic symptoms of Esca disease.""
+}"
+37,datasets/PlantVillage/raw/color\Grape___healthy\6d08f78b-51f3-4aae-9bb0-a575fc1bd76b___Mt.N.V_HL 9110.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"The leaf exhibits a uniform green color with no visible signs of discoloration, necrosis, or 'tiger-stripe' patterns characteristic of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The leaf exhibits a uniform green color with no visible signs of discoloration, necrosis, or 'tiger-stripe' patterns characteristic of Esca disease.""
+}"
+38,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\3b09c324-b9f6-44ed-ab62-1477bf41a5b6___FAM_B.Msls 3912.JPG,Grape___Esca,Esca,,,,Unknown,,,Invalid JSON,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf displays multiple"
+39,datasets/PlantVillage/raw/color\Grape___healthy\0ec29818-c70e-4586-9481-3201a67b7910___Mt.N.V_HL 6175.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.99,"The grape leaf displays uniform green coloration, intact edges, and no visible symptoms of disease such as spots, lesions, or discoloration.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.99,
+  ""reason"": ""The grape leaf displays uniform green coloration, intact edges, and no visible symptoms of disease such as spots, lesions, or discoloration.""
+}"
+40,datasets/PlantVillage/raw/color\Grape___healthy\1c13c447-4d2d-4eac-9835-705d952b09d6___Mt.N.V_HL 9128.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"The grape leaf displays a uniform green color, intact edges, and no visible spots, lesions, or discoloration indicative of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf displays a uniform green color, intact edges, and no visible spots, lesions, or discoloration indicative of Esca disease.""
+}"
+41,datasets/PlantVillage/raw/color\Grape___healthy\452823c1-22d2-4bce-a4cc-8ad014421261___Mt.N.V_HL 6199.JPG,Grape___healthy,Healthy,Grape,None,healthy,Grape___healthy,0.98,"The grape leaf displays a uniform green color with no visible spots, lesions, or discoloration characteristic of Esca disease.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf displays a uniform green color with no visible spots, lesions, or discoloration characteristic of Esca disease.""
+}"
+42,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\dfccf859-9e06-4331-9bf0-0c5a51dfe5ec___FAM_B.Msls 1293.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.95,"The grape leaf exhibits numerous dark red/brown necrotic spots and some yellowing, which are clear symptoms of disease and inconsistent with a healthy leaf.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.95,
+  ""reason"": ""The grape leaf exhibits numerous dark red/brown necrotic spots and some yellowing, which are clear symptoms of disease and inconsistent with a healthy leaf.""
+}"

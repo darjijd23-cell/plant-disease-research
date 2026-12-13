@@ -1,0 +1,2 @@
+target_class,target_disease,threshold,positive_images,negative_images,TP,TN,FP,FN,precision,recall,f1,specificity,accuracy
+Grape___Black_rot,Black rot,0.7,50,50,50,21,29,0,0.6329113924050633,1.0,0.7751937984496124,0.42,0.71

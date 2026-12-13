@@ -1,0 +1,910 @@
+target_class,target_disease,threshold,precision,recall,f1,predicted_positive
+Tomato___Bacterial_spot,Bacterial spot,0.0,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.01,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.02,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.03,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.04,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.05,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.06,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.07,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.08,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.09,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.1,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.11,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.12,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.13,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.14,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.15,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.16,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.17,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.18,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.19,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.2,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.21,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.22,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.23,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.24,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.25,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.26,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.27,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.28,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.29,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.3,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.31,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.32,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.33,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.34,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.35,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.36,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.37,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.38,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.39,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.4,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.41,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.42,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.43,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.44,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.45,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.46,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.47,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.48,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.49,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.5,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.51,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.52,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.53,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.54,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.55,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.56,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.57,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.58,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.59,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.6,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.61,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.62,0.16,0.4,0.22857142857142856,25
+Tomato___Bacterial_spot,Bacterial spot,0.63,0.125,0.3,0.17647058823529413,24
+Tomato___Bacterial_spot,Bacterial spot,0.64,0.125,0.3,0.17647058823529413,24
+Tomato___Bacterial_spot,Bacterial spot,0.65,0.125,0.3,0.17647058823529413,24
+Tomato___Bacterial_spot,Bacterial spot,0.66,0.125,0.3,0.17647058823529413,24
+Tomato___Bacterial_spot,Bacterial spot,0.67,0.125,0.3,0.17647058823529413,24
+Tomato___Bacterial_spot,Bacterial spot,0.68,0.125,0.3,0.17647058823529413,24
+Tomato___Bacterial_spot,Bacterial spot,0.69,0.13043478260869565,0.3,0.18181818181818182,23
+Tomato___Bacterial_spot,Bacterial spot,0.7,0.13043478260869565,0.3,0.18181818181818182,23
+Tomato___Bacterial_spot,Bacterial spot,0.71,0.13043478260869565,0.3,0.18181818181818182,23
+Tomato___Bacterial_spot,Bacterial spot,0.72,0.13043478260869565,0.3,0.18181818181818182,23
+Tomato___Bacterial_spot,Bacterial spot,0.73,0.15,0.3,0.2,20
+Tomato___Bacterial_spot,Bacterial spot,0.74,0.15,0.3,0.2,20
+Tomato___Bacterial_spot,Bacterial spot,0.75,0.17647058823529413,0.3,0.2222222222222222,17
+Tomato___Bacterial_spot,Bacterial spot,0.76,0.17647058823529413,0.3,0.2222222222222222,17
+Tomato___Bacterial_spot,Bacterial spot,0.77,0.125,0.2,0.15384615384615385,16
+Tomato___Bacterial_spot,Bacterial spot,0.78,0.125,0.2,0.15384615384615385,16
+Tomato___Bacterial_spot,Bacterial spot,0.79,0.07692307692307693,0.1,0.08695652173913043,13
+Tomato___Bacterial_spot,Bacterial spot,0.8,0.07692307692307693,0.1,0.08695652173913043,13
+Tomato___Bacterial_spot,Bacterial spot,0.81,0.07692307692307693,0.1,0.08695652173913043,13
+Tomato___Bacterial_spot,Bacterial spot,0.82,0.07692307692307693,0.1,0.08695652173913043,13
+Tomato___Bacterial_spot,Bacterial spot,0.83,0.08333333333333333,0.1,0.09090909090909091,12
+Tomato___Bacterial_spot,Bacterial spot,0.84,0.1,0.1,0.1,10
+Tomato___Bacterial_spot,Bacterial spot,0.85,0.1,0.1,0.1,10
+Tomato___Bacterial_spot,Bacterial spot,0.86,0.1,0.1,0.1,10
+Tomato___Bacterial_spot,Bacterial spot,0.87,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Bacterial_spot,Bacterial spot,0.88,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Bacterial_spot,Bacterial spot,0.89,0.25,0.1,0.14285714285714285,4
+Tomato___Bacterial_spot,Bacterial spot,0.9,0.3333333333333333,0.1,0.15384615384615385,3
+Tomato___Bacterial_spot,Bacterial spot,0.91,0.3333333333333333,0.1,0.15384615384615385,3
+Tomato___Bacterial_spot,Bacterial spot,0.92,0.5,0.1,0.16666666666666666,2
+Tomato___Bacterial_spot,Bacterial spot,0.93,0.0,0.0,0.0,1
+Tomato___Bacterial_spot,Bacterial spot,0.94,0.0,0.0,0.0,0
+Tomato___Bacterial_spot,Bacterial spot,0.95,0.0,0.0,0.0,0
+Tomato___Bacterial_spot,Bacterial spot,0.96,0.0,0.0,0.0,0
+Tomato___Bacterial_spot,Bacterial spot,0.97,0.0,0.0,0.0,0
+Tomato___Bacterial_spot,Bacterial spot,0.98,0.0,0.0,0.0,0
+Tomato___Bacterial_spot,Bacterial spot,0.99,0.0,0.0,0.0,0
+Tomato___Bacterial_spot,Bacterial spot,1.0,0.0,0.0,0.0,0
+Tomato___Early_blight,Early blight,0.0,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.01,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.02,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.03,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.04,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.05,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.06,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.07,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.08,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.09,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.1,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.11,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.12,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.13,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.14,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.15,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.16,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.17,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.18,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.19,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.2,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.21,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.22,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.23,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.24,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.25,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.26,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.27,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.28,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.29,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.3,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.31,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.32,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.33,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.34,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.35,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.36,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.37,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.38,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.39,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.4,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.41,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.42,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.43,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.44,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.45,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.46,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.47,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.48,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.49,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.5,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.51,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.52,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.53,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.54,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.55,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.56,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.57,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.58,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.59,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.6,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.61,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.62,0.4666666666666667,0.7,0.56,15
+Tomato___Early_blight,Early blight,0.63,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.64,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.65,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.66,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.67,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.68,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.69,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.7,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.71,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.72,0.38461538461538464,0.5,0.43478260869565216,13
+Tomato___Early_blight,Early blight,0.73,0.5,0.5,0.5,10
+Tomato___Early_blight,Early blight,0.74,0.5,0.5,0.5,10
+Tomato___Early_blight,Early blight,0.75,0.5,0.5,0.5,10
+Tomato___Early_blight,Early blight,0.76,0.5,0.5,0.5,10
+Tomato___Early_blight,Early blight,0.77,0.4444444444444444,0.4,0.42105263157894735,9
+Tomato___Early_blight,Early blight,0.78,0.4444444444444444,0.4,0.42105263157894735,9
+Tomato___Early_blight,Early blight,0.79,0.4,0.2,0.26666666666666666,5
+Tomato___Early_blight,Early blight,0.8,0.4,0.2,0.26666666666666666,5
+Tomato___Early_blight,Early blight,0.81,0.4,0.2,0.26666666666666666,5
+Tomato___Early_blight,Early blight,0.82,0.4,0.2,0.26666666666666666,5
+Tomato___Early_blight,Early blight,0.83,0.4,0.2,0.26666666666666666,5
+Tomato___Early_blight,Early blight,0.84,0.4,0.2,0.26666666666666666,5
+Tomato___Early_blight,Early blight,0.85,0.5,0.2,0.2857142857142857,4
+Tomato___Early_blight,Early blight,0.86,0.5,0.2,0.2857142857142857,4
+Tomato___Early_blight,Early blight,0.87,0.5,0.1,0.16666666666666666,2
+Tomato___Early_blight,Early blight,0.88,0.5,0.1,0.16666666666666666,2
+Tomato___Early_blight,Early blight,0.89,1.0,0.1,0.18181818181818182,1
+Tomato___Early_blight,Early blight,0.9,1.0,0.1,0.18181818181818182,1
+Tomato___Early_blight,Early blight,0.91,1.0,0.1,0.18181818181818182,1
+Tomato___Early_blight,Early blight,0.92,1.0,0.1,0.18181818181818182,1
+Tomato___Early_blight,Early blight,0.93,0.0,0.0,0.0,0
+Tomato___Early_blight,Early blight,0.94,0.0,0.0,0.0,0
+Tomato___Early_blight,Early blight,0.95,0.0,0.0,0.0,0
+Tomato___Early_blight,Early blight,0.96,0.0,0.0,0.0,0
+Tomato___Early_blight,Early blight,0.97,0.0,0.0,0.0,0
+Tomato___Early_blight,Early blight,0.98,0.0,0.0,0.0,0
+Tomato___Early_blight,Early blight,0.99,0.0,0.0,0.0,0
+Tomato___Early_blight,Early blight,1.0,0.0,0.0,0.0,0
+Tomato___Late_blight,Late blight,0.0,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.01,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.02,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.03,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.04,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.05,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.06,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.07,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.08,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.09,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.1,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.11,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.12,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.13,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.14,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.15,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.16,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.17,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.18,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.19,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.2,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.21,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.22,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.23,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.24,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.25,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.26,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.27,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.28,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.29,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.3,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.31,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.32,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.33,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.34,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.35,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.36,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.37,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.38,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.39,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.4,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.41,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.42,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.43,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.44,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.45,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.46,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.47,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.48,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.49,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.5,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.51,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.52,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.53,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.54,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.55,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.56,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.57,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.58,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.59,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.6,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.61,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.62,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.63,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.64,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.65,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.66,0.27586206896551724,0.8,0.41025641025641024,29
+Tomato___Late_blight,Late blight,0.67,0.2857142857142857,0.8,0.42105263157894735,28
+Tomato___Late_blight,Late blight,0.68,0.2857142857142857,0.8,0.42105263157894735,28
+Tomato___Late_blight,Late blight,0.69,0.2857142857142857,0.8,0.42105263157894735,28
+Tomato___Late_blight,Late blight,0.7,0.2857142857142857,0.8,0.42105263157894735,28
+Tomato___Late_blight,Late blight,0.71,0.2857142857142857,0.8,0.42105263157894735,28
+Tomato___Late_blight,Late blight,0.72,0.2857142857142857,0.8,0.42105263157894735,28
+Tomato___Late_blight,Late blight,0.73,0.2916666666666667,0.7,0.4117647058823529,24
+Tomato___Late_blight,Late blight,0.74,0.2916666666666667,0.7,0.4117647058823529,24
+Tomato___Late_blight,Late blight,0.75,0.30434782608695654,0.7,0.42424242424242425,23
+Tomato___Late_blight,Late blight,0.76,0.30434782608695654,0.7,0.42424242424242425,23
+Tomato___Late_blight,Late blight,0.77,0.3333333333333333,0.7,0.45161290322580644,21
+Tomato___Late_blight,Late blight,0.78,0.3333333333333333,0.7,0.45161290322580644,21
+Tomato___Late_blight,Late blight,0.79,0.35714285714285715,0.5,0.4166666666666667,14
+Tomato___Late_blight,Late blight,0.8,0.35714285714285715,0.5,0.4166666666666667,14
+Tomato___Late_blight,Late blight,0.81,0.35714285714285715,0.5,0.4166666666666667,14
+Tomato___Late_blight,Late blight,0.82,0.35714285714285715,0.5,0.4166666666666667,14
+Tomato___Late_blight,Late blight,0.83,0.36363636363636365,0.4,0.38095238095238093,11
+Tomato___Late_blight,Late blight,0.84,0.4,0.4,0.4,10
+Tomato___Late_blight,Late blight,0.85,0.4444444444444444,0.4,0.42105263157894735,9
+Tomato___Late_blight,Late blight,0.86,0.4444444444444444,0.4,0.42105263157894735,9
+Tomato___Late_blight,Late blight,0.87,0.5,0.4,0.4444444444444444,8
+Tomato___Late_blight,Late blight,0.88,0.5,0.3,0.375,6
+Tomato___Late_blight,Late blight,0.89,0.6666666666666666,0.2,0.3076923076923077,3
+Tomato___Late_blight,Late blight,0.9,0.6666666666666666,0.2,0.3076923076923077,3
+Tomato___Late_blight,Late blight,0.91,0.5,0.1,0.16666666666666666,2
+Tomato___Late_blight,Late blight,0.92,0.5,0.1,0.16666666666666666,2
+Tomato___Late_blight,Late blight,0.93,0.5,0.1,0.16666666666666666,2
+Tomato___Late_blight,Late blight,0.94,0.5,0.1,0.16666666666666666,2
+Tomato___Late_blight,Late blight,0.95,0.0,0.0,0.0,1
+Tomato___Late_blight,Late blight,0.96,0.0,0.0,0.0,0
+Tomato___Late_blight,Late blight,0.97,0.0,0.0,0.0,0
+Tomato___Late_blight,Late blight,0.98,0.0,0.0,0.0,0
+Tomato___Late_blight,Late blight,0.99,0.0,0.0,0.0,0
+Tomato___Late_blight,Late blight,1.0,0.0,0.0,0.0,0
+Tomato___Leaf_Mold,Leaf Mold,0.0,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.01,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.02,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.03,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.04,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.05,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.06,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.07,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.08,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.09,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.1,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.11,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.12,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.13,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.14,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.15,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.16,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.17,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.18,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.19,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.2,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.21,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.22,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.23,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.24,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.25,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.26,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.27,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.28,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.29,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.3,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.31,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.32,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.33,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.34,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.35,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.36,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.37,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.38,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.39,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.4,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.41,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.42,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.43,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.44,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.45,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.46,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.47,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.48,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.49,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.5,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.51,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.52,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.53,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.54,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.55,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.56,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.57,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.58,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.59,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.6,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.61,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.62,0.21875,0.7,0.3333333333333333,32
+Tomato___Leaf_Mold,Leaf Mold,0.63,0.22580645161290322,0.7,0.34146341463414637,31
+Tomato___Leaf_Mold,Leaf Mold,0.64,0.22580645161290322,0.7,0.34146341463414637,31
+Tomato___Leaf_Mold,Leaf Mold,0.65,0.23333333333333334,0.7,0.35,30
+Tomato___Leaf_Mold,Leaf Mold,0.66,0.23333333333333334,0.7,0.35,30
+Tomato___Leaf_Mold,Leaf Mold,0.67,0.23333333333333334,0.7,0.35,30
+Tomato___Leaf_Mold,Leaf Mold,0.68,0.2413793103448276,0.7,0.358974358974359,29
+Tomato___Leaf_Mold,Leaf Mold,0.69,0.2916666666666667,0.7,0.4117647058823529,24
+Tomato___Leaf_Mold,Leaf Mold,0.7,0.2916666666666667,0.7,0.4117647058823529,24
+Tomato___Leaf_Mold,Leaf Mold,0.71,0.2916666666666667,0.7,0.4117647058823529,24
+Tomato___Leaf_Mold,Leaf Mold,0.72,0.2916666666666667,0.7,0.4117647058823529,24
+Tomato___Leaf_Mold,Leaf Mold,0.73,0.23076923076923078,0.3,0.2608695652173913,13
+Tomato___Leaf_Mold,Leaf Mold,0.74,0.23076923076923078,0.3,0.2608695652173913,13
+Tomato___Leaf_Mold,Leaf Mold,0.75,0.25,0.3,0.2727272727272727,12
+Tomato___Leaf_Mold,Leaf Mold,0.76,0.25,0.3,0.2727272727272727,12
+Tomato___Leaf_Mold,Leaf Mold,0.77,0.2,0.2,0.2,10
+Tomato___Leaf_Mold,Leaf Mold,0.78,0.2222222222222222,0.2,0.21052631578947367,9
+Tomato___Leaf_Mold,Leaf Mold,0.79,0.0,0.0,0.0,4
+Tomato___Leaf_Mold,Leaf Mold,0.8,0.0,0.0,0.0,4
+Tomato___Leaf_Mold,Leaf Mold,0.81,0.0,0.0,0.0,4
+Tomato___Leaf_Mold,Leaf Mold,0.82,0.0,0.0,0.0,4
+Tomato___Leaf_Mold,Leaf Mold,0.83,0.0,0.0,0.0,3
+Tomato___Leaf_Mold,Leaf Mold,0.84,0.0,0.0,0.0,3
+Tomato___Leaf_Mold,Leaf Mold,0.85,0.0,0.0,0.0,2
+Tomato___Leaf_Mold,Leaf Mold,0.86,0.0,0.0,0.0,2
+Tomato___Leaf_Mold,Leaf Mold,0.87,0.0,0.0,0.0,2
+Tomato___Leaf_Mold,Leaf Mold,0.88,0.0,0.0,0.0,2
+Tomato___Leaf_Mold,Leaf Mold,0.89,0.0,0.0,0.0,2
+Tomato___Leaf_Mold,Leaf Mold,0.9,0.0,0.0,0.0,2
+Tomato___Leaf_Mold,Leaf Mold,0.91,0.0,0.0,0.0,2
+Tomato___Leaf_Mold,Leaf Mold,0.92,0.0,0.0,0.0,0
+Tomato___Leaf_Mold,Leaf Mold,0.93,0.0,0.0,0.0,0
+Tomato___Leaf_Mold,Leaf Mold,0.94,0.0,0.0,0.0,0
+Tomato___Leaf_Mold,Leaf Mold,0.95,0.0,0.0,0.0,0
+Tomato___Leaf_Mold,Leaf Mold,0.96,0.0,0.0,0.0,0
+Tomato___Leaf_Mold,Leaf Mold,0.97,0.0,0.0,0.0,0
+Tomato___Leaf_Mold,Leaf Mold,0.98,0.0,0.0,0.0,0
+Tomato___Leaf_Mold,Leaf Mold,0.99,0.0,0.0,0.0,0
+Tomato___Leaf_Mold,Leaf Mold,1.0,0.0,0.0,0.0,0
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.0,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.01,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.02,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.03,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.04,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.05,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.06,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.07,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.08,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.09,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.1,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.11,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.12,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.13,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.14,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.15,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.16,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.17,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.18,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.19,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.2,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.21,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.22,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.23,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.24,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.25,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.26,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.27,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.28,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.29,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.3,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.31,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.32,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.33,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.34,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.35,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.36,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.37,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.38,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.39,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.4,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.41,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.42,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.43,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.44,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.45,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.46,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.47,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.48,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.49,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.5,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.51,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.52,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.53,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.54,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.55,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.56,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.57,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.58,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.59,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.6,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.61,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.62,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.63,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.64,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.65,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.66,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.67,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.68,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.69,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.7,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.71,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.72,0.5,0.6,0.5454545454545454,12
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.73,0.6666666666666666,0.6,0.631578947368421,9
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.74,0.6666666666666666,0.6,0.631578947368421,9
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.75,0.625,0.5,0.5555555555555556,8
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.76,0.625,0.5,0.5555555555555556,8
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.77,0.7142857142857143,0.5,0.5882352941176471,7
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.78,0.7142857142857143,0.5,0.5882352941176471,7
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.79,0.8,0.4,0.5333333333333333,5
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.8,0.8,0.4,0.5333333333333333,5
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.81,0.8,0.4,0.5333333333333333,5
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.82,0.75,0.3,0.42857142857142855,4
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.83,1.0,0.3,0.46153846153846156,3
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.84,1.0,0.3,0.46153846153846156,3
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.85,1.0,0.3,0.46153846153846156,3
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.86,1.0,0.3,0.46153846153846156,3
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.87,1.0,0.2,0.3333333333333333,2
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.88,1.0,0.2,0.3333333333333333,2
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.89,1.0,0.1,0.18181818181818182,1
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.9,1.0,0.1,0.18181818181818182,1
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.91,1.0,0.1,0.18181818181818182,1
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.92,1.0,0.1,0.18181818181818182,1
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.93,1.0,0.1,0.18181818181818182,1
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.94,1.0,0.1,0.18181818181818182,1
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.95,1.0,0.1,0.18181818181818182,1
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.96,0.0,0.0,0.0,0
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.97,0.0,0.0,0.0,0
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.98,0.0,0.0,0.0,0
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.99,0.0,0.0,0.0,0
+Tomato___Septoria_leaf_spot,Septoria leaf spot,1.0,0.0,0.0,0.0,0
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.0,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.01,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.02,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.03,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.04,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.05,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.06,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.07,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.08,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.09,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.1,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.11,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.12,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.13,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.14,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.15,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.16,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.17,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.18,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.19,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.2,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.21,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.22,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.23,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.24,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.25,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.26,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.27,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.28,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.29,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.3,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.31,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.32,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.33,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.34,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.35,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.36,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.37,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.38,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.39,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.4,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.41,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.42,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.43,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.44,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.45,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.46,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.47,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.48,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.49,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.5,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.51,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.52,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.53,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.54,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.55,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.56,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.57,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.58,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.59,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.6,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.61,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.62,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.63,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.64,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.65,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.66,0.11267605633802817,0.8,0.19753086419753085,71
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.67,0.11428571428571428,0.8,0.2,70
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.68,0.11594202898550725,0.8,0.20253164556962025,69
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.69,0.11764705882352941,0.8,0.20512820512820512,68
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.7,0.11764705882352941,0.8,0.20512820512820512,68
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.71,0.11940298507462686,0.8,0.2077922077922078,67
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.72,0.11940298507462686,0.8,0.2077922077922078,67
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.73,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.74,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.75,0.11864406779661017,0.7,0.2028985507246377,59
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.76,0.11864406779661017,0.7,0.2028985507246377,59
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.77,0.125,0.7,0.21212121212121213,56
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.78,0.125,0.7,0.21212121212121213,56
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.79,0.1590909090909091,0.7,0.25925925925925924,44
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.8,0.1590909090909091,0.7,0.25925925925925924,44
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.81,0.1590909090909091,0.7,0.25925925925925924,44
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.82,0.13953488372093023,0.6,0.22641509433962265,43
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.83,0.13513513513513514,0.5,0.2127659574468085,37
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.84,0.1388888888888889,0.5,0.21739130434782608,36
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.85,0.07142857142857142,0.2,0.10526315789473684,28
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.86,0.07142857142857142,0.2,0.10526315789473684,28
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.87,0.045454545454545456,0.1,0.0625,22
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.88,0.0,0.0,0.0,21
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.89,0.0,0.0,0.0,16
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.9,0.0,0.0,0.0,16
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.91,0.0,0.0,0.0,13
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.92,0.0,0.0,0.0,9
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.93,0.0,0.0,0.0,8
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.94,0.0,0.0,0.0,4
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.95,0.0,0.0,0.0,2
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.96,0.0,0.0,0.0,0
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.97,0.0,0.0,0.0,0
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.98,0.0,0.0,0.0,0
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.99,0.0,0.0,0.0,0
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,1.0,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.0,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.01,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.02,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.03,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.04,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.05,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.06,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.07,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.08,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.09,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.1,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.11,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.12,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.13,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.14,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.15,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.16,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.17,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.18,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.19,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.2,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.21,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.22,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.23,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.24,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.25,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.26,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.27,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.28,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.29,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.3,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.31,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.32,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.33,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.34,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.35,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.36,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.37,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.38,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.39,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.4,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.41,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.42,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.43,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.44,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.45,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.46,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.47,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.48,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.49,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.5,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.51,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.52,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.53,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.54,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.55,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.56,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.57,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.58,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.59,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.6,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.61,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.62,0.1111111111111111,0.1,0.10526315789473684,9
+Tomato___Target_Spot,Target Spot,0.63,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.64,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.65,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.66,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.67,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.68,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.69,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.7,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.71,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.72,0.14285714285714285,0.1,0.11764705882352941,7
+Tomato___Target_Spot,Target Spot,0.73,0.3333333333333333,0.1,0.15384615384615385,3
+Tomato___Target_Spot,Target Spot,0.74,0.3333333333333333,0.1,0.15384615384615385,3
+Tomato___Target_Spot,Target Spot,0.75,0.3333333333333333,0.1,0.15384615384615385,3
+Tomato___Target_Spot,Target Spot,0.76,0.3333333333333333,0.1,0.15384615384615385,3
+Tomato___Target_Spot,Target Spot,0.77,0.3333333333333333,0.1,0.15384615384615385,3
+Tomato___Target_Spot,Target Spot,0.78,0.3333333333333333,0.1,0.15384615384615385,3
+Tomato___Target_Spot,Target Spot,0.79,0.5,0.1,0.16666666666666666,2
+Tomato___Target_Spot,Target Spot,0.8,0.5,0.1,0.16666666666666666,2
+Tomato___Target_Spot,Target Spot,0.81,0.5,0.1,0.16666666666666666,2
+Tomato___Target_Spot,Target Spot,0.82,0.5,0.1,0.16666666666666666,2
+Tomato___Target_Spot,Target Spot,0.83,1.0,0.1,0.18181818181818182,1
+Tomato___Target_Spot,Target Spot,0.84,1.0,0.1,0.18181818181818182,1
+Tomato___Target_Spot,Target Spot,0.85,1.0,0.1,0.18181818181818182,1
+Tomato___Target_Spot,Target Spot,0.86,1.0,0.1,0.18181818181818182,1
+Tomato___Target_Spot,Target Spot,0.87,1.0,0.1,0.18181818181818182,1
+Tomato___Target_Spot,Target Spot,0.88,1.0,0.1,0.18181818181818182,1
+Tomato___Target_Spot,Target Spot,0.89,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.9,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.91,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.92,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.93,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.94,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.95,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.96,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.97,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.98,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,0.99,0.0,0.0,0.0,0
+Tomato___Target_Spot,Target Spot,1.0,0.0,0.0,0.0,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.0,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.01,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.02,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.03,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.04,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.05,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.06,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.07,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.08,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.09,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.1,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.11,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.12,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.13,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.14,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.15,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.16,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.17,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.18,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.19,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.2,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.21,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.22,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.23,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.24,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.25,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.26,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.27,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.28,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.29,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.3,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.31,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.32,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.33,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.34,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.35,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.36,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.37,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.38,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.39,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.4,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.41,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.42,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.43,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.44,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.45,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.46,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.47,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.48,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.49,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.5,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.51,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.52,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.53,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.54,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.55,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.56,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.57,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.58,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.59,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.6,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.61,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.62,0.225,0.9,0.36,40
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.63,0.24324324324324326,0.9,0.3829787234042553,37
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.64,0.24324324324324326,0.9,0.3829787234042553,37
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.65,0.24324324324324326,0.9,0.3829787234042553,37
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.66,0.24324324324324326,0.9,0.3829787234042553,37
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.67,0.25,0.9,0.391304347826087,36
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.68,0.25,0.9,0.391304347826087,36
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.69,0.25,0.9,0.391304347826087,36
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.7,0.25,0.9,0.391304347826087,36
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.71,0.2571428571428571,0.9,0.4,35
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.72,0.2571428571428571,0.9,0.4,35
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.73,0.34782608695652173,0.8,0.48484848484848486,23
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.74,0.36363636363636365,0.8,0.5,22
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.75,0.36363636363636365,0.8,0.5,22
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.76,0.36363636363636365,0.8,0.5,22
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.77,0.36363636363636365,0.8,0.5,22
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.78,0.36363636363636365,0.8,0.5,22
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.79,0.4375,0.7,0.5384615384615384,16
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.8,0.4666666666666667,0.7,0.56,15
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.81,0.4666666666666667,0.7,0.56,15
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.82,0.4666666666666667,0.7,0.56,15
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.83,0.5,0.7,0.5833333333333334,14
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.84,0.5384615384615384,0.7,0.6086956521739131,13
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.85,0.5384615384615384,0.7,0.6086956521739131,13
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.86,0.5384615384615384,0.7,0.6086956521739131,13
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.87,0.5,0.6,0.5454545454545454,12
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.88,0.6666666666666666,0.6,0.631578947368421,9
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.89,0.5714285714285714,0.4,0.47058823529411764,7
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.9,0.6666666666666666,0.4,0.5,6
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.91,0.6,0.3,0.4,5
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.92,0.6666666666666666,0.2,0.3076923076923077,3
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.93,0.5,0.1,0.16666666666666666,2
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.94,0.0,0.0,0.0,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.95,0.0,0.0,0.0,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.96,0.0,0.0,0.0,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.97,0.0,0.0,0.0,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.98,0.0,0.0,0.0,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.99,0.0,0.0,0.0,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,1.0,0.0,0.0,0.0,0
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.0,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.01,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.02,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.03,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.04,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.05,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.06,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.07,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.08,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.09,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.1,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.11,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.12,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.13,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.14,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.15,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.16,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.17,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.18,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.19,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.2,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.21,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.22,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.23,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.24,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.25,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.26,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.27,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.28,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.29,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.3,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.31,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.32,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.33,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.34,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.35,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.36,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.37,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.38,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.39,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.4,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.41,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.42,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.43,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.44,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.45,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.46,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.47,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.48,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.49,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.5,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.51,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.52,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.53,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.54,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.55,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.56,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.57,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.58,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.59,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.6,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.61,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.62,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.63,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.64,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.65,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.66,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.67,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.68,0.11475409836065574,0.7,0.19718309859154928,61
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.69,0.11666666666666667,0.7,0.2,60
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.7,0.11666666666666667,0.7,0.2,60
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.71,0.1206896551724138,0.7,0.20588235294117646,58
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.72,0.1206896551724138,0.7,0.20588235294117646,58
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.73,0.1346153846153846,0.7,0.22580645161290322,52
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.74,0.1346153846153846,0.7,0.22580645161290322,52
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.75,0.1346153846153846,0.7,0.22580645161290322,52
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.76,0.1346153846153846,0.7,0.22580645161290322,52
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.77,0.1346153846153846,0.7,0.22580645161290322,52
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.78,0.1346153846153846,0.7,0.22580645161290322,52
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.79,0.14893617021276595,0.7,0.24561403508771928,47
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.8,0.14893617021276595,0.7,0.24561403508771928,47
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.81,0.14893617021276595,0.7,0.24561403508771928,47
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.82,0.14893617021276595,0.7,0.24561403508771928,47
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.83,0.16279069767441862,0.7,0.2641509433962264,43
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.84,0.16666666666666666,0.7,0.2692307692307692,42
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.85,0.1794871794871795,0.7,0.2857142857142857,39
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.86,0.1794871794871795,0.7,0.2857142857142857,39
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.87,0.21875,0.7,0.3333333333333333,32
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.88,0.22580645161290322,0.7,0.34146341463414637,31
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.89,0.23076923076923078,0.6,0.3333333333333333,26
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.9,0.23076923076923078,0.6,0.3333333333333333,26
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.91,0.11764705882352941,0.2,0.14814814814814814,17
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.92,0.08333333333333333,0.1,0.09090909090909091,12
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.93,0.08333333333333333,0.1,0.09090909090909091,12
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.94,0.0,0.0,0.0,3
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.95,0.0,0.0,0.0,1
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.96,0.0,0.0,0.0,0
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.97,0.0,0.0,0.0,0
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.98,0.0,0.0,0.0,0
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.99,0.0,0.0,0.0,0
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,1.0,0.0,0.0,0.0,0

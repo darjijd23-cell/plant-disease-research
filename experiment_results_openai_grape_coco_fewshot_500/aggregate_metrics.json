@@ -1,0 +1,22 @@
+{
+  "model": "OpenAI vision few-shot (in-context)",
+  "images_evaluated": 402,
+  "threshold": 0.7,
+  "label_count": 4,
+  "labelwise_accuracy": 0.6349502487562189,
+  "exact_match_accuracy": 0.18159203980099503,
+  "hamming_loss": 0.3650497512437811,
+  "micro_precision": 0.9333333333333333,
+  "micro_recall": 0.41219768664563616,
+  "micro_f1": 0.5718453683442742,
+  "macro_precision": 0.8679947129909366,
+  "macro_recall": 0.2818221949355263,
+  "macro_f1": 0.342006753211511,
+  "note": "Multi-label image-level metrics from COCO annotations; not object-detection mAP. Healthy leaf instances can co-occur with disease labels.",
+  "test_images_planned": 500,
+  "prediction_rows_saved": 414,
+  "images_scored": 402,
+  "images_unscored": 98,
+  "api_or_parse_errors_saved": 12,
+  "run_status": "partial_api_credits_exhausted"
+}

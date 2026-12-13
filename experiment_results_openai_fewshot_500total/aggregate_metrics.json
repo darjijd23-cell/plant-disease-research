@@ -1,0 +1,72 @@
+{
+  "model": "gpt-5.6-terra",
+  "protocol": "5 labeled examples per class in every request; in-context few-shot, no weight fine-tuning",
+  "crops": [
+    "Potato",
+    "Peach",
+    "Apple"
+  ],
+  "test_images_total": 500,
+  "test_images_scored": 500,
+  "correct_predictions": 479,
+  "accuracy_all_images": 0.958,
+  "macro_f1_mean_across_all_9_classes": 0.9503254763260303,
+  "weighted_f1_pooled_by_class_support": 0.9577485013947415,
+  "support_images_per_prompt": {
+    "Potato": 15,
+    "Peach": 10,
+    "Apple": 20
+  },
+  "test_images_by_crop": {
+    "Potato": 167,
+    "Peach": 167,
+    "Apple": 166
+  },
+  "api_calls": 500,
+  "parse_errors": 0,
+  "by_crop": [
+    {
+      "test_images_scored": 167,
+      "test_images_selected": 167,
+      "accuracy": 0.9640718562874252,
+      "macro_precision": 0.9658119658119658,
+      "macro_recall": 0.9642857142857143,
+      "macro_f1": 0.9642401021711366,
+      "weighted_f1": 0.9640259710464129,
+      "support_images": 15,
+      "plant": "Potato",
+      "support_per_class": 5,
+      "support_images_per_prompt": 15,
+      "api_calls": 167
+    },
+    {
+      "test_images_scored": 167,
+      "test_images_selected": 167,
+      "accuracy": 0.9880239520958084,
+      "macro_precision": 0.9882352941176471,
+      "macro_recall": 0.9880952380952381,
+      "macro_f1": 0.9880235226620768,
+      "weighted_f1": 0.9880230932283454,
+      "support_images": 10,
+      "plant": "Peach",
+      "support_per_class": 5,
+      "support_images_per_prompt": 10,
+      "api_calls": 167
+    },
+    {
+      "test_images_scored": 166,
+      "test_images_selected": 166,
+      "accuracy": 0.9216867469879518,
+      "macro_precision": 0.9216422466422467,
+      "macro_recall": 0.9217479674796748,
+      "macro_f1": 0.9210404837741771,
+      "weighted_f1": 0.9209762467679887,
+      "support_images": 20,
+      "plant": "Apple",
+      "support_per_class": 5,
+      "support_images_per_prompt": 20,
+      "api_calls": 166
+    }
+  ],
+  "interpretation": "Pooled image accuracy is an image-count-weighted descriptive summary across three separate crop-specific classification tasks; macro F1 averages the nine class rows. The models/prompts remain crop-specific."
+}

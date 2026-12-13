@@ -1,0 +1,43 @@
+plant,split,class,images
+Apple,train,Apple___Apple_scab,140
+Apple,train,Apple___Black_rot,140
+Apple,train,Apple___Cedar_apple_rust,140
+Apple,validation,Apple___Apple_scab,30
+Apple,validation,Apple___Black_rot,30
+Apple,validation,Apple___Cedar_apple_rust,30
+Apple,test,Apple___Apple_scab,30
+Apple,test,Apple___Black_rot,30
+Apple,test,Apple___Cedar_apple_rust,30
+Strawberry,train,Strawberry___Leaf_scorch,140
+Strawberry,train,Strawberry___healthy,140
+Strawberry,validation,Strawberry___Leaf_scorch,30
+Strawberry,validation,Strawberry___healthy,30
+Strawberry,test,Strawberry___Leaf_scorch,30
+Strawberry,test,Strawberry___healthy,30
+Tomato,train,Tomato___Bacterial_spot,140
+Tomato,train,Tomato___Early_blight,140
+Tomato,train,Tomato___Late_blight,140
+Tomato,train,Tomato___Leaf_Mold,140
+Tomato,train,Tomato___Septoria_leaf_spot,140
+Tomato,train,Tomato___Spider_mites Two-spotted_spider_mite,140
+Tomato,train,Tomato___Target_Spot,140
+Tomato,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus,140
+Tomato,train,Tomato___Tomato_mosaic_virus,140
+Tomato,validation,Tomato___Bacterial_spot,30
+Tomato,validation,Tomato___Early_blight,30
+Tomato,validation,Tomato___Late_blight,30
+Tomato,validation,Tomato___Leaf_Mold,30
+Tomato,validation,Tomato___Septoria_leaf_spot,30
+Tomato,validation,Tomato___Spider_mites Two-spotted_spider_mite,30
+Tomato,validation,Tomato___Target_Spot,30
+Tomato,validation,Tomato___Tomato_Yellow_Leaf_Curl_Virus,30
+Tomato,validation,Tomato___Tomato_mosaic_virus,30
+Tomato,test,Tomato___Bacterial_spot,30
+Tomato,test,Tomato___Early_blight,30
+Tomato,test,Tomato___Late_blight,30
+Tomato,test,Tomato___Leaf_Mold,30
+Tomato,test,Tomato___Septoria_leaf_spot,30
+Tomato,test,Tomato___Spider_mites Two-spotted_spider_mite,30
+Tomato,test,Tomato___Target_Spot,30
+Tomato,test,Tomato___Tomato_Yellow_Leaf_Curl_Virus,30
+Tomato,test,Tomato___Tomato_mosaic_virus,30

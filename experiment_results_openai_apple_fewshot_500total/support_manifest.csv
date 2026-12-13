@@ -1,0 +1,21 @@
+image_path,class_name,class_display
+datasets/PlantVillage/raw/color\Apple___Apple_scab\fdc58f83-8a94-4f0c-aefe-c6f2b5028682___FREC_Scab 3014.JPG,Apple___Apple_scab,Apple scab
+datasets/PlantVillage/raw/color\Apple___Apple_scab\13b16e68-c82c-4de8-ab34-877ff352e821___FREC_Scab 3180.JPG,Apple___Apple_scab,Apple scab
+datasets/PlantVillage/raw/color\Apple___Apple_scab\f0963f8c-18f5-42db-853a-8d52d40d8c07___FREC_Scab 2956.JPG,Apple___Apple_scab,Apple scab
+datasets/PlantVillage/raw/color\Apple___Apple_scab\9a544639-1fc6-4c45-88e4-3049c2bc0814___FREC_Scab 3439.JPG,Apple___Apple_scab,Apple scab
+datasets/PlantVillage/raw/color\Apple___Apple_scab\b02a7f1d-3cfc-489e-9e74-983059c6980d___FREC_Scab 3244.JPG,Apple___Apple_scab,Apple scab
+datasets/PlantVillage/raw/color\Apple___Black_rot\723e8edc-3701-4ba1-bda2-7e0ebd535797___JR_FrgE.S 2837.JPG,Apple___Black_rot,Black rot
+datasets/PlantVillage/raw/color\Apple___Black_rot\53c066d8-f232-4312-bc1b-dd831ba73784___JR_FrgE.S 3065.JPG,Apple___Black_rot,Black rot
+datasets/PlantVillage/raw/color\Apple___Black_rot\a716360d-b3c2-4fcb-9ac0-98c5f3cc429b___JR_FrgE.S 2810.JPG,Apple___Black_rot,Black rot
+datasets/PlantVillage/raw/color\Apple___Black_rot\e6ea57b6-04c9-4873-83d5-f6d859d54dbb___JR_FrgE.S 2848.JPG,Apple___Black_rot,Black rot
+datasets/PlantVillage/raw/color\Apple___Black_rot\62da4031-70ae-4d8b-8beb-c5dc7b9b12f0___JR_FrgE.S 2832.JPG,Apple___Black_rot,Black rot
+datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\ee625c73-927a-4959-ac97-d98a753ae99c___FREC_C.Rust 9904.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\1b567c7d-1041-4240-a56c-8ea94e6252b4___FREC_C.Rust 4245.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\71c08a14-4875-40dc-b35c-8216951ffd8a___FREC_C.Rust 0195.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\43850a33-b2c2-4d67-aa90-685f8f76da3a___FREC_C.Rust 3664.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\1ec3e679-2b1e-4243-9e62-67f8f04314b3___FREC_C.Rust 4328.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+datasets/PlantVillage/raw/color\Apple___healthy\c3dfce5d-2232-4b97-8821-6f5c32553fb7___RS_HL 8149.JPG,Apple___healthy,Healthy
+datasets/PlantVillage/raw/color\Apple___healthy\30fb851f-052b-4b63-bc29-6d824a764fd5___RS_HL 5916.JPG,Apple___healthy,Healthy
+datasets/PlantVillage/raw/color\Apple___healthy\f1ff3bc9-8483-4255-a252-95433e00d5e2___RS_HL 7509.JPG,Apple___healthy,Healthy
+datasets/PlantVillage/raw/color\Apple___healthy\1a905d2f-3b54-41b4-bab8-3c2b0845a91d___RS_HL 7958.JPG,Apple___healthy,Healthy
+datasets/PlantVillage/raw/color\Apple___healthy\e35729f0-09b8-4cd4-a04c-30c9b49095c5___RS_HL 6068.JPG,Apple___healthy,Healthy

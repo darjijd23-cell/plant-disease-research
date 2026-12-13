@@ -1,0 +1,15 @@
+{
+  "plant": "potato",
+  "model": "gpt-5.6-terra",
+  "protocol": "five labeled in-context reference images per class, one held-out query image per request; no weight fine-tuning",
+  "support_per_class": 5,
+  "support_images_total": 15,
+  "test_images_total": 167,
+  "test_images_by_class": {
+    "Potato___Early_blight": 56,
+    "Potato___Late_blight": 56,
+    "Potato___healthy": 55
+  },
+  "seed": 42,
+  "planned_api_calls": 167
+}

@@ -1,0 +1,9 @@
+class,actual,predicted_absent,predicted_present
+black_rot,Absent,190,0
+black_rot,Present,208,4
+esca,Absent,277,1
+esca,Present,120,4
+powdery_mildew,Absent,161,26
+powdery_mildew,Present,161,54
+healthy,Absent,1,1
+healthy,Present,70,330

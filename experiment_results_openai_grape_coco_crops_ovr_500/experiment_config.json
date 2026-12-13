@@ -1,0 +1,28 @@
+{
+  "dataset": "datasets/grape-disease-sam3-Nov 2026 Vz 2.v1i.coco",
+  "crop_root": "data/grape_coco_leaf_crops_ovr_500",
+  "source_test_partition": "train",
+  "reference_partition": "valid",
+  "test_crop_count": 500,
+  "test_category_distribution": {
+    "black_rot": 125,
+    "esca": 125,
+    "powdery_mildew": 125,
+    "healthy": 125
+  },
+  "test_distinct_source_images": 500,
+  "reference_crop_count": 21,
+  "reference_source_images": 21,
+  "reference_category_distribution": {
+    "esca": 3,
+    "black_rot": 6,
+    "powdery_mildew": 5,
+    "healthy": 7
+  },
+  "threshold": 0.7,
+  "random_seed": 42,
+  "crop_margin": 0.1,
+  "model": "gpt-5.6-terra",
+  "training_semantics": "In-context visual references in each query; no fine-tuning of OpenAI model weights.",
+  "evaluation_unit": "one annotated leaf bounding-box crop per source image; per-category one-vs-rest metrics"
+}

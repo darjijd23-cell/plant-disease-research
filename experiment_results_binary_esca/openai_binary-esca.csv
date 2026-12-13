@@ -1,0 +1,281 @@
+experiment_id,image_path,actual_class,actual_disease,plant_prediction,disease_prediction,health_status,predicted_class,is_esca,alternative_disease,confidence,reason,disease_checks,parse_error,raw_response
+1,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\34178501-152f-49b7-aaf6-cc16131cdb72___FAM_B.Msls 1220.JPG,Grape___Esca,Esca,Grape,Healthy,not_esca,Unknown,False,Healthy,0.02,"Dark green leaf lacks broad interveinal yellow, red-brown, or necrotic tiger-striping; surface speckling appears consistent with glare or texture.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.02,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Dark green leaf lacks broad interveinal yellow, red-brown, or necrotic tiger-striping; surface speckling appears consistent with glare or texture.""
+}"
+2,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f18ca6c7-365a-49a7-bea2-4b1928c1fedd___FAM_B.Msls 4470.JPG,Grape___Esca,Esca,Grape,Other,not_esca,Unknown,False,Other,0.08,"Leaf has extensive white powdery surface growth with scattered reddish-brown patches, not broad interveinal yellow-red-brown tiger striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.08,
+  ""alternative_disease"": ""Other"",
+  ""reason"": ""Leaf has extensive white powdery surface growth with scattered reddish-brown patches, not broad interveinal yellow-red-brown tiger striping.""
+}"
+3,datasets/PlantVillage/raw/color\Grape___Black_rot\6acf2de1-9910-489e-b856-95bc36d5e37d___FAM_B.Rot 0754.JPG,Grape___Black_rot,Black rot,Grape,Black rot,not_esca,Unknown,False,Black rot,0.08,"Multiple discrete reddish-brown circular lesions and marginal necrosis are present, without broad interveinal pale-yellow and necrotic tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.08,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Multiple discrete reddish-brown circular lesions and marginal necrosis are present, without broad interveinal pale-yellow and necrotic tiger-striping.""
+}"
+4,datasets/PlantVillage/raw/color\Grape___Black_rot\590a10cc-dab5-4294-93ae-2c6ee606f9b7___FAM_B.Rot 3288.JPG,Grape___Black_rot,Black rot,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,"Leaf has scattered discrete round brown lesions with darker margins, not broad interveinal yellow-red-brown tiger striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf has scattered discrete round brown lesions with darker margins, not broad interveinal yellow-red-brown tiger striping.""
+}"
+5,datasets/PlantVillage/raw/color\Grape___healthy\18fd5d50-f80c-426c-bfdb-5ca325065f24___Mt.N.V_HL 6024.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Leaf is uniformly green with intact tissue and no broad interveinal yellow, red-brown, or necrotic tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf is uniformly green with intact tissue and no broad interveinal yellow, red-brown, or necrotic tiger-striping.""
+}"
+6,datasets/PlantVillage/raw/color\Grape___healthy\edaa5185-4c46-42f4-98c9-cb17830c6fcf___Mt.N.V_HL 8977.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Leaf appears uniformly green with normal venation and no broad interveinal yellow, red-brown, or necrotic tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf appears uniformly green with normal venation and no broad interveinal yellow, red-brown, or necrotic tiger-striping.""
+}"
+7,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\4fb37ee9-170c-4edf-88a1-60f2d0b245be___FAM_L.Blight 1560.JPG,Grape___Leaf_blight,Leaf blight,Grape,Black rot,not_esca,Unknown,False,Black rot,0.08,"Scattered small dark circular lesions and mild marginal yellowing are present, without broad interveinal pale-to-brown tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.08,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Scattered small dark circular lesions and mild marginal yellowing are present, without broad interveinal pale-to-brown tiger-striping.""
+}"
+8,datasets/PlantVillage/raw/color\Grape___Black_rot\2967ce16-10d0-4a61-90af-4d5092c1538e___FAM_B.Rot 3054.JPG,Grape___Black_rot,Black rot,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,Leaf is mostly healthy green with several small circular brown lesions; no broad interveinal yellow-red-brown tiger-striping.,,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf is mostly healthy green with several small circular brown lesions; no broad interveinal yellow-red-brown tiger-striping.""
+}"
+9,datasets/PlantVillage/raw/color\Grape___healthy\1c3b3f51-d8c9-4bc5-899c-dd50e107f074___Mt.N.V_HL 6027.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Leaf is uniformly green with intact veins and no broad interveinal yellow, red-brown, or necrotic tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf is uniformly green with intact veins and no broad interveinal yellow, red-brown, or necrotic tiger-striping.""
+}"
+10,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\4cd25f42-7cda-4507-a1bd-a03b5f439ef5___FAM_L.Blight 4566.JPG,Grape___Leaf_blight,Leaf blight,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,"Leaf has scattered small circular dark spots with pale centers, not broad interveinal yellow-red-brown tiger striping characteristic of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf has scattered small circular dark spots with pale centers, not broad interveinal yellow-red-brown tiger striping characteristic of Esca.""
+}"
+11,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\cf52cd17-7166-4fee-a861-465425a83baf___FAM_L.Blight 3632.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,not_esca,Unknown,False,Leaf blight,0.12,Diffuse yellowing with scattered dark marginal lesions lacks broad interveinal red-brown tiger-striping characteristic of Esca.,,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.12,
+  ""alternative_disease"": ""Leaf blight"",
+  ""reason"": ""Diffuse yellowing with scattered dark marginal lesions lacks broad interveinal red-brown tiger-striping characteristic of Esca.""
+}"
+12,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\5c124bf5-c993-48a4-9e84-9c545324a57c___FAM_B.Msls 1795.JPG,Grape___Esca,Esca,Grape,Black rot,not_esca,Unknown,False,Black rot,0.02,Numerous discrete reddish-brown circular lesions are present without broad interveinal yellow-brown tiger striping characteristic of Esca.,,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.02,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Numerous discrete reddish-brown circular lesions are present without broad interveinal yellow-brown tiger striping characteristic of Esca.""
+}"
+13,datasets/PlantVillage/raw/color\Grape___Black_rot\b88e508b-a46e-47fe-96b1-050985624390___FAM_B.Rot 3522.JPG,Grape___Black_rot,Black rot,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,"Leaf has scattered small round brown lesions, without broad interveinal yellow-red-brown tiger striping characteristic of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf has scattered small round brown lesions, without broad interveinal yellow-red-brown tiger striping characteristic of Esca.""
+}"
+14,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\a9c04a45-3472-420a-aabb-7537155163f5___FAM_L.Blight 4529.JPG,Grape___Leaf_blight,Leaf blight,Grape,Black rot,not_esca,Unknown,False,Black rot,0.08,"Leaf has numerous discrete dark brown spots and blotches with yellowing, not broad interveinal pale-to-necrotic tiger striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.08,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf has numerous discrete dark brown spots and blotches with yellowing, not broad interveinal pale-to-necrotic tiger striping.""
+}"
+15,datasets/PlantVillage/raw/color\Grape___Black_rot\de422312-2639-46bf-86f4-e8f81a97f296___FAM_B.Rot 0646.JPG,Grape___Black_rot,Black rot,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,"Leaf has scattered small circular brown lesions, some with darker margins, not broad interveinal yellow-red-brown tiger striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf has scattered small circular brown lesions, some with darker margins, not broad interveinal yellow-red-brown tiger striping.""
+}"
+16,datasets/PlantVillage/raw/color\Grape___Black_rot\0baabe1e-b188-4c55-8f61-0f484f90c73b___FAM_B.Rot 3532.JPG,Grape___Black_rot,Black rot,Grape,Healthy,not_esca,Unknown,False,Healthy,0.03,Leaf is largely uniformly green with minor edge damage and isolated spots; no broad interveinal yellow-red-brown tiger-striping.,,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf is largely uniformly green with minor edge damage and isolated spots; no broad interveinal yellow-red-brown tiger-striping.""
+}"
+17,datasets/PlantVillage/raw/color\Grape___healthy\698a1cd5-2ad0-4a76-bb73-65918083df56___Mt.N.V_HL 6160.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Leaf is uniformly green without broad interveinal yellow, red-brown, or necrotic tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf is uniformly green without broad interveinal yellow, red-brown, or necrotic tiger-striping.""
+}"
+18,datasets/PlantVillage/raw/color\Grape___Black_rot\0e143d33-adc0-41af-92e2-d0bb712d7b72___FAM_B.Rot 5047.JPG,Grape___Black_rot,Black rot,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,Leaf has a few isolated round dark brown spots without broad interveinal yellow-red necrotic tiger striping.,,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf has a few isolated round dark brown spots without broad interveinal yellow-red necrotic tiger striping.""
+}"
+19,datasets/PlantVillage/raw/color\Grape___Black_rot\636b8472-ce10-4889-a68f-c71d407768e6___FAM_B.Rot 3573.JPG,Grape___Black_rot,Black rot,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,Multiple small dark reddish-brown lesions are present without broad interveinal yellow-red-brown tiger striping characteristic of Esca.,,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Multiple small dark reddish-brown lesions are present without broad interveinal yellow-red-brown tiger striping characteristic of Esca.""
+}"
+20,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\cfb8bc8a-aa2e-4e56-a858-3c02cd20ff36___FAM_B.Msls 4269.JPG,Grape___Esca,Esca,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,Multiple discrete reddish-brown circular lesions are present; broad interveinal yellow-brown tiger-striping typical of Esca is absent.,,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Multiple discrete reddish-brown circular lesions are present; broad interveinal yellow-brown tiger-striping typical of Esca is absent.""
+}"
+21,datasets/PlantVillage/raw/color\Grape___healthy\63e38ffd-dfb4-4fc0-aee2-0e6da78a9915___Mt.N.V_HL 6028.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Uniform green grape leaf with no broad interveinal yellow, red-brown, or necrotic tiger-stripe pattern.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Uniform green grape leaf with no broad interveinal yellow, red-brown, or necrotic tiger-stripe pattern.""
+}"
+22,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\6859994c-de46-4b2a-9efd-9ae52f56f1c7___FAM_B.Msls 0972.JPG,Grape___Esca,Esca,Grape,Other,not_esca,Unknown,False,Other,0.01,"Leaf is severely puckered with numerous raised red-green blister-like spots, not broad interveinal yellow-brown tiger-striping characteristic of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Other"",
+  ""reason"": ""Leaf is severely puckered with numerous raised red-green blister-like spots, not broad interveinal yellow-brown tiger-striping characteristic of Esca.""
+}"
+23,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\cfe478f6-9bc2-4c85-9405-dc94c520a1ad___FAM_L.Blight 4713.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,not_esca,Unknown,False,Leaf blight,0.08,"Numerous scattered dark brown irregular lesions and edge necrosis are present, without broad interveinal yellow-red tiger-striping typical of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.08,
+  ""alternative_disease"": ""Leaf blight"",
+  ""reason"": ""Numerous scattered dark brown irregular lesions and edge necrosis are present, without broad interveinal yellow-red tiger-striping typical of Esca.""
+}"
+24,datasets/PlantVillage/raw/color\Grape___healthy\b6c619c6-fd1e-41f3-80c8-8b35c2fa87ee___Mt.N.V_HL 8973.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Leaf is uniformly green without broad interveinal yellow, red-brown, or necrotic tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf is uniformly green without broad interveinal yellow, red-brown, or necrotic tiger-striping.""
+}"
+25,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\2105463c-cf7a-411f-8254-6618685b4147___FAM_B.Msls 0948.JPG,Grape___Esca,Esca,Grape,Leaf blight,not_esca,Unknown,False,Leaf blight,0.22,"Multiple irregular dark reddish-brown lesions and marginal necrosis are present, without broad interveinal yellow-green and necrotic tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.22,
+  ""alternative_disease"": ""Leaf blight"",
+  ""reason"": ""Multiple irregular dark reddish-brown lesions and marginal necrosis are present, without broad interveinal yellow-green and necrotic tiger-striping.""
+}"
+26,datasets/PlantVillage/raw/color\Grape___healthy\198fbad6-0192-4263-96c8-74c330667d61___Mt.N.V_HL 9032.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Leaf appears uniformly green with intact veins and no broad interveinal yellow, red-brown, or necrotic tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf appears uniformly green with intact veins and no broad interveinal yellow, red-brown, or necrotic tiger-striping.""
+}"
+27,datasets/PlantVillage/raw/color\Grape___healthy\6c83cc71-8d08-4568-8dc5-5a30c653c564___Mt.N.V_HL 9003.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Leaf is uniformly green with intact venation and no broad interveinal yellow, red-brown, or necrotic tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf is uniformly green with intact venation and no broad interveinal yellow, red-brown, or necrotic tiger-striping.""
+}"
+28,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\6beb03fa-2945-4c75-bf52-c10a3dd6606e___FAM_L.Blight 0770.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,not_esca,Unknown,False,Leaf blight,0.22,"Numerous irregular dark brown lesions and mottled yellowing appear spot-like and merging, without the broad interveinal tiger-striping characteristic of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.22,
+  ""alternative_disease"": ""Leaf blight"",
+  ""reason"": ""Numerous irregular dark brown lesions and mottled yellowing appear spot-like and merging, without the broad interveinal tiger-striping characteristic of Esca.""
+}"
+29,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\29aa9647-37c9-4f10-8afd-1d06168d871c___FAM_B.Msls 4482.JPG,Grape___Esca,Esca,Grape,Black rot,not_esca,Unknown,False,Black rot,0.08,"Leaf has a few localized reddish-brown spots without broad interveinal yellow, red-brown, and necrotic tiger-striping characteristic of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.08,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf has a few localized reddish-brown spots without broad interveinal yellow, red-brown, and necrotic tiger-striping characteristic of Esca.""
+}"
+30,datasets/PlantVillage/raw/color\Grape___healthy\509b9b28-8ecf-4713-a3b0-8b741212ab63___Mt.N.V_HL 8960.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Leaf is uniformly green with no broad interveinal pale-yellow, red-brown, or necrotic tiger-striping. Minor edge damage appears non-diagnostic.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf is uniformly green with no broad interveinal pale-yellow, red-brown, or necrotic tiger-striping. Minor edge damage appears non-diagnostic.""
+}"
+31,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\dd675f69-4e2b-4d36-9aac-d0e3463cbc74___FAM_L.Blight 4736.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,not_esca,Unknown,False,Leaf blight,0.04,Leaf has scattered dark lesions and marginal necrosis without broad interveinal pale-yellow and red-brown tiger-striping.,,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.04,
+  ""alternative_disease"": ""Leaf blight"",
+  ""reason"": ""Leaf has scattered dark lesions and marginal necrosis without broad interveinal pale-yellow and red-brown tiger-striping.""
+}"
+32,datasets/PlantVillage/raw/color\Grape___Black_rot\0d2c5ad5-1a2d-44f9-9be5-1aef9a51fb95___FAM_B.Rot 3469.JPG,Grape___Black_rot,Black rot,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,Leaf has scattered small circular dark brown lesions without broad interveinal yellow-red-brown tiger striping characteristic of Esca.,,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf has scattered small circular dark brown lesions without broad interveinal yellow-red-brown tiger striping characteristic of Esca.""
+}"
+33,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\88617440-1411-4f5c-b966-88ced117f307___FAM_L.Blight 3739.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,not_esca,Unknown,False,Leaf blight,0.18,"Leaf has scattered dark lesions, mottled yellowing, and marginal necrosis without broad interveinal red-brown tiger-striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.18,
+  ""alternative_disease"": ""Leaf blight"",
+  ""reason"": ""Leaf has scattered dark lesions, mottled yellowing, and marginal necrosis without broad interveinal red-brown tiger-striping.""
+}"
+34,datasets/PlantVillage/raw/color\Grape___Black_rot\f8ee6c26-bb61-4956-a3fb-8a96342249fa___FAM_B.Rot 3158.JPG,Grape___Black_rot,Black rot,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,"Multiple discrete circular brown lesions with dark margins, not broad interveinal yellow-red tiger striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Multiple discrete circular brown lesions with dark margins, not broad interveinal yellow-red tiger striping.""
+}"
+35,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\528cda88-683f-4fe6-b039-fba2fc93add7___FAM_B.Msls 0830.JPG,Grape___Esca,Esca,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,"Numerous discrete reddish-brown circular lesions, some with darker margins, lack broad interveinal yellow-brown tiger striping of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Numerous discrete reddish-brown circular lesions, some with darker margins, lack broad interveinal yellow-brown tiger striping of Esca.""
+}"
+36,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\0285f30b-c22b-483c-be1d-9457bbddc4fa___FAM_L.Blight 1591.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,not_esca,Unknown,False,Leaf blight,0.06,"Numerous small irregular dark lesions and marginal necrosis are present, without broad interveinal yellow-red-brown tiger striping characteristic of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.06,
+  ""alternative_disease"": ""Leaf blight"",
+  ""reason"": ""Numerous small irregular dark lesions and marginal necrosis are present, without broad interveinal yellow-red-brown tiger striping characteristic of Esca.""
+}"
+37,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\26501e64-7ac8-4060-8a99-e7636c9a58e3___FAM_B.Msls 4379.JPG,Grape___Esca,Esca,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,"Leaf has scattered small reddish-brown spots, without broad interveinal pale-yellow and necrotic tiger-striping characteristic of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Leaf has scattered small reddish-brown spots, without broad interveinal pale-yellow and necrotic tiger-striping characteristic of Esca.""
+}"
+38,datasets/PlantVillage/raw/color\Grape___healthy\7276406c-b1ce-4c23-af0a-2c1c38e6e1a2___Mt.N.V_HL 9099.JPG,Grape___healthy,Healthy,Grape,Healthy,not_esca,Unknown,False,Healthy,0.01,"Leaf is uniformly green with no broad interveinal yellow, red-brown, or necrotic tiger-striping pattern.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.01,
+  ""alternative_disease"": ""Healthy"",
+  ""reason"": ""Leaf is uniformly green with no broad interveinal yellow, red-brown, or necrotic tiger-striping pattern.""
+}"
+39,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\69a14243-b896-4910-8c9a-f96920d738d8___FAM_L.Blight 1722.JPG,Grape___Leaf_blight,Leaf blight,Grape,Leaf blight,not_esca,Unknown,False,Leaf blight,0.08,"Numerous irregular dark brown-black lesions and marginal necrosis are present, without broad interveinal yellow-red tiger-striping characteristic of Esca.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.08,
+  ""alternative_disease"": ""Leaf blight"",
+  ""reason"": ""Numerous irregular dark brown-black lesions and marginal necrosis are present, without broad interveinal yellow-red tiger-striping characteristic of Esca.""
+}"
+40,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\0ac7f7a3-2748-4f58-ae8d-426cdc5113f4___FAM_B.Msls 4432.JPG,Grape___Esca,Esca,Grape,Black rot,not_esca,Unknown,False,Black rot,0.03,"Numerous discrete circular reddish-brown lesions with darker margins are visible, not broad interveinal yellow-brown tiger striping.",,,"{
+  ""plant"": ""Grape"",
+  ""is_esca"": false,
+  ""confidence"": 0.03,
+  ""alternative_disease"": ""Black rot"",
+  ""reason"": ""Numerous discrete circular reddish-brown lesions with darker margins are visible, not broad interveinal yellow-brown tiger striping.""
+}"

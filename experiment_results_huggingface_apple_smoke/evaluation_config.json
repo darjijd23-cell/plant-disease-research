@@ -1,0 +1,18 @@
+{
+  "model": "google/siglip2-base-patch16-224",
+  "plant": "Apple",
+  "classes": [
+    "Apple___Apple_scab",
+    "Apple___Black_rot",
+    "Apple___Cedar_apple_rust"
+  ],
+  "prompts": [
+    "an apple leaf with apple scab, olive green to brown scabby lesions",
+    "an apple leaf with black rot, circular purple brown frog-eye spots",
+    "an apple leaf with cedar apple rust, bright yellow orange rust spots"
+  ],
+  "threshold": 0.5,
+  "images": 3,
+  "test_accuracy": 0.6666666666666666,
+  "device": "cpu"
+}

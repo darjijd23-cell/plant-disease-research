@@ -1,0 +1,30 @@
+{
+  "model": "google/siglip2-base-patch16-224",
+  "plant": "Tomato",
+  "classes": [
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Spider_mites Two-spotted_spider_mite",
+    "Tomato___Target_Spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus"
+  ],
+  "prompts": [
+    "a tomato leaf with bacterial spot, small dark water-soaked spots",
+    "a tomato leaf with early blight, brown concentric target-like lesions",
+    "a tomato leaf with late blight, irregular water-soaked gray brown lesions",
+    "a tomato leaf with leaf mold, pale yellow patches and olive gray mold",
+    "a tomato leaf with Septoria leaf spot, small pale circular spots with dark borders",
+    "a tomato leaf damaged by two-spotted spider mites, yellow stippling and bronzing",
+    "a tomato leaf with target spot, circular brown lesions with concentric rings",
+    "a tomato leaf with tomato yellow leaf curl virus, yellow curled cupped leaves",
+    "a tomato leaf with tomato mosaic virus, light and dark green mosaic mottling"
+  ],
+  "threshold": 0.5,
+  "images": 1800,
+  "test_accuracy": 0.22055555555555556,
+  "device": "cpu"
+}

@@ -1,0 +1,10 @@
+target_class,target_disease,threshold,positive_images,negative_images,TP,TN,FP,FN,precision,recall,f1,specificity,accuracy
+Tomato___Bacterial_spot,Bacterial spot,0.7,10,80,3,60,20,7,0.13043478260869565,0.3,0.18181818181818182,0.75,0.7
+Tomato___Early_blight,Early blight,0.7,10,80,5,72,8,5,0.38461538461538464,0.5,0.43478260869565216,0.9,0.8555555555555555
+Tomato___Late_blight,Late blight,0.7,10,80,8,60,20,2,0.2857142857142857,0.8,0.42105263157894735,0.75,0.7555555555555555
+Tomato___Leaf_Mold,Leaf Mold,0.7,10,80,7,63,17,3,0.2916666666666667,0.7,0.4117647058823529,0.7875,0.7777777777777778
+Tomato___Septoria_leaf_spot,Septoria leaf spot,0.7,10,80,6,74,6,4,0.5,0.6,0.5454545454545454,0.925,0.8888888888888888
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,0.7,10,80,8,20,60,2,0.11764705882352941,0.8,0.20512820512820512,0.25,0.3111111111111111
+Tomato___Target_Spot,Target Spot,0.7,10,80,1,74,6,9,0.14285714285714285,0.1,0.11764705882352941,0.925,0.8333333333333334
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,0.7,10,80,9,53,27,1,0.25,0.9,0.391304347826087,0.6625,0.6888888888888889
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,0.7,10,80,7,27,53,3,0.11666666666666667,0.7,0.2,0.3375,0.37777777777777777

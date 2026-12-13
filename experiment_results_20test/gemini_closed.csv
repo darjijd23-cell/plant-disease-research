@@ -1,0 +1,25 @@
+experiment_id,image_path,actual_class,actual_disease,plant_prediction,disease_prediction,health_status,predicted_class,confidence,reason,parse_error,raw_response
+1,datasets/PlantVillage/raw/color\Grape___healthy\18fd5d50-f80c-426c-bfdb-5ca325065f24___Mt.N.V_HL 6024.JPG,Grape___healthy,Healthy,Grape,,healthy,Grape___healthy,0.99,"Uniform green leaf surface with clear venation and no signs of chlorosis, necrosis, or tiger-stripe patterns characteristic of Esca.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""None"",
+  ""health_status"": ""healthy"",
+  ""predicted_class"": ""Grape___healthy"",
+  ""confidence"": 0.99,
+  ""reason"": ""Uniform green leaf surface with clear venation and no signs of chlorosis, necrosis, or tiger-stripe patterns characteristic of Esca.""
+}"
+2,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\cfb8bc8a-aa2e-4e56-a858-3c02cd20ff36___FAM_B.Msls 4269.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.98,"The grape leaf displays multiple scattered reddish-brown to dark necrotic spots and lesions across the blade, characteristic of Esca (Black Measles) disease symptoms.",,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.98,
+  ""reason"": ""The grape leaf displays multiple scattered reddish-brown to dark necrotic spots and lesions across the blade, characteristic of Esca (Black Measles) disease symptoms.""
+}"
+3,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\6859994c-de46-4b2a-9efd-9ae52f56f1c7___FAM_B.Msls 0972.JPG,Grape___Esca,Esca,Grape,Esca,diseased,Grape___Esca,0.98,Presence of distinct reddish-brown necrotic spots and patches between the leaf veins characteristic of Esca disease.,,"{
+  ""plant"": ""Grape"",
+  ""disease"": ""Esca"",
+  ""health_status"": ""diseased"",
+  ""predicted_class"": ""Grape___Esca"",
+  ""confidence"": 0.98,
+  ""reason"": ""Presence of distinct reddish-brown necrotic spots and patches between the leaf veins characteristic of Esca disease.""
+}"

@@ -1,0 +1,21 @@
+experiment_id,image_path,plant,actual_class,actual_disease
+1,datasets/PlantVillage/raw/color\Grape___healthy\18fd5d50-f80c-426c-bfdb-5ca325065f24___Mt.N.V_HL 6024.JPG,Grape,Grape___healthy,Healthy
+2,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\cfb8bc8a-aa2e-4e56-a858-3c02cd20ff36___FAM_B.Msls 4269.JPG,Grape,Grape___Esca,Esca
+3,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\6859994c-de46-4b2a-9efd-9ae52f56f1c7___FAM_B.Msls 0972.JPG,Grape,Grape___Esca,Esca
+4,datasets/PlantVillage/raw/color\Grape___healthy\81c43511-4903-46db-9022-38c756418f34___Mt.N.V_HL 9124.JPG,Grape,Grape___healthy,Healthy
+5,datasets/PlantVillage/raw/color\Grape___healthy\b3a5441e-385d-444e-bf4b-3c7d3cdf36e6___Mt.N.V_HL 9101.JPG,Grape,Grape___healthy,Healthy
+6,datasets/PlantVillage/raw/color\Grape___healthy\4a2e44c5-aa80-4052-bc4a-5d6324ae5f3e___Mt.N.V_HL 6207.JPG,Grape,Grape___healthy,Healthy
+7,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\29aa9647-37c9-4f10-8afd-1d06168d871c___FAM_B.Msls 4482.JPG,Grape,Grape___Esca,Esca
+8,datasets/PlantVillage/raw/color\Grape___healthy\0cd6cdbd-1674-4abb-b734-756da4994cd0___Mt.N.V_HL 6052.JPG,Grape,Grape___healthy,Healthy
+9,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\528cda88-683f-4fe6-b039-fba2fc93add7___FAM_B.Msls 0830.JPG,Grape,Grape___Esca,Esca
+10,datasets/PlantVillage/raw/color\Grape___healthy\b6c49725-ccb9-46a9-abca-c99f51e13d0a___Mt.N.V_HL 6026.JPG,Grape,Grape___healthy,Healthy
+11,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\0ac7f7a3-2748-4f58-ae8d-426cdc5113f4___FAM_B.Msls 4432.JPG,Grape,Grape___Esca,Esca
+12,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f18ca6c7-365a-49a7-bea2-4b1928c1fedd___FAM_B.Msls 4470.JPG,Grape,Grape___Esca,Esca
+13,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\5c124bf5-c993-48a4-9e84-9c545324a57c___FAM_B.Msls 1795.JPG,Grape,Grape___Esca,Esca
+14,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\2105463c-cf7a-411f-8254-6618685b4147___FAM_B.Msls 0948.JPG,Grape,Grape___Esca,Esca
+15,datasets/PlantVillage/raw/color\Grape___healthy\40802018-54d4-4be9-8dd3-0856e6dac368___Mt.N.V_HL 9050.JPG,Grape,Grape___healthy,Healthy
+16,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\26501e64-7ac8-4060-8a99-e7636c9a58e3___FAM_B.Msls 4379.JPG,Grape,Grape___Esca,Esca
+17,datasets/PlantVillage/raw/color\Grape___healthy\0ca59865-f0d2-4863-b4d1-a6690de53a5a___Mt.N.V_HL 6025.JPG,Grape,Grape___healthy,Healthy
+18,datasets/PlantVillage/raw/color\Grape___healthy\0ac4ff49-7fbf-4644-98a4-4dc596e2fa87___Mt.N.V_HL 9004.JPG,Grape,Grape___healthy,Healthy
+19,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\34178501-152f-49b7-aaf6-cc16131cdb72___FAM_B.Msls 1220.JPG,Grape,Grape___Esca,Esca
+20,datasets/PlantVillage/raw/color\Grape___healthy\97c0552c-1cd6-4813-9608-3735b9867f98___Mt.N.V_HL 6046.JPG,Grape,Grape___healthy,Healthy

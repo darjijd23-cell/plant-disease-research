@@ -1,0 +1,201 @@
+experiment_id,image_path,plant,actual_class,actual_disease
+1,datasets/PlantVillage/raw/color\Grape___healthy\2483db02-a7f8-4a09-8bd0-76dfcd130671___Mt.N.V_HL 6111.JPG,Grape,Grape___healthy,Healthy
+2,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\775a8448-88ae-40df-9c82-fca13792ecd3___FAM_B.Msls 4022.JPG,Grape,Grape___Esca,Esca
+3,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\2911967b-09f2-4dd8-81e6-f9ed31422228___FAM_L.Blight 4974.JPG,Grape,Grape___Leaf_blight,Leaf blight
+4,datasets/PlantVillage/raw/color\Grape___healthy\a6868cab-63b1-4c6e-978a-136cef8181ab___Mt.N.V_HL 6109.JPG,Grape,Grape___healthy,Healthy
+5,datasets/PlantVillage/raw/color\Grape___healthy\781d2be9-b340-47ee-a21d-05f34b319e5f___Mt.N.V_HL 6021.JPG,Grape,Grape___healthy,Healthy
+6,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\0b19e488-1361-49b9-a5bc-b47d5bd8207c___FAM_L.Blight 4587.JPG,Grape,Grape___Leaf_blight,Leaf blight
+7,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\7ad1bf89-7506-4a32-bf98-add875e8b1f8___FAM_B.Msls 1227.JPG,Grape,Grape___Esca,Esca
+8,datasets/PlantVillage/raw/color\Grape___healthy\92fbe3df-dc85-4e06-8109-3a14f5109b29___Mt.N.V_HL 6173.JPG,Grape,Grape___healthy,Healthy
+9,datasets/PlantVillage/raw/color\Grape___Black_rot\c6e1f132-3e73-4c9a-acee-ca707f2203d7___FAM_B.Rot 5008.JPG,Grape,Grape___Black_rot,Black rot
+10,datasets/PlantVillage/raw/color\Grape___healthy\9d298426-9f1f-4d43-a568-f38790eaff75___Mt.N.V_HL 9025.JPG,Grape,Grape___healthy,Healthy
+11,datasets/PlantVillage/raw/color\Grape___healthy\8a3ee8ca-0e55-4c2d-8a43-348431c9f60d___Mt.N.V_HL 6126.JPG,Grape,Grape___healthy,Healthy
+12,datasets/PlantVillage/raw/color\Grape___Black_rot\974b2e6d-631b-4eb7-afe2-52d527d1618c___FAM_B.Rot 0670.JPG,Grape,Grape___Black_rot,Black rot
+13,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\25ff50ce-dfe4-44b9-87cb-172273932046___FAM_B.Msls 4306.JPG,Grape,Grape___Esca,Esca
+14,datasets/PlantVillage/raw/color\Grape___Black_rot\0d2c5ad5-1a2d-44f9-9be5-1aef9a51fb95___FAM_B.Rot 3469.JPG,Grape,Grape___Black_rot,Black rot
+15,datasets/PlantVillage/raw/color\Grape___Black_rot\127b3861-2889-4bc6-93a6-60ec07c77612___FAM_B.Rot 3615.JPG,Grape,Grape___Black_rot,Black rot
+16,datasets/PlantVillage/raw/color\Grape___Black_rot\6acf2de1-9910-489e-b856-95bc36d5e37d___FAM_B.Rot 0754.JPG,Grape,Grape___Black_rot,Black rot
+17,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\a9c04a45-3472-420a-aabb-7537155163f5___FAM_L.Blight 4529.JPG,Grape,Grape___Leaf_blight,Leaf blight
+18,datasets/PlantVillage/raw/color\Grape___Black_rot\7fbb0b77-ca88-47ce-ad8e-83923e8e816c___FAM_B.Rot 0385.JPG,Grape,Grape___Black_rot,Black rot
+19,datasets/PlantVillage/raw/color\Grape___Black_rot\65fb7d1a-293a-4580-ab2b-405a1a9dfe1a___FAM_B.Rot 0733.JPG,Grape,Grape___Black_rot,Black rot
+20,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\f3684071-c149-4b67-9b0c-6284cce6f7c4___FAM_L.Blight 1395.JPG,Grape,Grape___Leaf_blight,Leaf blight
+21,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\019e7c07-16e3-4584-baba-5d38defdfb2a___FAM_L.Blight 4742.JPG,Grape,Grape___Leaf_blight,Leaf blight
+22,datasets/PlantVillage/raw/color\Grape___healthy\6ff46c3b-bcbe-4a9b-8286-425cb92cb2ee___Mt.N.V_HL 8947.JPG,Grape,Grape___healthy,Healthy
+23,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\8a0b6e63-15e9-47db-a1b8-37ed43e1b1e0___FAM_B.Msls 1234.JPG,Grape,Grape___Esca,Esca
+24,datasets/PlantVillage/raw/color\Grape___Black_rot\2b65c0c7-ceaa-4e42-9bf7-8df56e73e992___FAM_B.Rot 0582.JPG,Grape,Grape___Black_rot,Black rot
+25,datasets/PlantVillage/raw/color\Grape___healthy\869e0f89-3cd1-4080-8789-7f13de41afac___Mt.N.V_HL 6144.JPG,Grape,Grape___healthy,Healthy
+26,datasets/PlantVillage/raw/color\Grape___Black_rot\7e623a79-a7da-48b1-afeb-09e9962d2813___FAM_B.Rot 0365.JPG,Grape,Grape___Black_rot,Black rot
+27,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\50555c5d-bb92-4113-9468-e51028c75633___FAM_B.Msls 4305.JPG,Grape,Grape___Esca,Esca
+28,datasets/PlantVillage/raw/color\Grape___healthy\4782587e-f8b6-4586-95c0-2fef6507c990___Mt.N.V_HL 6209.JPG,Grape,Grape___healthy,Healthy
+29,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\4b9af1e9-e4c4-41ba-8444-cafd2faf9b90___FAM_L.Blight 1402.JPG,Grape,Grape___Leaf_blight,Leaf blight
+30,datasets/PlantVillage/raw/color\Grape___healthy\a58dadba-775a-4053-8261-16a071479d1c___Mt.N.V_HL 9027.JPG,Grape,Grape___healthy,Healthy
+31,datasets/PlantVillage/raw/color\Grape___healthy\2e7eb5d4-9e80-4db5-9b59-6414fa90d1c7___Mt.N.V_HL 8903.JPG,Grape,Grape___healthy,Healthy
+32,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\54ddb212-334c-4465-a5cb-b01a9450d6fa___FAM_B.Msls 1075.JPG,Grape,Grape___Esca,Esca
+33,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\af5b6bad-2b57-4337-83de-b1efb21f0282___FAM_B.Msls 4272.JPG,Grape,Grape___Esca,Esca
+34,datasets/PlantVillage/raw/color\Grape___Black_rot\c3137679-a88f-4603-b027-faf156763d61___FAM_B.Rot 0616.JPG,Grape,Grape___Black_rot,Black rot
+35,datasets/PlantVillage/raw/color\Grape___healthy\5d03624b-61fe-4764-944e-c2a347e99889___Mt.N.V_HL 6192.JPG,Grape,Grape___healthy,Healthy
+36,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\8c3515a7-2962-41f4-80e0-f9b399054f9c___FAM_B.Msls 1346.JPG,Grape,Grape___Esca,Esca
+37,datasets/PlantVillage/raw/color\Grape___Black_rot\f8ee6c26-bb61-4956-a3fb-8a96342249fa___FAM_B.Rot 3158.JPG,Grape,Grape___Black_rot,Black rot
+38,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\5c124bf5-c993-48a4-9e84-9c545324a57c___FAM_B.Msls 1795.JPG,Grape,Grape___Esca,Esca
+39,datasets/PlantVillage/raw/color\Grape___healthy\24d55be0-9985-4ace-bb02-d3f5a2f2ce18___Mt.N.V_HL 6040.JPG,Grape,Grape___healthy,Healthy
+40,datasets/PlantVillage/raw/color\Grape___Black_rot\84d48be8-eb1e-4c4f-96bc-527cbacb6334___FAM_B.Rot 3360.JPG,Grape,Grape___Black_rot,Black rot
+41,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\4fba1870-10c5-48f2-838e-c78e0fa40f75___FAM_L.Blight 4861.JPG,Grape,Grape___Leaf_blight,Leaf blight
+42,datasets/PlantVillage/raw/color\Grape___healthy\0cd6cdbd-1674-4abb-b734-756da4994cd0___Mt.N.V_HL 6052.JPG,Grape,Grape___healthy,Healthy
+43,datasets/PlantVillage/raw/color\Grape___healthy\9d78272e-303b-4fcc-af33-ff47d89a312d___Mt.N.V_HL 8959.JPG,Grape,Grape___healthy,Healthy
+44,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\35bfa2a8-1569-48b6-8b3f-de1ace7f30ea___FAM_L.Blight 4790.JPG,Grape,Grape___Leaf_blight,Leaf blight
+45,datasets/PlantVillage/raw/color\Grape___Black_rot\141056ca-ab0e-48b7-9495-7b193ccfccb7___FAM_B.Rot 3585.JPG,Grape,Grape___Black_rot,Black rot
+46,datasets/PlantVillage/raw/color\Grape___healthy\666536ee-371f-46c2-b20d-f6fc87847cb1___Mt.N.V_HL 8944.JPG,Grape,Grape___healthy,Healthy
+47,datasets/PlantVillage/raw/color\Grape___healthy\8f838b46-d591-4247-bf64-982e45e1a699___Mt.N.V_HL 8952.JPG,Grape,Grape___healthy,Healthy
+48,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\2c278897-0113-4a1a-b243-1f44deb6e495___FAM_L.Blight 1716.JPG,Grape,Grape___Leaf_blight,Leaf blight
+49,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\b93c1bab-6400-4e6d-858a-bd1fd8a817e8___FAM_L.Blight 4521.JPG,Grape,Grape___Leaf_blight,Leaf blight
+50,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\d73ddfdb-e6c2-45ee-a70e-d924e7fb0332___FAM_B.Msls 4133.JPG,Grape,Grape___Esca,Esca
+51,datasets/PlantVillage/raw/color\Grape___Black_rot\237405e4-4ba2-486f-b29f-ceed2a217a90___FAM_B.Rot 3225.JPG,Grape,Grape___Black_rot,Black rot
+52,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\7d21b437-76e2-4817-a4fb-f0c7f6cdda12___FAM_L.Blight 4683.JPG,Grape,Grape___Leaf_blight,Leaf blight
+53,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\7d72809d-826b-42fa-aa8c-523f73f21c9a___FAM_L.Blight 4644.JPG,Grape,Grape___Leaf_blight,Leaf blight
+54,datasets/PlantVillage/raw/color\Grape___healthy\ec1a4297-7055-4ff3-9635-de6f5b2b6533___Mt.N.V_HL 9013.JPG,Grape,Grape___healthy,Healthy
+55,datasets/PlantVillage/raw/color\Grape___Black_rot\56fe18c8-e9bf-43ce-b7b8-960400a4555d___FAM_B.Rot 5092.JPG,Grape,Grape___Black_rot,Black rot
+56,datasets/PlantVillage/raw/color\Grape___Black_rot\9a65f651-1b87-4580-b00e-41fe31f950f4___FAM_B.Rot 5055.JPG,Grape,Grape___Black_rot,Black rot
+57,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\c125ec6e-a5ff-4ee7-9022-0dde28369218___FAM_B.Msls 1070.JPG,Grape,Grape___Esca,Esca
+58,datasets/PlantVillage/raw/color\Grape___Black_rot\61fff4d4-7012-4171-bfed-5ca53f55abdb___FAM_B.Rot 0352.JPG,Grape,Grape___Black_rot,Black rot
+59,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\97af59b0-ff69-4a55-9be3-bda181b789cd___FAM_B.Msls 4402.JPG,Grape,Grape___Esca,Esca
+60,datasets/PlantVillage/raw/color\Grape___healthy\629195e5-85c1-444f-bd02-0fb635586d8e___Mt.N.V_HL 6079.JPG,Grape,Grape___healthy,Healthy
+61,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\f4802e16-2f26-482c-b1e9-000f637678b9___FAM_L.Blight 3791.JPG,Grape,Grape___Leaf_blight,Leaf blight
+62,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\61356c31-6b08-4995-a192-1d44a5d20d8e___FAM_L.Blight 3643.JPG,Grape,Grape___Leaf_blight,Leaf blight
+63,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f10ec576-aad3-4976-a572-40c555487f0c___FAM_B.Msls 1850.JPG,Grape,Grape___Esca,Esca
+64,datasets/PlantVillage/raw/color\Grape___healthy\9b7e7b6c-30c1-418b-84f8-710420c2c296___Mt.N.V_HL 8934.JPG,Grape,Grape___healthy,Healthy
+65,datasets/PlantVillage/raw/color\Grape___Black_rot\a22f6001-3214-4e63-8527-eb1b0035d226___FAM_B.Rot 3460.JPG,Grape,Grape___Black_rot,Black rot
+66,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f39245e4-e7cf-4b76-aec0-c08edae0d058___FAM_B.Msls 1796.JPG,Grape,Grape___Esca,Esca
+67,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\0db65255-6c76-4685-93fe-2967f9040e78___FAM_B.Msls 1176.JPG,Grape,Grape___Esca,Esca
+68,datasets/PlantVillage/raw/color\Grape___healthy\12ad3257-385c-43f3-bed7-629d15c7d581___Mt.N.V_HL 6104.JPG,Grape,Grape___healthy,Healthy
+69,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\4e9306a6-5111-4803-8804-d5ef7af3d23b___FAM_L.Blight 4656.JPG,Grape,Grape___Leaf_blight,Leaf blight
+70,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\409ffedd-153c-4504-8023-cf39b0ba253e___FAM_B.Msls 1756.JPG,Grape,Grape___Esca,Esca
+71,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\e0531570-2f32-413c-ba8c-bbc299c502dd___FAM_L.Blight 1695.JPG,Grape,Grape___Leaf_blight,Leaf blight
+72,datasets/PlantVillage/raw/color\Grape___healthy\ddcf9afc-8a06-4778-8eba-95f8efe65be3___Mt.N.V_HL 6201.JPG,Grape,Grape___healthy,Healthy
+73,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\775214e1-969d-4116-ba62-67ac9365edd7___FAM_B.Msls 0914.JPG,Grape,Grape___Esca,Esca
+74,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\51c2df9a-98c8-46a1-a174-01a379b0db21___FAM_B.Msls 1076.JPG,Grape,Grape___Esca,Esca
+75,datasets/PlantVillage/raw/color\Grape___Black_rot\0aff8add-93ad-4099-97ae-23515744e620___FAM_B.Rot 0748.JPG,Grape,Grape___Black_rot,Black rot
+76,datasets/PlantVillage/raw/color\Grape___Black_rot\b88e508b-a46e-47fe-96b1-050985624390___FAM_B.Rot 3522.JPG,Grape,Grape___Black_rot,Black rot
+77,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\9b35dfae-21d6-4b6f-8c8b-7dcae888e88a___FAM_B.Msls 4267.JPG,Grape,Grape___Esca,Esca
+78,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\3d5bea0c-0fa4-4335-8b33-dddb18b5cf09___FAM_B.Msls 1740.JPG,Grape,Grape___Esca,Esca
+79,datasets/PlantVillage/raw/color\Grape___Black_rot\ec615758-021e-4ab2-9c11-c622e020ed99___FAM_B.Rot 0624.JPG,Grape,Grape___Black_rot,Black rot
+80,datasets/PlantVillage/raw/color\Grape___Black_rot\0baabe1e-b188-4c55-8f61-0f484f90c73b___FAM_B.Rot 3532.JPG,Grape,Grape___Black_rot,Black rot
+81,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\1ea5a715-7822-4939-b059-3f7dcaff579f___FAM_B.Msls 3971.JPG,Grape,Grape___Esca,Esca
+82,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\1a550a2d-aafb-44c7-9358-aa8fceeb183a___FAM_B.Msls 1773.JPG,Grape,Grape___Esca,Esca
+83,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\d2ac897b-32b9-4717-889b-7a0905a1e9b1___FAM_L.Blight 4837.JPG,Grape,Grape___Leaf_blight,Leaf blight
+84,datasets/PlantVillage/raw/color\Grape___healthy\fdf4cdd9-cb41-42de-a73e-87301576fade___Mt.N.V_HL 9000.JPG,Grape,Grape___healthy,Healthy
+85,datasets/PlantVillage/raw/color\Grape___Black_rot\98f4ba39-5593-47ae-ad38-9d0dfb8da853___FAM_B.Rot 3430.JPG,Grape,Grape___Black_rot,Black rot
+86,datasets/PlantVillage/raw/color\Grape___healthy\41506a32-a472-4ca3-a8e0-4980c179096b___Mt.N.V_HL 6206.JPG,Grape,Grape___healthy,Healthy
+87,datasets/PlantVillage/raw/color\Grape___healthy\f02b5708-2cf8-4cee-9a45-10cbf493b2d5___Mt.N.V_HL 9023.JPG,Grape,Grape___healthy,Healthy
+88,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\e8ca95a9-3716-4f7c-a466-b31b4532f835___FAM_B.Msls 1269.JPG,Grape,Grape___Esca,Esca
+89,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\5ce9d544-8dda-40f4-8b72-bca83a1cf82a___FAM_B.Msls 4131.JPG,Grape,Grape___Esca,Esca
+90,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\6523a2d2-c464-47ba-8e3e-277174a61e97___FAM_B.Msls 3820.JPG,Grape,Grape___Esca,Esca
+91,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\661e6913-9c64-4f2f-a1f3-67cb7b2c4eeb___FAM_B.Msls 4102.JPG,Grape,Grape___Esca,Esca
+92,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\90ae3d0b-88b7-4fa5-b55f-bcce83587cfc___FAM_B.Msls 4348.JPG,Grape,Grape___Esca,Esca
+93,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\f013402b-5de4-43a1-b5e3-f04d1ce11e4d___FAM_L.Blight 1726.JPG,Grape,Grape___Leaf_blight,Leaf blight
+94,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\169d6e3a-6a99-4b37-b334-5692dc46df8f___FAM_B.Msls 3860.JPG,Grape,Grape___Esca,Esca
+95,datasets/PlantVillage/raw/color\Grape___Black_rot\3ff156cc-1dca-4adb-9a14-ea922e0cd9d4___FAM_B.Rot 0745.JPG,Grape,Grape___Black_rot,Black rot
+96,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\998eef86-befe-4da3-89af-f80fe2239b9f___FAM_L.Blight 1483.JPG,Grape,Grape___Leaf_blight,Leaf blight
+97,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\bf72c2cd-8598-4fd3-8486-8d059aa7e84a___FAM_L.Blight 3746.JPG,Grape,Grape___Leaf_blight,Leaf blight
+98,datasets/PlantVillage/raw/color\Grape___Black_rot\a91b8702-6001-4dc7-afff-8f0181fc984e___FAM_B.Rot 0412.JPG,Grape,Grape___Black_rot,Black rot
+99,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\b426f12a-0969-4e1d-ab1a-59224ef28b17___FAM_B.Msls 1750.JPG,Grape,Grape___Esca,Esca
+100,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\a0cd763c-b008-483e-93f5-22d4da51780f___FAM_L.Blight 1524.JPG,Grape,Grape___Leaf_blight,Leaf blight
+101,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\5609e627-47b2-4008-af43-c8103689a6a0___FAM_B.Msls 3922.JPG,Grape,Grape___Esca,Esca
+102,datasets/PlantVillage/raw/color\Grape___Black_rot\2937853b-b9b5-4bb1-8dcc-913403781965___FAM_B.Rot 3565.JPG,Grape,Grape___Black_rot,Black rot
+103,datasets/PlantVillage/raw/color\Grape___healthy\da331356-edd4-4803-9347-412929330c11___Mt.N.V_HL 6142.JPG,Grape,Grape___healthy,Healthy
+104,datasets/PlantVillage/raw/color\Grape___healthy\caf1a7e7-8f7b-4127-929c-7d9c29c31d56___Mt.N.V_HL 8969.JPG,Grape,Grape___healthy,Healthy
+105,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\d35a873e-fa01-4c28-9140-f46a37ef1e59___FAM_B.Msls 0895.JPG,Grape,Grape___Esca,Esca
+106,datasets/PlantVillage/raw/color\Grape___Black_rot\26164e5c-d4d9-469c-a182-e43a7acf843e___FAM_B.Rot 3053.JPG,Grape,Grape___Black_rot,Black rot
+107,datasets/PlantVillage/raw/color\Grape___healthy\b2e93b6f-8a63-43f7-9305-dbad31dceda6___Mt.N.V_HL 9064.JPG,Grape,Grape___healthy,Healthy
+108,datasets/PlantVillage/raw/color\Grape___Black_rot\0e143d33-adc0-41af-92e2-d0bb712d7b72___FAM_B.Rot 5047.JPG,Grape,Grape___Black_rot,Black rot
+109,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\1ba4a426-8082-4ced-a685-176c649c5cff___FAM_B.Msls 1808.JPG,Grape,Grape___Esca,Esca
+110,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\e69f4fe7-0238-4897-890c-73ec5f9910ac___FAM_L.Blight 1551.JPG,Grape,Grape___Leaf_blight,Leaf blight
+111,datasets/PlantVillage/raw/color\Grape___Black_rot\63e24d93-6779-49b5-b0d0-d793cd68943b___FAM_B.Rot 3436.JPG,Grape,Grape___Black_rot,Black rot
+112,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\9271fd58-a6fd-4e89-a796-47d62016648a___FAM_L.Blight 4523.JPG,Grape,Grape___Leaf_blight,Leaf blight
+113,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\19501b3c-e32e-4981-be1a-752886103c67___FAM_L.Blight 1622.JPG,Grape,Grape___Leaf_blight,Leaf blight
+114,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f6d42acb-e09e-4cf4-bee0-175c3d1b8ff7___FAM_B.Msls 1864.JPG,Grape,Grape___Esca,Esca
+115,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\4f4e7ebe-e01c-4053-a5e3-09bda9411e7c___FAM_B.Msls 0926.JPG,Grape,Grape___Esca,Esca
+116,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\d5bcd270-8d64-4e39-b72e-0d43d4eb48d7___FAM_L.Blight 3766.JPG,Grape,Grape___Leaf_blight,Leaf blight
+117,datasets/PlantVillage/raw/color\Grape___Black_rot\2d9c7e4e-a960-4de9-b606-d36c01b89778___FAM_B.Rot 0707.JPG,Grape,Grape___Black_rot,Black rot
+118,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\38f5aaf4-d1c2-496f-b122-d2a0634d5290___FAM_L.Blight 4971.JPG,Grape,Grape___Leaf_blight,Leaf blight
+119,datasets/PlantVillage/raw/color\Grape___Black_rot\a878bcb3-65e4-44ee-88bf-b2a8be8cc360___FAM_B.Rot 3199.JPG,Grape,Grape___Black_rot,Black rot
+120,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\353723ef-2ce8-45a9-8082-16ec157c05b2___FAM_B.Msls 0923.JPG,Grape,Grape___Esca,Esca
+121,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\f2337879-90af-4102-8885-64bff901c181___FAM_L.Blight 1379.JPG,Grape,Grape___Leaf_blight,Leaf blight
+122,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\cb89454d-f03c-424a-a006-b8049c685f86___FAM_B.Msls 0999.JPG,Grape,Grape___Esca,Esca
+123,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\b1f6e94e-2997-4325-bf8b-9987882d79f2___FAM_B.Msls 4412.JPG,Grape,Grape___Esca,Esca
+124,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\669dbad1-8739-4271-b53e-ab1453ed763f___FAM_B.Msls 4487.JPG,Grape,Grape___Esca,Esca
+125,datasets/PlantVillage/raw/color\Grape___Black_rot\f014c5bf-d06a-42c7-8a51-bdfb38c6a815___FAM_B.Rot 0495.JPG,Grape,Grape___Black_rot,Black rot
+126,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\381604e3-d429-48e2-86ef-6c325f4d5448___FAM_L.Blight 4522.JPG,Grape,Grape___Leaf_blight,Leaf blight
+127,datasets/PlantVillage/raw/color\Grape___healthy\81c43511-4903-46db-9022-38c756418f34___Mt.N.V_HL 9124.JPG,Grape,Grape___healthy,Healthy
+128,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f1f2742f-8047-41b1-b852-55ccae76e034___FAM_B.Msls 4373.JPG,Grape,Grape___Esca,Esca
+129,datasets/PlantVillage/raw/color\Grape___healthy\509b9b28-8ecf-4713-a3b0-8b741212ab63___Mt.N.V_HL 8960.JPG,Grape,Grape___healthy,Healthy
+130,datasets/PlantVillage/raw/color\Grape___Black_rot\3a101308-a8fc-4890-9dc9-48ae5a443790___FAM_B.Rot 0362.JPG,Grape,Grape___Black_rot,Black rot
+131,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\b4144fa1-1d0e-4d61-b5c8-dcc57e533c6f___FAM_L.Blight 3734.JPG,Grape,Grape___Leaf_blight,Leaf blight
+132,datasets/PlantVillage/raw/color\Grape___healthy\c95315d3-0a8f-476e-9eee-c6c9f4246841___Mt.N.V_HL 6197.JPG,Grape,Grape___healthy,Healthy
+133,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\908697c2-ccd6-4a5d-b4ef-24a3d387ff49___FAM_B.Msls 1794.JPG,Grape,Grape___Esca,Esca
+134,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\be6042f0-53c7-4854-8760-62f498134f21___FAM_L.Blight 4918.JPG,Grape,Grape___Leaf_blight,Leaf blight
+135,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f0fa803e-e857-4bdf-b79f-7f1d81590c41___FAM_B.Msls 4134.JPG,Grape,Grape___Esca,Esca
+136,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\d59bea04-30f0-41fe-ab07-e377815816c3___FAM_B.Msls 4018.JPG,Grape,Grape___Esca,Esca
+137,datasets/PlantVillage/raw/color\Grape___Black_rot\32ccb28a-15a7-4358-8806-a052914b00e0___FAM_B.Rot 0523.JPG,Grape,Grape___Black_rot,Black rot
+138,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\34178501-152f-49b7-aaf6-cc16131cdb72___FAM_B.Msls 1220.JPG,Grape,Grape___Esca,Esca
+139,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\7231252d-783a-4fd9-87d1-f1867b5f74c7___FAM_L.Blight 1443.JPG,Grape,Grape___Leaf_blight,Leaf blight
+140,datasets/PlantVillage/raw/color\Grape___healthy\e97052d8-edd8-4e09-bdbb-c1c312d2c833___Mt.N.V_HL 8926.JPG,Grape,Grape___healthy,Healthy
+141,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\c6a479c0-720d-4c2b-baf9-40715280cf14___FAM_L.Blight 1535.JPG,Grape,Grape___Leaf_blight,Leaf blight
+142,datasets/PlantVillage/raw/color\Grape___healthy\13172b3a-e110-4928-b396-04db23cf85c6___Mt.N.V_HL 8924.JPG,Grape,Grape___healthy,Healthy
+143,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\3811882d-86ff-4273-b036-4a3d7a9d502a___FAM_L.Blight 4944.JPG,Grape,Grape___Leaf_blight,Leaf blight
+144,datasets/PlantVillage/raw/color\Grape___healthy\d774560f-b9c6-4b28-886e-eba716072e44___Mt.N.V_HL 9028.JPG,Grape,Grape___healthy,Healthy
+145,datasets/PlantVillage/raw/color\Grape___healthy\44906155-2446-487e-8531-6c0d98e751dc___Mt.N.V_HL 8992.JPG,Grape,Grape___healthy,Healthy
+146,datasets/PlantVillage/raw/color\Grape___Black_rot\f5305b02-0f2c-44a4-a572-69a00304687b___FAM_B.Rot 0714.JPG,Grape,Grape___Black_rot,Black rot
+147,datasets/PlantVillage/raw/color\Grape___healthy\12331981-d038-4eb0-a1c6-64b27f226cab___Mt.N.V_HL 6106.JPG,Grape,Grape___healthy,Healthy
+148,datasets/PlantVillage/raw/color\Grape___Black_rot\02e135dd-a02e-40a5-a049-4b5fa978445c___FAM_B.Rot 3063.JPG,Grape,Grape___Black_rot,Black rot
+149,datasets/PlantVillage/raw/color\Grape___Black_rot\6e894a5f-a531-47b6-8aae-cea0471d3442___FAM_B.Rot 3282.JPG,Grape,Grape___Black_rot,Black rot
+150,datasets/PlantVillage/raw/color\Grape___healthy\02f95acb-5d92-4f2a-b7ec-3af8709ee7c9___Mt.N.V_HL 9078.JPG,Grape,Grape___healthy,Healthy
+151,datasets/PlantVillage/raw/color\Grape___Black_rot\2967ce16-10d0-4a61-90af-4d5092c1538e___FAM_B.Rot 3054.JPG,Grape,Grape___Black_rot,Black rot
+152,datasets/PlantVillage/raw/color\Grape___healthy\dd8269de-653e-42c1-a787-cb9f537e6d10___Mt.N.V_HL 6112.JPG,Grape,Grape___healthy,Healthy
+153,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\eded00cb-201d-41e2-88ab-11562cfb8029___FAM_L.Blight 1388.JPG,Grape,Grape___Leaf_blight,Leaf blight
+154,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\cfcc76d1-21b3-4ba2-935a-79bc9b5bc013___FAM_L.Blight 4913.JPG,Grape,Grape___Leaf_blight,Leaf blight
+155,datasets/PlantVillage/raw/color\Grape___Black_rot\b7df7350-df6a-4c70-8f77-21bc218442c9___FAM_B.Rot 3200.JPG,Grape,Grape___Black_rot,Black rot
+156,datasets/PlantVillage/raw/color\Grape___healthy\c0f3b55f-8078-4e91-aba7-9a187eec61d0___Mt.N.V_HL 8987.JPG,Grape,Grape___healthy,Healthy
+157,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\77729f62-7bdf-4220-bdca-b3eb4dcd2071___FAM_L.Blight 3769.JPG,Grape,Grape___Leaf_blight,Leaf blight
+158,datasets/PlantVillage/raw/color\Grape___healthy\1180dbb8-4509-4f56-a5f6-15ceac163ff9___Mt.N.V_HL 8928.JPG,Grape,Grape___healthy,Healthy
+159,datasets/PlantVillage/raw/color\Grape___Black_rot\1f65cd54-490a-49a4-909c-a648ea5bc8ed___FAM_B.Rot 0498.JPG,Grape,Grape___Black_rot,Black rot
+160,datasets/PlantVillage/raw/color\Grape___healthy\c4d28bb3-4dd7-4292-9d45-4f47903e9c26___Mt.N.V_HL 8931.JPG,Grape,Grape___healthy,Healthy
+161,datasets/PlantVillage/raw/color\Grape___Black_rot\7ad894ca-3f99-48ea-9470-fb98a41d8b67___FAM_B.Rot 0327.JPG,Grape,Grape___Black_rot,Black rot
+162,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\241e2629-b1fe-473f-ae10-c48a23f59daf___FAM_L.Blight 4827.JPG,Grape,Grape___Leaf_blight,Leaf blight
+163,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\50a81b79-f8cd-4697-8035-3b79948ab0f3___FAM_L.Blight 1692.JPG,Grape,Grape___Leaf_blight,Leaf blight
+164,datasets/PlantVillage/raw/color\Grape___healthy\4bd0c235-94b2-4d5d-a76e-58df595e7802___Mt.N.V_HL 6032.JPG,Grape,Grape___healthy,Healthy
+165,datasets/PlantVillage/raw/color\Grape___Black_rot\83b866ce-0785-4312-8e43-1ae8aa59d3bd___FAM_B.Rot 3518.JPG,Grape,Grape___Black_rot,Black rot
+166,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\65d87861-592e-4bfb-bfa6-67374084a8eb___FAM_B.Msls 1281.JPG,Grape,Grape___Esca,Esca
+167,datasets/PlantVillage/raw/color\Grape___Black_rot\485c3608-0e75-4c55-acae-65b5c778f6d1___FAM_B.Rot 0333.JPG,Grape,Grape___Black_rot,Black rot
+168,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\4f850993-7817-4ff4-b173-fc5d19edfa73___FAM_B.Msls 4212.JPG,Grape,Grape___Esca,Esca
+169,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\b366cb97-22ed-4347-99a4-8c9586728662___FAM_L.Blight 4800.JPG,Grape,Grape___Leaf_blight,Leaf blight
+170,datasets/PlantVillage/raw/color\Grape___Black_rot\de422312-2639-46bf-86f4-e8f81a97f296___FAM_B.Rot 0646.JPG,Grape,Grape___Black_rot,Black rot
+171,datasets/PlantVillage/raw/color\Grape___Black_rot\b8abc779-4fac-4e5f-abb6-f46d0866f9eb___FAM_B.Rot 0641.JPG,Grape,Grape___Black_rot,Black rot
+172,datasets/PlantVillage/raw/color\Grape___healthy\b7b4fb14-c350-4c88-8a2c-2e35c239af6a___Mt.N.V_HL 9051.JPG,Grape,Grape___healthy,Healthy
+173,datasets/PlantVillage/raw/color\Grape___healthy\3d4723f3-7abf-4f74-adf2-7313e64c8c09___Mt.N.V_HL 6162.JPG,Grape,Grape___healthy,Healthy
+174,datasets/PlantVillage/raw/color\Grape___healthy\393e4626-fd31-45aa-a67d-bb71837332ee___Mt.N.V_HL 9130.JPG,Grape,Grape___healthy,Healthy
+175,datasets/PlantVillage/raw/color\Grape___Black_rot\636b8472-ce10-4889-a68f-c71d407768e6___FAM_B.Rot 3573.JPG,Grape,Grape___Black_rot,Black rot
+176,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\05f01a30-6f7e-4056-bd8a-ecc9998821a9___FAM_L.Blight 4694.JPG,Grape,Grape___Leaf_blight,Leaf blight
+177,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\428c9d21-9203-4594-b5af-9573e80fd9fc___FAM_L.Blight 3687.JPG,Grape,Grape___Leaf_blight,Leaf blight
+178,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\2f8eb975-da5f-4e90-bca7-c9510ffe1878___FAM_L.Blight 3705.JPG,Grape,Grape___Leaf_blight,Leaf blight
+179,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f9294630-d8f2-41a2-9469-50a771ae91ce___FAM_B.Msls 3947.JPG,Grape,Grape___Esca,Esca
+180,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\375a9558-432c-4bdd-90b2-96a1d533f93d___FAM_L.Blight 0771.JPG,Grape,Grape___Leaf_blight,Leaf blight
+181,datasets/PlantVillage/raw/color\Grape___healthy\a21e0864-550a-488e-b80d-d33bb67ddda4___Mt.N.V_HL 6023.JPG,Grape,Grape___healthy,Healthy
+182,datasets/PlantVillage/raw/color\Grape___healthy\2383094b-208b-472d-9711-e35dbee4b7b9___Mt.N.V_HL 6114.JPG,Grape,Grape___healthy,Healthy
+183,datasets/PlantVillage/raw/color\Grape___Black_rot\4a73015b-dbd0-417f-98b3-2016561c9bae___FAM_B.Rot 3577.JPG,Grape,Grape___Black_rot,Black rot
+184,datasets/PlantVillage/raw/color\Grape___Black_rot\6813e6bf-0878-4e6b-85a2-24e2a7c563d0___FAM_B.Rot 3385.JPG,Grape,Grape___Black_rot,Black rot
+185,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\6b9b8227-f7d6-4991-9eda-3f832df12de1___FAM_L.Blight 4611.JPG,Grape,Grape___Leaf_blight,Leaf blight
+186,datasets/PlantVillage/raw/color\Grape___healthy\07c7232b-5cdb-4bab-9413-e0108a48526f___Mt.N.V_HL 8957.JPG,Grape,Grape___healthy,Healthy
+187,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\fe2a34b4-5689-499c-a608-adb5d7877c77___FAM_B.Msls 4424.JPG,Grape,Grape___Esca,Esca
+188,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\80543857-65d1-47f5-9f21-131f4384c70b___FAM_L.Blight 4873.JPG,Grape,Grape___Leaf_blight,Leaf blight
+189,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\7303586d-6de8-489d-9b78-a26d1497ce59___FAM_L.Blight 4735.JPG,Grape,Grape___Leaf_blight,Leaf blight
+190,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\1f3e89cb-5cb3-4538-b473-f701eccb6b6c___FAM_L.Blight 3672.JPG,Grape,Grape___Leaf_blight,Leaf blight
+191,datasets/PlantVillage/raw/color\Grape___healthy\11c32403-6d55-4f16-8c16-fae9c04a9920___Mt.N.V_HL 9008.JPG,Grape,Grape___healthy,Healthy
+192,datasets/PlantVillage/raw/color\Grape___Black_rot\a11136cd-a221-495a-b8ea-8d85375935cb___FAM_B.Rot 5105.JPG,Grape,Grape___Black_rot,Black rot
+193,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\0012e1ee-fde3-478f-ab27-18648feb2b05___FAM_L.Blight 1647.JPG,Grape,Grape___Leaf_blight,Leaf blight
+194,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\693041f3-64d9-4d1a-bd79-3c504471f73e___FAM_B.Msls 4153.JPG,Grape,Grape___Esca,Esca
+195,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\8fa8ac17-605c-4477-9876-5b94d10b9d92___FAM_L.Blight 4965.JPG,Grape,Grape___Leaf_blight,Leaf blight
+196,datasets/PlantVillage/raw/color\Grape___healthy\d232a29e-e702-4b4e-b568-f022ffd375c4___Mt.N.V_HL 6158.JPG,Grape,Grape___healthy,Healthy
+197,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\3d5cbacc-b073-4905-9033-8ce450836f6f___FAM_B.Msls 3831.JPG,Grape,Grape___Esca,Esca
+198,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\85ded8d7-06b0-4141-b2d5-c8b5d4d770d1___FAM_B.Msls 1350.JPG,Grape,Grape___Esca,Esca
+199,datasets/PlantVillage/raw/color\Grape___Leaf_blight_(Isariopsis_Leaf_Spot)\581d1b61-8c59-4470-9985-6f4d53750aca___FAM_L.Blight 1398.JPG,Grape,Grape___Leaf_blight,Leaf blight
+200,datasets/PlantVillage/raw/color\Grape___Black_rot\590a10cc-dab5-4294-93ae-2c6ee606f9b7___FAM_B.Rot 3288.JPG,Grape,Grape___Black_rot,Black rot

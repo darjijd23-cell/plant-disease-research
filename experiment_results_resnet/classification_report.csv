@@ -1,0 +1,8 @@
+,precision,recall,f1-score,support
+Grape___Black_rot,1.0,1.0,1.0,177.0
+Grape___Esca,1.0,1.0,1.0,208.0
+Grape___Leaf_blight,1.0,1.0,1.0,162.0
+Grape___healthy,1.0,1.0,1.0,63.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,610.0
+weighted avg,1.0,1.0,1.0,610.0

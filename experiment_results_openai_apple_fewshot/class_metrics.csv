@@ -1,0 +1,5 @@
+class,display_name,support,precision,recall,f1-score,specificity,TP,TN,FP,FN
+Apple___Apple_scab,Apple scab,13,1.0,0.9230769230769231,0.96,1.0,12,37,0,1
+Apple___Black_rot,Black rot,13,0.9230769230769231,0.9230769230769231,0.9230769230769231,0.972972972972973,12,36,1,1
+Apple___Cedar_apple_rust,Cedar apple rust,12,0.9230769230769231,1.0,0.96,0.9736842105263158,12,37,1,0
+Apple___healthy,Healthy,12,1.0,1.0,1.0,1.0,12,38,0,0

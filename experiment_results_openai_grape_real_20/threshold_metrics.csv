@@ -1,0 +1,405 @@
+class,display_name,threshold,precision,recall,f1,predicted_positive
+black_rot,Black rot,0.0,0.45,1.0,0.6206896551724138,20
+black_rot,Black rot,0.01,0.45454545454545453,0.5555555555555556,0.5,11
+black_rot,Black rot,0.02,0.7142857142857143,0.5555555555555556,0.625,7
+black_rot,Black rot,0.03,0.0,0.0,0.0,1
+black_rot,Black rot,0.04,0.0,0.0,0.0,1
+black_rot,Black rot,0.05,0.0,0.0,0.0,1
+black_rot,Black rot,0.06,0.0,0.0,0.0,1
+black_rot,Black rot,0.07,0.0,0.0,0.0,1
+black_rot,Black rot,0.08,0.0,0.0,0.0,1
+black_rot,Black rot,0.09,0.0,0.0,0.0,1
+black_rot,Black rot,0.1,0.0,0.0,0.0,1
+black_rot,Black rot,0.11,0.0,0.0,0.0,1
+black_rot,Black rot,0.12,0.0,0.0,0.0,1
+black_rot,Black rot,0.13,0.0,0.0,0.0,1
+black_rot,Black rot,0.14,0.0,0.0,0.0,1
+black_rot,Black rot,0.15,0.0,0.0,0.0,1
+black_rot,Black rot,0.16,0.0,0.0,0.0,1
+black_rot,Black rot,0.17,0.0,0.0,0.0,1
+black_rot,Black rot,0.18,0.0,0.0,0.0,1
+black_rot,Black rot,0.19,0.0,0.0,0.0,0
+black_rot,Black rot,0.2,0.0,0.0,0.0,0
+black_rot,Black rot,0.21,0.0,0.0,0.0,0
+black_rot,Black rot,0.22,0.0,0.0,0.0,0
+black_rot,Black rot,0.23,0.0,0.0,0.0,0
+black_rot,Black rot,0.24,0.0,0.0,0.0,0
+black_rot,Black rot,0.25,0.0,0.0,0.0,0
+black_rot,Black rot,0.26,0.0,0.0,0.0,0
+black_rot,Black rot,0.27,0.0,0.0,0.0,0
+black_rot,Black rot,0.28,0.0,0.0,0.0,0
+black_rot,Black rot,0.29,0.0,0.0,0.0,0
+black_rot,Black rot,0.3,0.0,0.0,0.0,0
+black_rot,Black rot,0.31,0.0,0.0,0.0,0
+black_rot,Black rot,0.32,0.0,0.0,0.0,0
+black_rot,Black rot,0.33,0.0,0.0,0.0,0
+black_rot,Black rot,0.34,0.0,0.0,0.0,0
+black_rot,Black rot,0.35000000000000003,0.0,0.0,0.0,0
+black_rot,Black rot,0.36,0.0,0.0,0.0,0
+black_rot,Black rot,0.37,0.0,0.0,0.0,0
+black_rot,Black rot,0.38,0.0,0.0,0.0,0
+black_rot,Black rot,0.39,0.0,0.0,0.0,0
+black_rot,Black rot,0.4,0.0,0.0,0.0,0
+black_rot,Black rot,0.41000000000000003,0.0,0.0,0.0,0
+black_rot,Black rot,0.42,0.0,0.0,0.0,0
+black_rot,Black rot,0.43,0.0,0.0,0.0,0
+black_rot,Black rot,0.44,0.0,0.0,0.0,0
+black_rot,Black rot,0.45,0.0,0.0,0.0,0
+black_rot,Black rot,0.46,0.0,0.0,0.0,0
+black_rot,Black rot,0.47000000000000003,0.0,0.0,0.0,0
+black_rot,Black rot,0.48,0.0,0.0,0.0,0
+black_rot,Black rot,0.49,0.0,0.0,0.0,0
+black_rot,Black rot,0.5,0.0,0.0,0.0,0
+black_rot,Black rot,0.51,0.0,0.0,0.0,0
+black_rot,Black rot,0.52,0.0,0.0,0.0,0
+black_rot,Black rot,0.53,0.0,0.0,0.0,0
+black_rot,Black rot,0.54,0.0,0.0,0.0,0
+black_rot,Black rot,0.55,0.0,0.0,0.0,0
+black_rot,Black rot,0.56,0.0,0.0,0.0,0
+black_rot,Black rot,0.5700000000000001,0.0,0.0,0.0,0
+black_rot,Black rot,0.58,0.0,0.0,0.0,0
+black_rot,Black rot,0.59,0.0,0.0,0.0,0
+black_rot,Black rot,0.6,0.0,0.0,0.0,0
+black_rot,Black rot,0.61,0.0,0.0,0.0,0
+black_rot,Black rot,0.62,0.0,0.0,0.0,0
+black_rot,Black rot,0.63,0.0,0.0,0.0,0
+black_rot,Black rot,0.64,0.0,0.0,0.0,0
+black_rot,Black rot,0.65,0.0,0.0,0.0,0
+black_rot,Black rot,0.66,0.0,0.0,0.0,0
+black_rot,Black rot,0.67,0.0,0.0,0.0,0
+black_rot,Black rot,0.68,0.0,0.0,0.0,0
+black_rot,Black rot,0.6900000000000001,0.0,0.0,0.0,0
+black_rot,Black rot,0.7000000000000001,0.0,0.0,0.0,0
+black_rot,Black rot,0.71,0.0,0.0,0.0,0
+black_rot,Black rot,0.72,0.0,0.0,0.0,0
+black_rot,Black rot,0.73,0.0,0.0,0.0,0
+black_rot,Black rot,0.74,0.0,0.0,0.0,0
+black_rot,Black rot,0.75,0.0,0.0,0.0,0
+black_rot,Black rot,0.76,0.0,0.0,0.0,0
+black_rot,Black rot,0.77,0.0,0.0,0.0,0
+black_rot,Black rot,0.78,0.0,0.0,0.0,0
+black_rot,Black rot,0.79,0.0,0.0,0.0,0
+black_rot,Black rot,0.8,0.0,0.0,0.0,0
+black_rot,Black rot,0.81,0.0,0.0,0.0,0
+black_rot,Black rot,0.8200000000000001,0.0,0.0,0.0,0
+black_rot,Black rot,0.8300000000000001,0.0,0.0,0.0,0
+black_rot,Black rot,0.84,0.0,0.0,0.0,0
+black_rot,Black rot,0.85,0.0,0.0,0.0,0
+black_rot,Black rot,0.86,0.0,0.0,0.0,0
+black_rot,Black rot,0.87,0.0,0.0,0.0,0
+black_rot,Black rot,0.88,0.0,0.0,0.0,0
+black_rot,Black rot,0.89,0.0,0.0,0.0,0
+black_rot,Black rot,0.9,0.0,0.0,0.0,0
+black_rot,Black rot,0.91,0.0,0.0,0.0,0
+black_rot,Black rot,0.92,0.0,0.0,0.0,0
+black_rot,Black rot,0.93,0.0,0.0,0.0,0
+black_rot,Black rot,0.9400000000000001,0.0,0.0,0.0,0
+black_rot,Black rot,0.9500000000000001,0.0,0.0,0.0,0
+black_rot,Black rot,0.96,0.0,0.0,0.0,0
+black_rot,Black rot,0.97,0.0,0.0,0.0,0
+black_rot,Black rot,0.98,0.0,0.0,0.0,0
+black_rot,Black rot,0.99,0.0,0.0,0.0,0
+black_rot,Black rot,1.0,0.0,0.0,0.0,0
+esca,Esca,0.0,0.15,1.0,0.2608695652173913,20
+esca,Esca,0.01,0.125,0.6666666666666666,0.21052631578947367,16
+esca,Esca,0.02,0.13333333333333333,0.6666666666666666,0.2222222222222222,15
+esca,Esca,0.03,0.08333333333333333,0.3333333333333333,0.13333333333333333,12
+esca,Esca,0.04,0.0,0.0,0.0,3
+esca,Esca,0.05,0.0,0.0,0.0,2
+esca,Esca,0.06,0.0,0.0,0.0,1
+esca,Esca,0.07,0.0,0.0,0.0,1
+esca,Esca,0.08,0.0,0.0,0.0,1
+esca,Esca,0.09,0.0,0.0,0.0,0
+esca,Esca,0.1,0.0,0.0,0.0,0
+esca,Esca,0.11,0.0,0.0,0.0,0
+esca,Esca,0.12,0.0,0.0,0.0,0
+esca,Esca,0.13,0.0,0.0,0.0,0
+esca,Esca,0.14,0.0,0.0,0.0,0
+esca,Esca,0.15,0.0,0.0,0.0,0
+esca,Esca,0.16,0.0,0.0,0.0,0
+esca,Esca,0.17,0.0,0.0,0.0,0
+esca,Esca,0.18,0.0,0.0,0.0,0
+esca,Esca,0.19,0.0,0.0,0.0,0
+esca,Esca,0.2,0.0,0.0,0.0,0
+esca,Esca,0.21,0.0,0.0,0.0,0
+esca,Esca,0.22,0.0,0.0,0.0,0
+esca,Esca,0.23,0.0,0.0,0.0,0
+esca,Esca,0.24,0.0,0.0,0.0,0
+esca,Esca,0.25,0.0,0.0,0.0,0
+esca,Esca,0.26,0.0,0.0,0.0,0
+esca,Esca,0.27,0.0,0.0,0.0,0
+esca,Esca,0.28,0.0,0.0,0.0,0
+esca,Esca,0.29,0.0,0.0,0.0,0
+esca,Esca,0.3,0.0,0.0,0.0,0
+esca,Esca,0.31,0.0,0.0,0.0,0
+esca,Esca,0.32,0.0,0.0,0.0,0
+esca,Esca,0.33,0.0,0.0,0.0,0
+esca,Esca,0.34,0.0,0.0,0.0,0
+esca,Esca,0.35000000000000003,0.0,0.0,0.0,0
+esca,Esca,0.36,0.0,0.0,0.0,0
+esca,Esca,0.37,0.0,0.0,0.0,0
+esca,Esca,0.38,0.0,0.0,0.0,0
+esca,Esca,0.39,0.0,0.0,0.0,0
+esca,Esca,0.4,0.0,0.0,0.0,0
+esca,Esca,0.41000000000000003,0.0,0.0,0.0,0
+esca,Esca,0.42,0.0,0.0,0.0,0
+esca,Esca,0.43,0.0,0.0,0.0,0
+esca,Esca,0.44,0.0,0.0,0.0,0
+esca,Esca,0.45,0.0,0.0,0.0,0
+esca,Esca,0.46,0.0,0.0,0.0,0
+esca,Esca,0.47000000000000003,0.0,0.0,0.0,0
+esca,Esca,0.48,0.0,0.0,0.0,0
+esca,Esca,0.49,0.0,0.0,0.0,0
+esca,Esca,0.5,0.0,0.0,0.0,0
+esca,Esca,0.51,0.0,0.0,0.0,0
+esca,Esca,0.52,0.0,0.0,0.0,0
+esca,Esca,0.53,0.0,0.0,0.0,0
+esca,Esca,0.54,0.0,0.0,0.0,0
+esca,Esca,0.55,0.0,0.0,0.0,0
+esca,Esca,0.56,0.0,0.0,0.0,0
+esca,Esca,0.5700000000000001,0.0,0.0,0.0,0
+esca,Esca,0.58,0.0,0.0,0.0,0
+esca,Esca,0.59,0.0,0.0,0.0,0
+esca,Esca,0.6,0.0,0.0,0.0,0
+esca,Esca,0.61,0.0,0.0,0.0,0
+esca,Esca,0.62,0.0,0.0,0.0,0
+esca,Esca,0.63,0.0,0.0,0.0,0
+esca,Esca,0.64,0.0,0.0,0.0,0
+esca,Esca,0.65,0.0,0.0,0.0,0
+esca,Esca,0.66,0.0,0.0,0.0,0
+esca,Esca,0.67,0.0,0.0,0.0,0
+esca,Esca,0.68,0.0,0.0,0.0,0
+esca,Esca,0.6900000000000001,0.0,0.0,0.0,0
+esca,Esca,0.7000000000000001,0.0,0.0,0.0,0
+esca,Esca,0.71,0.0,0.0,0.0,0
+esca,Esca,0.72,0.0,0.0,0.0,0
+esca,Esca,0.73,0.0,0.0,0.0,0
+esca,Esca,0.74,0.0,0.0,0.0,0
+esca,Esca,0.75,0.0,0.0,0.0,0
+esca,Esca,0.76,0.0,0.0,0.0,0
+esca,Esca,0.77,0.0,0.0,0.0,0
+esca,Esca,0.78,0.0,0.0,0.0,0
+esca,Esca,0.79,0.0,0.0,0.0,0
+esca,Esca,0.8,0.0,0.0,0.0,0
+esca,Esca,0.81,0.0,0.0,0.0,0
+esca,Esca,0.8200000000000001,0.0,0.0,0.0,0
+esca,Esca,0.8300000000000001,0.0,0.0,0.0,0
+esca,Esca,0.84,0.0,0.0,0.0,0
+esca,Esca,0.85,0.0,0.0,0.0,0
+esca,Esca,0.86,0.0,0.0,0.0,0
+esca,Esca,0.87,0.0,0.0,0.0,0
+esca,Esca,0.88,0.0,0.0,0.0,0
+esca,Esca,0.89,0.0,0.0,0.0,0
+esca,Esca,0.9,0.0,0.0,0.0,0
+esca,Esca,0.91,0.0,0.0,0.0,0
+esca,Esca,0.92,0.0,0.0,0.0,0
+esca,Esca,0.93,0.0,0.0,0.0,0
+esca,Esca,0.9400000000000001,0.0,0.0,0.0,0
+esca,Esca,0.9500000000000001,0.0,0.0,0.0,0
+esca,Esca,0.96,0.0,0.0,0.0,0
+esca,Esca,0.97,0.0,0.0,0.0,0
+esca,Esca,0.98,0.0,0.0,0.0,0
+esca,Esca,0.99,0.0,0.0,0.0,0
+esca,Esca,1.0,0.0,0.0,0.0,0
+powdery_mildew,Powdery mildew,0.0,0.5,1.0,0.6666666666666666,20
+powdery_mildew,Powdery mildew,0.01,0.5294117647058824,0.9,0.6666666666666666,17
+powdery_mildew,Powdery mildew,0.02,0.5384615384615384,0.7,0.6086956521739131,13
+powdery_mildew,Powdery mildew,0.03,0.5,0.5,0.5,10
+powdery_mildew,Powdery mildew,0.04,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.05,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.06,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.07,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.08,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.09,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.1,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.11,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.12,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.13,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.14,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.15,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.16,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.17,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.18,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.19,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.2,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.21,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.22,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.23,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.24,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.25,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.26,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.27,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.28,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.29,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.3,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.31,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.32,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.33,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.34,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.35000000000000003,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.36,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.37,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.38,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.39,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.4,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.41000000000000003,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.42,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.43,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.44,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.45,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.46,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.47000000000000003,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.48,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.49,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.5,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.51,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.52,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.53,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.54,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.55,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.56,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.5700000000000001,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.58,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.59,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.6,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.61,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.62,0.5555555555555556,0.5,0.5263157894736842,9
+powdery_mildew,Powdery mildew,0.63,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.64,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.65,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.66,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.67,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.68,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.6900000000000001,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.7000000000000001,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.71,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.72,0.625,0.5,0.5555555555555556,8
+powdery_mildew,Powdery mildew,0.73,0.7142857142857143,0.5,0.5882352941176471,7
+powdery_mildew,Powdery mildew,0.74,0.7142857142857143,0.5,0.5882352941176471,7
+powdery_mildew,Powdery mildew,0.75,0.7142857142857143,0.5,0.5882352941176471,7
+powdery_mildew,Powdery mildew,0.76,0.7142857142857143,0.5,0.5882352941176471,7
+powdery_mildew,Powdery mildew,0.77,0.7142857142857143,0.5,0.5882352941176471,7
+powdery_mildew,Powdery mildew,0.78,0.7142857142857143,0.5,0.5882352941176471,7
+powdery_mildew,Powdery mildew,0.79,0.7142857142857143,0.5,0.5882352941176471,7
+powdery_mildew,Powdery mildew,0.8,0.7142857142857143,0.5,0.5882352941176471,7
+powdery_mildew,Powdery mildew,0.81,0.7142857142857143,0.5,0.5882352941176471,7
+powdery_mildew,Powdery mildew,0.8200000000000001,0.8333333333333334,0.5,0.625,6
+powdery_mildew,Powdery mildew,0.8300000000000001,0.8333333333333334,0.5,0.625,6
+powdery_mildew,Powdery mildew,0.84,0.8333333333333334,0.5,0.625,6
+powdery_mildew,Powdery mildew,0.85,0.8333333333333334,0.5,0.625,6
+powdery_mildew,Powdery mildew,0.86,0.8333333333333334,0.5,0.625,6
+powdery_mildew,Powdery mildew,0.87,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.88,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.89,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.9,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.91,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.92,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.93,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.9400000000000001,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.9500000000000001,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.96,0.8,0.4,0.5333333333333333,5
+powdery_mildew,Powdery mildew,0.97,1.0,0.3,0.46153846153846156,3
+powdery_mildew,Powdery mildew,0.98,1.0,0.3,0.46153846153846156,3
+powdery_mildew,Powdery mildew,0.99,1.0,0.1,0.18181818181818182,1
+powdery_mildew,Powdery mildew,1.0,0.0,0.0,0.0,0
+healthy,Healthy leaf instance,0.0,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.01,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.02,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.03,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.04,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.05,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.06,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.07,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.08,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.09,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.1,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.11,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.12,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.13,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.14,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.15,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.16,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.17,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.18,1.0,1.0,1.0,20
+healthy,Healthy leaf instance,0.19,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.2,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.21,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.22,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.23,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.24,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.25,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.26,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.27,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.28,1.0,0.9,0.9473684210526315,18
+healthy,Healthy leaf instance,0.29,1.0,0.85,0.918918918918919,17
+healthy,Healthy leaf instance,0.3,1.0,0.85,0.918918918918919,17
+healthy,Healthy leaf instance,0.31,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.32,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.33,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.34,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.35000000000000003,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.36,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.37,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.38,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.39,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.4,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.41000000000000003,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.42,1.0,0.8,0.8888888888888888,16
+healthy,Healthy leaf instance,0.43,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.44,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.45,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.46,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.47000000000000003,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.48,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.49,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.5,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.51,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.52,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.53,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.54,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.55,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.56,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.5700000000000001,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.58,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.59,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.6,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.61,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.62,1.0,0.75,0.8571428571428571,15
+healthy,Healthy leaf instance,0.63,1.0,0.7,0.8235294117647058,14
+healthy,Healthy leaf instance,0.64,1.0,0.7,0.8235294117647058,14
+healthy,Healthy leaf instance,0.65,1.0,0.7,0.8235294117647058,14
+healthy,Healthy leaf instance,0.66,1.0,0.65,0.7878787878787878,13
+healthy,Healthy leaf instance,0.67,1.0,0.6,0.75,12
+healthy,Healthy leaf instance,0.68,1.0,0.6,0.75,12
+healthy,Healthy leaf instance,0.6900000000000001,1.0,0.6,0.75,12
+healthy,Healthy leaf instance,0.7000000000000001,1.0,0.6,0.75,12
+healthy,Healthy leaf instance,0.71,1.0,0.6,0.75,12
+healthy,Healthy leaf instance,0.72,1.0,0.6,0.75,12
+healthy,Healthy leaf instance,0.73,1.0,0.55,0.7096774193548387,11
+healthy,Healthy leaf instance,0.74,1.0,0.55,0.7096774193548387,11
+healthy,Healthy leaf instance,0.75,1.0,0.55,0.7096774193548387,11
+healthy,Healthy leaf instance,0.76,1.0,0.55,0.7096774193548387,11
+healthy,Healthy leaf instance,0.77,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.78,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.79,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.8,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.81,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.8200000000000001,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.8300000000000001,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.84,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.85,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.86,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.87,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.88,1.0,0.5,0.6666666666666666,10
+healthy,Healthy leaf instance,0.89,1.0,0.35,0.5185185185185185,7
+healthy,Healthy leaf instance,0.9,1.0,0.35,0.5185185185185185,7
+healthy,Healthy leaf instance,0.91,1.0,0.1,0.18181818181818182,2
+healthy,Healthy leaf instance,0.92,1.0,0.1,0.18181818181818182,2
+healthy,Healthy leaf instance,0.93,1.0,0.1,0.18181818181818182,2
+healthy,Healthy leaf instance,0.9400000000000001,1.0,0.05,0.09523809523809523,1
+healthy,Healthy leaf instance,0.9500000000000001,1.0,0.05,0.09523809523809523,1
+healthy,Healthy leaf instance,0.96,1.0,0.05,0.09523809523809523,1
+healthy,Healthy leaf instance,0.97,0.0,0.0,0.0,0
+healthy,Healthy leaf instance,0.98,0.0,0.0,0.0,0
+healthy,Healthy leaf instance,0.99,0.0,0.0,0.0,0
+healthy,Healthy leaf instance,1.0,0.0,0.0,0.0,0

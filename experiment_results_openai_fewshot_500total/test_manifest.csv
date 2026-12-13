@@ -1,0 +1,501 @@
+plant,image_path,actual_class,actual_display
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\db5d0f5f-a722-4f12-96bf-c9608e5c7f2a___RS_Early.B 8945.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\a7097c51-bb53-4149-8140-4b9c3d94dbd4___RS_LB 4108.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\f528b00d-99a6-41db-8d96-9eed58b519c1___RS_LB 4544.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\0d987d4a-26bc-4f74-8a16-12f8969dfed8___RS_Early.B 7013.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\750584fd-72e0-45c8-b37c-97208bd559cc___RS_HL 1885.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\c03a3f69-00b7-4aa5-a49f-794416af0598___RS_Early.B 8112.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\30126310-39de-4c02-b10a-23409417a4f6___RS_HL 1826.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\fd92bd9c-02cb-4599-8673-9316159504a1___RS_HL 1927.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\d1752ed4-a0a7-4075-917d-205c0e785dcf___RS_HL 1911.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\b536ea91-c5f8-413b-87f3-a22ac3d959d1___RS_HL 1825.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\1c4e0445-375a-4c5d-b6fd-6123d22f009f___RS_Early.B 7972.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\f0b444a4-ddd7-4286-8a80-423f7e71c526___RS_Early.B 8753.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\d1b4cb77-db0e-42db-b1c0-25d222844241___RS_Early.B 7130.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\af15ac00-67ff-4114-ace8-6dca48b94665___RS_HL 1865.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\89273b26-09d5-4bf7-a6a5-22c47a613b93___RS_Early.B 7383.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\e1b49d1b-165b-4f4e-8a30-735e62bc39c5___RS_HL 1839.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\ca2c9c12-f2ba-4864-806c-b85f4fb36f92___RS_Early.B 7640.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\04481ca2-f94c-457e-b785-1ac05800b7ec___RS_HL 1930.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\3a1dbeee-089c-43f0-8f51-a92d3687a515___RS_HL 1754.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\53de9716-fcc5-4241-9e8d-21792a5cf226___RS_Early.B 9014.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\31a09d39-6791-4ecb-8f44-af2ed85dbd33___RS_HL 1970.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\f7a5e3e3-796e-4f4a-943c-24d26e2591d4___RS_Early.B 8679.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\1ae826e2-5148-47bd-a44c-711ec9cc9c75___RS_HL 1954.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\c3bf3f15-b1ae-4e36-97a4-f341879db6ae___RS_Early.B 8263.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\c48693cf-14bb-48ec-96fe-240bd2269866___RS_Early.B 7609.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\3b241fa8-12f2-4c80-afe2-0a4cdc8f34a1___RS_LB 5138.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\29dafc9e-eb0f-4f3b-99ab-a617b8163e50___RS_LB 3052.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\7e6c8297-dfe1-4826-826e-01d696cc263b___RS_HL 1863.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\467991cb-4b55-4b00-9b18-7ff5efdd7adf___RS_Early.B 7290.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\7c0e4eed-d8e2-410f-a7bf-9f5a1c4a566d___RS_Early.B 8042.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\0f4ebc5a-d646-436a-919d-961342997cde___RS_HL 4183.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\b86274d3-554a-495d-8304-76484e3c4d15___RS_LB 4442.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\0acdc2b2-0dde-4073-8542-6fca275ab974___RS_LB 4857.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\35621849-08fd-442a-a94e-139b2657106e___RS_LB 4055.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\b8b7b98a-eb1a-4213-9b0b-aeef4df427e8___RS_HL 1858.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\38fa4c3b-0541-4d14-80e7-84a1153b9e5f___RS_LB 4713.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\a29ed5b2-153c-4f0e-a633-f698c9ff51d2___RS_Early.B 8840.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\2577b25b-c0ac-442b-8093-42e6490bad1e___RS_LB 4319.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\f926e3c1-74bb-4397-85ca-725a54dfaf49___RS_LB 3053.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\9fa151cd-43d7-42e1-9235-72f58c584a4b___RS_Early.B 8581.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\9bef32f0-dc02-4223-a378-6a41c6bfc7a9___RS_Early.B 8444.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\d55f09eb-e463-4abd-aac6-fb144b30ead7___RS_Early.B 9004.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\b28c43f9-5844-4e9b-86bf-36bc114cae07___RS_HL 1736.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\7050bb1d-af0d-47c4-8f35-23b9561b8024___RS_LB 3313.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\20880dc9-069c-40e5-81be-6d6e33f9519c___RS_LB 4098.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\6f88dbd4-3e54-47ae-850a-0e9c7d9d700d___RS_LB 4737.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\5f0801e0-b127-4596-9f82-eb36f8ee5c85___RS_LB 3852.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\6a72ed4a-cdb5-4a50-9a0d-efc119066fd7___RS_LB 2865.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\6eebb348-cafa-4863-937c-3b249f71df0a___RS_Early.B 9230.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\ced49a2c-c7b3-4c10-9475-2b004afebff1___RS_LB 4436.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\d20fef22-7016-4115-9930-a66b32c718c6___RS_LB 4417.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\52dd2fdd-6966-450c-a42b-ee14428d4271___RS_HL 1955.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\b89db9d3-a413-4781-bc88-5f6c2085ab5f___RS_HL 1909.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\58475c1a-a4c2-43bd-b361-60523b5c62d2___RS_LB 3912.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\6b8024be-e45f-459f-9817-8d6fb0dda89a___RS_Early.B 6904.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\923d4cc3-021a-4bcd-9f5f-1d6f69e4ad33___RS_HL 1888.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\4ae82355-6885-40e7-9807-dabe46ed3441___RS_HL 5410.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\de0ae213-3479-4f07-b7f8-d59607a2caa8___RS_LB 2528.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\b35b9f8b-daca-4d12-a5be-defe68d0acc5___RS_HL 1903.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\6edb7358-f41f-4fd2-8371-12700bdbc94c___RS_Early.B 6801.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\42bc0da9-199f-428f-854c-a9b05c57aa75___RS_LB 2770.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\aceeb511-1332-4d25-b9fe-64d53445396a___RS_LB 4837.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\0a6983a5-895e-4e68-9edb-88adf79211e9___RS_Early.B 9072.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\f30983c0-6e20-43cc-8672-4622ca34c830___RS_HL 1949.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\e09c5edb-1e38-44bb-bb55-260fa32d6a58___RS_Early.B 7340.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\c073bdde-9753-4035-8758-31fdc7cae993___RS_LB 2916.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\0f1fb568-1b12-45ef-ad99-c59fa9075693___RS_LB 3242.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\9846eead-9fc1-4c35-8b63-1adfbdf0b118___RS_Early.B 8325.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\61b05f0a-14bc-4c8f-a256-57c8b8898d8c___RS_HL 1769.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\db60c4cf-30f1-460c-a345-3045f192f725___RS_Early.B 6722.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\b59e4b5d-4ef0-4b8f-a111-ee745e3d0334___RS_LB 4891.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\57e24d88-fd01-4422-b8b5-d688d2296184___RS_HL 5401.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\efd49e70-b8d6-493f-9099-b3d9d534f365___RS_Early.B 7854.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\5fcbde8f-52af-4963-b324-ff7f4dd6bd4c___RS_HL 1762.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\170f1f57-0fd4-421f-9c82-3b1804be63ad___RS_HL 1771.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\5ea316eb-10a2-42c0-b781-40d90356ccaa___RS_HL 1935.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\8eb5691c-0098-45f6-a782-e297ed340bc0___RS_LB 4153.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\d227e4c8-e203-4aa4-b813-25b96baa2869___RS_HL 1831.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\71c06efe-089f-49b3-beed-095bd7640e32___RS_HL 1947.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\26d0fa09-d463-461b-830c-3e970244cabb___RS_Early.B 7406.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\dca8ac5c-b925-435a-a5e9-da09fa8938a1___RS_HL 4182.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\f0a1af30-47b5-430b-b563-ef9a32a55dc7___RS_Early.B 6781.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\b925ad3e-fc49-497d-a6eb-115f0de20800___RS_HL 4170.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\414f6249-9f78-4af5-9593-9d5a7e7d979f___RS_HL 1918.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\dcb9073d-df5b-4a15-aecf-1c3af587cd74___RS_Early.B 8982.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\9570095c-02e9-497b-bec1-4e526f3462e5___RS_LB 2815.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\67f2bf79-1d71-4748-bcd6-a65006f12981___RS_Early.B 7289.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\04b964fd-7033-4cdf-88ef-b1acbcd8183a___RS_LB 2783.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\875d6ded-5f01-495c-a945-ad2e17f87f91___RS_HL 1848.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\acb84d77-5b1c-4beb-be27-99fee467bf1f___RS_Early.B 7577.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\cf3169aa-b842-46ed-bb1a-3e02b6858c86___RS_Early.B 7566.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\002a55fb-7a3d-4a3a-aca8-ce2d5ebc6925___RS_Early.B 8170.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\4f138229-2f00-4374-9c16-3732660bf011___RS_LB 4105.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\f795a3d7-2915-447c-9e6f-df1d895f98bc___RS_LB 2792.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\ad9b6cf4-e065-496d-91c7-5713ce14e19e___RS_HL 1926.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\60e9a878-13e0-4345-964c-fd807cd20bbb___RS_HL 1876.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\22322780-95b4-4b45-b626-26b22965d55e___RS_HL 1880.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\6bb48ab5-6f0d-4bd8-a3c0-bf2b6d5ed936___RS_Early.B 7281.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\ae9e4c46-171c-460c-a37f-ddf13c260411___RS_LB 4961.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\762672f4-17e6-4fd6-84f1-3bcb091b3ca5___RS_HL 5417.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\799b10e8-ba67-4e08-9abe-748789572ad1___RS_HL 1881.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\1650365d-437c-4d36-b110-113a88c1090a___RS_LB 5459.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\f2e7be26-b7d3-4e99-8630-8b1650192b02___RS_Early.B 7275.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\471fd810-047d-4c87-933b-14c8b46d4b20___RS_LB 5450.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\07dfb451-4378-49d1-b699-33a5fc49ff07___RS_HL 5399.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\f4b5ec24-d318-4309-8294-9126450d5d7f___RS_HL 1824.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\c0a69909-e94c-4155-a008-20b5445c56d7___RS_LB 3909.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\907f26b7-a14f-463f-a41e-f35d6e0f1417___RS_HL 1757.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\e439b96c-2ff6-4d53-b8f0-1ed720536b0c___RS_LB 4449.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\66b6c6d1-fe63-4c7e-8054-bdf6ff67ff57___RS_Early.B 7514.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\d36e9212-7594-4e4d-9062-0a98bc689729___RS_LB 5055.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\1d389389-0585-433a-83c7-30b42db2ca3f___RS_LB 3322.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\b101bc59-5734-4c39-896f-de29d98b1dce___RS_LB 4702.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\b811c2af-734e-4689-aa43-4ab1d4faec32___RS_LB 4719.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\0fd22207-cb37-42a1-965f-7dfe43f9d579___RS_Early.B 6876.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\4bbccfb6-5720-4c80-9b37-0c3ed8999c9f___RS_HL 1791.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\49f13f57-6881-4caa-839b-d93215ce1b77___RS_Early.B 7009.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\2ce7e8d7-4cc9-4ab3-9d22-8f7ad21d8eda___RS_Early.B 8609.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\c07db642-c675-4066-99b6-56bc8207fb37___RS_HL 4164.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\6dfdd5be-0999-4a5c-a35d-c760043fec23___RS_Early.B 8701.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\f4e0bb0f-5f98-497c-a090-4e4c47f6707b___RS_LB 5153.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\025f3c76-6d6c-4dad-ba22-e3e72d084ef1___RS_LB 3105.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\d98195f0-bdf8-4e0d-9fd5-af86cfed2a6c___RS_LB 4790.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\c53efbea-fddd-481d-aec5-14fd3c3e1723___RS_Early.B 7796.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\a343cad1-3b4d-4761-b222-d0bbc0f4bdc0___RS_LB 2569.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\a4cc86e3-ac4d-4b72-89a2-6cf106831908___RS_Early.B 7346.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\a33c54fb-6b78-4235-b34e-42f85f6bc5b8___RS_LB 5060.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\07fea080-7f6b-48e9-b6b5-10d7daf57610___RS_LB 3210.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\2addf5f2-acc5-448c-88a1-fe357d9aa9ac___RS_LB 4736.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\4e40c113-4ab2-4a71-9ecc-5ceb67905190___RS_Early.B 7446.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\b0eebb8f-c322-4b56-8897-2cc98d474440___RS_LB 5286.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\54f86311-9d76-421b-b401-0b02f6e738a5___RS_HL 4172.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\5a3fc4bb-a78c-4276-8934-f0b037ffb860___RS_HL 5412.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\0f243024-b1fa-4f96-ac7e-ecaf6dc5bc37___RS_LB 4925.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\20ac28d6-5708-4e31-8676-1b1979de094f___RS_HL 1735.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\dd875158-7897-4f5d-ada1-46e7e382ea96___RS_Early.B 7912.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\3a00204c-5e53-4e5d-95a6-f8819031744e___RS_HL 5420.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\7b32b8b9-6b65-44e6-a3e5-edd7a5d62ec4___RS_LB 4142.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\b9ea902d-e557-4fa5-893b-39a7a57c0121___RS_HL 1893.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\bc7552e4-3901-41b8-8bef-727eeca4270e___RS_Early.B 7942.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\af79e762-c2f7-4e37-926b-ce27dbc52fc4___RS_Early.B 6858.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\890ffd2b-7365-4a91-b0e1-f414da0a17a4___RS_LB 3216.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\51a03694-82cd-43a5-9877-ddce42c1a5ad___RS_HL 1779.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\7dfb162c-0384-46b3-bbf7-f0929bd00921___RS_LB 5235.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\3f3bd8d4-82d4-456c-a3fc-068a63710d52___RS_LB 4971.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\e51367c1-d582-45e3-acf6-b0e652b43d3a___RS_HL 1873.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\f5fca019-b28f-4000-9d5e-b0b5fd061304___RS_Early.B 7503.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\e693354a-053c-4093-8642-cc8f5f9eb2cc___RS_HL 1746.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\929107f1-4ae9-4dae-8319-ae7cf4804236___RS_HL 1932.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\5d505af8-3f73-4781-980c-a4a696a04550___RS_HL 1934.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\fc9b06c8-7c63-445d-9858-a5a0c7be719b___RS_LB 3273.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\b21bc878-7b63-481e-a6d1-7e972627210e___RS_Early.B 7656.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\ed270d5d-3523-4bc2-b208-4f5304bbfeef___RS_Early.B 8218.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\24fb74df-0aa9-4e89-9ba4-55a4664438ab___RS_Early.B 8634.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\f164ce92-d109-47ca-9f75-380a7f16155a___RS_Early.B 7104.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\c6ecc36c-1886-4d2d-89aa-0e9e9dc7ba32___RS_LB 4997.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\bde33d08-678c-4f84-b80e-fcb986a9a446___RS_HL 5415.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\42148e3c-34d6-484e-a4b8-8dc037667a4c___RS_Early.B 8235.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\d340704d-cc00-4068-bb8a-ae70840b7bfa___RS_HL 1773.JPG,Potato___healthy,Healthy
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\8994b76b-6e1e-42d3-b07c-99abca3fa35b___RS_Early.B 7762.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\d1184bb1-defe-44b3-aa71-d03fe11bf535___RS_Early.B 8787.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\b9302a2f-a369-4b05-aed6-632287f42ed7___RS_LB 4452.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\b469e38c-ef99-4ed1-b294-1e65727138fb___RS_LB 4056.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Late_blight\1a5f4258-21df-4334-a933-2ef073c932ba___RS_LB 3089.JPG,Potato___Late_blight,Late blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\8e05b766-d0a9-4621-9bb4-d16bef411dda___RS_Early.B 7238.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___Early_blight\52fb5725-33cf-4076-9abc-93311d027da2___RS_Early.B 8415.JPG,Potato___Early_blight,Early blight
+Potato,datasets/PlantVillage/raw/color\Potato___healthy\3edf7c3f-73e0-439c-870d-76cfd7c3bc45___RS_HL 1859.JPG,Potato___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\81d21a0e-8551-41e5-b8d6-b5840fc6cda9___Rut._Bact.S 1400.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\16e9d47d-7ee6-4507-9593-e31f65bfee2a___Rutg._Bact.S 1153.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\7ce08c69-b8ad-45e4-b91e-6d45a257973b___Rutg._HL 3568.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\0a71ba91-8bde-4a91-84a9-bf950488f718___Rutg._Bact.S 2121.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\351fa63d-34fc-4cfc-bfd0-437387c63973___Rutg._HL 3694.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\936a40b0-d0ef-4ade-a136-f8dd319abb79___Rutg._Bact.S 1383.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\984d59ff-da33-4899-a4d3-eb3d5a0ee002___Rutg._HL 3630.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\06296d5e-8131-4d02-adbd-d6eed405c890___Rutg._HL 2437.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\1ef09571-8a75-4c3e-8275-321d0d670509___Rutg._HL 2465.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\f85485a5-c7eb-4562-9568-a06dedbf193c___Rutg._HL 3526.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\3010f447-8593-4a2d-b01b-8dfa5733ca06___Rut._Bact.S 0863.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\eb8fcf24-80dd-4c52-bd0f-a8254b6abd94___Rut._Bact.S 1155.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\f6dde179-db72-40f1-beea-3566d1ca4eed___Rutg._Bact.S 1291.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\fcd5573f-73c7-4cbc-9856-24c858a49ed9___Rutg._HL 3711.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\a5f9fefc-e6f0-4e02-ab82-d92af46b1377___Rut._Bact.S 3399.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\e7e532ec-6d7f-4c2a-9687-c8b4843048b0___Rutg._HL 2404.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\b80a9d15-d583-49a9-92d7-01dc70ab8b9a___Rut._Bact.S 1169.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\2d3ac070-841f-434c-a316-7dae05c37b5e___Rutg._HL 3640.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\9257bc50-ad01-4de3-84b6-6ac5f6bb0b9a___Rutg._HL 2421.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\d2dc2349-7e0e-4e01-b9b9-309464686a3f___Rutg._Bact.S 2338.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\33dc75f5-c745-4e1e-935c-2c841e29f402___Rutg._HL 2493.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\69563b6b-e388-4dea-b793-74405a876630___Rutg._Bact.S 1216.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\a36b7c13-2c97-497c-a168-b6a68a6a95a4___Rutg._HL 3679.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\663e92cb-d4ef-49f0-a5bd-e9069c351136___Rut._Bact.S 1553.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\e0959baf-d957-4710-a827-c2a9acbc342c___Rutg._Bact.S 2139.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\c49c72c2-693d-45a9-89f4-ecfcf085b549___Rut._Bact.S 0821.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\1f12cfba-3acd-458c-9a6c-9be0a4c7668b___Rutg._Bact.S 1722.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\10cb4d5e-c22a-4b3b-8725-3a78368d257d___Rutg._HL 3538.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\148afaa9-0ccf-4784-9d89-83e024d1ccf4___Rutg._Bact.S 1485.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\5a0a13f3-a4d5-47f3-8c69-ebc32d5e3e91___Rutg._Bact.S 2061.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\ae51204a-8c7c-4c02-92f7-96d33072c1b7___Rutg._HL 3731.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\fe355408-3cd2-4d60-81b7-70b8670bda32___Rut._Bact.S 0777.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\62aa8c46-3dac-4ddf-b567-a86132ffaabc___Rutg._HL 2466.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\bc466949-b09d-4cd4-82ab-72f5853c2441___Rutg._HL 3753.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\301918fa-f6bb-4729-acfb-0366a97045ac___Rutg._HL 3723.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\66d8e429-28f1-487f-9eeb-485d06912e63___Rutg._Bact.S 2215.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\73d11663-9e0b-4056-a2f6-68ec80173294___Rutg._Bact.S 1496.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\ba02d065-7f2f-46d2-9868-e81c997d5cf7___Rutg._HL 3593.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\030738f0-435a-4565-af45-dcd80c6abbab___Rut._Bact.S 1355.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\4b61c876-9741-4bf4-808b-34375fdf7149___Rutg._Bact.S 2391.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\1836e3c3-1ca4-48da-8691-790c88e6e918___Rut._Bact.S 1551.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\f465b9b3-57e0-4692-a5e4-ddf6ee6154eb___Rutg._Bact.S 1669.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\5f517529-5fed-4253-b931-582c5edbf281___Rutg._HL 3647.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\e4a5bd86-b2c3-4830-b01c-759c6a7cd05f___Rut._Bact.S 1392.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\2db4ac2a-c6e8-48e2-a2f3-4babea0167a8___Rutg._HL 3544.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\c044cc7b-25aa-4627-bd10-848ffa632583___Rut._Bact.S 0775.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\e365fd19-4922-44ea-ae2a-ab3cf9b9dc00___Rutg._HL 3689.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\befbd94d-21b2-4715-b4c4-cdbe3f86c9a2___Rut._Bact.S 1125.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\eccc0cfa-3371-45fc-88a7-e3d4f08d268a___Rut._Bact.S 1189.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\eb5e4575-3603-4d17-8132-53832e4c88e9___Rutg._Bact.S 1635.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\904ebe05-0fb1-42b5-a4d7-1ba4f10687fc___Rutg._HL 3648.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\7a42f00f-0b6f-48f4-ada5-569fb12ce8f7___Rutg._HL 3682.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\45a3528a-515b-448e-8337-a5d4ab48de91___Rutg._HL 2457.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\d48e765a-2a8e-4e87-a01d-2a45500fc506___Rutg._Bact.S 2371.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\29ba44c8-82f6-4841-b70c-1bcee8e3f5b9___Rut._Bact.S 3430.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\7dead63c-e61f-4b32-9a82-80430fb73db8___Rutg._HL 3704.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\5227377f-ffad-4c90-8bd6-a778cae82e1f___Rutg._HL 3599.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\7fb5aa1b-3cbf-49b2-9150-ca4342941358___Rut._Bact.S 1255.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\287f54ec-c6a4-46df-8da6-eb717f030cdb___Rutg._HL 2419.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\f09966c5-369a-4533-8467-f2ee3bfca41e___Rutg._Bact.S 1764.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\d3fdde62-a86b-4ac9-bf87-c898df257417___Rutg._HL 3592.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\368aa66b-0e26-4b1b-9618-4877405d0b48___Rutg._Bact.S 1428.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\1d97669b-b6a5-4239-a709-2b2c9de4d2d5___Rut._Bact.S 3449.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\9c24688f-ad46-47d6-a2d4-597c97d57bcd___Rutg._HL 3614.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\ac49b494-47ef-4089-90c2-a6f87f4031ae___Rutg._Bact.S 2240.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\474fb785-a088-4f76-8874-d7a0893ebb64___Rutg._HL 2414.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\bdb5b6fd-1372-45d6-b7cc-299459c4c338___Rut._Bact.S 0773.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\8487294e-5dfc-499b-8582-f25f7da24b9e___Rutg._Bact.S 1858.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\7c443efd-1807-46fc-9b6b-53d8b9793838___Rutg._HL 2417.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\18b6975e-9de3-404d-a5d6-9f4a15628bcb___Rutg._Bact.S 1366.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\aedd3442-b50a-4df3-aed3-dbcfd371f925___Rutg._HL 3550.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\c42a4633-d298-47ef-8a85-a68730516d00___Rutg._HL 3514.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\4b55dbcf-2887-4c07-bfd5-8b2d9e49547b___Rutg._Bact.S 1133.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\33324434-3bb4-406e-a0db-3dafcbdb5bfb___Rutg._HL 3601.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\07c2bde2-5bde-4c55-ae2b-0286761adefb___Rutg._HL 3575.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\d81386cb-e2b9-41d1-88b4-77ebf4661272___Rutg._HL 3525.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\fe3bc54d-4164-4fea-a0bd-d96299ab3422___Rutg._HL 3578.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\3989295f-5b92-43e7-b48b-dcfe90f01566___Rutg._HL 3677.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\50c749f4-07a9-41ae-98e1-f8db4697d6b9___Rutg._HL 3734.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\aa305449-0689-4b5d-ad10-a3cc91b90217___Rutg._Bact.S 2319.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\93419b00-008e-4b29-bb93-b9e2769aa450___Rutg._HL 3627.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\ae214f25-4b80-4b63-812f-b044497de086___Rutg._Bact.S 1751.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\5ea01071-e066-4018-9208-9e68e3e9f355___Rutg._HL 2476.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\cc96e538-a32d-4277-b2da-3563696b2ad3___Rutg._HL 3690.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\9baa6168-f8f0-4940-83e0-256ec3363fd2___Rut._Bact.S 0854.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\413ac1e6-a5f1-411c-b610-81b8290bbed2___Rutg._Bact.S 1849.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\cdf47d8a-0751-4a9d-a032-9e769d6d17bf___Rut._Bact.S 1280.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\2db06230-668d-497f-b53e-4d8f75552dab___Rutg._HL 2412.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\0598c367-7200-4f61-af7b-eddb6bf99e55___Rutg._HL 3737.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\f865c19d-1f57-485e-a653-bd98b9c80a70___Rut._Bact.S 1554.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\b4b622a1-c1ec-4000-ad27-254c6706eee0___Rutg._Bact.S 2377.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\844d9bad-d56e-4b49-be1f-faaad61f3018___Rutg._Bact.S 1149.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\52141a75-629d-42be-be02-8ab0ba5be054___Rutg._HL 3722.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\d3d71eac-405b-45a0-b1ec-b29cb6eca67f___Rutg._Bact.S 2294.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\85ae31a4-9a9d-4684-b2df-fbc5abb051bf___Rutg._HL 3755.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\c1ca523f-d424-4167-b555-4c73f20fc2a6___Rutg._HL 2490.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\dc245e5d-5808-42a5-94fc-082aa90f6ca8___Rutg._HL 3581.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\29a31c1a-3075-4ffc-beb4-cb98e2febdf1___Rutg._Bact.S 1616.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\02e47796-808b-449e-bbba-f6e0262fa589___Rutg._HL 3714.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\70effb6b-66f1-4205-825d-6ade399e7988___Rutg._HL 2485.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\24539bb3-bafa-4892-b4c7-44d228e0fae0___Rutg._HL 3709.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\9a374337-da62-4537-ad83-f688c8f29f23___Rutg._HL 2473.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\81283062-51eb-49c8-bd14-1fcc4af05290___Rutg._Bact.S 1801.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\06432e54-2ada-44c5-a720-656b254f8ddd___Rutg._HL 2410.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\35d97a27-1462-4c2a-9e56-840ddb6a034b___Rutg._HL 3509.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\635b5e6e-98c3-4dce-88bb-55a85a2e4a14___Rutg._HL 2459.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\06262e1f-9d2a-467e-be65-b2be372f84b1___Rutg._HL 3548.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\e95e665b-4b1d-4442-a047-7c03c58ce7c6___Rutg._HL 3537.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\693c2280-e48e-46a2-8ae2-06a477862208___Rutg._Bact.S 1338.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\ec7a76ed-fa0f-4f7d-95a9-f1875c69a355___Rutg._Bact.S 1403.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\a2f68cd8-68fc-41f9-a5e8-c1eea81a69ad___Rutg._HL 3557.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\50983362-4b54-4925-9a9c-7ed42655c3a0___Rutg._Bact.S 1773.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\a715be2a-0f9b-41e7-9d90-1d9ffd077747___Rut._Bact.S 0848.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\3af5d6d0-8faa-4cd1-92a9-306f3e00b5dd___Rutg._HL 2427.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\fe5314bb-9c7d-4e8e-abca-82d2ddb7bf12___Rut._Bact.S 3411.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\96a1d0ec-4c18-4ec3-bb7e-7105be6839eb___Rutg._HL 3750.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\04158c05-5a58-4b81-97db-578e98cc992c___Rutg._Bact.S 1870.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\0831c6e7-4a37-471b-8f93-2206a4a8f73a___Rut._Bact.S 1509.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\e2d5ec35-0df5-4a48-92bd-1047ef19a164___Rutg._HL 3757.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\b3c82066-ac27-4f8f-b8c4-520a2d40a132___Rutg._Bact.S 1430.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\4fca1600-ca6b-4141-b890-7577b733be62___Rutg._Bact.S 2113.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\c4cf1b6a-7d05-4064-86ec-6224afb6d936___Rut._Bact.S 0914.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\d5cef93b-b589-4bbc-a383-c717a80bd915___Rutg._HL 2452.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\0f23a9de-10fb-4d68-8601-021632911267___Rut._Bact.S 0743.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\6544ed11-a701-4a1a-8b7c-9cfbdfd8154c___Rutg._HL 3607.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\0a05b466-12ed-4ef3-935c-ea7e73107705___Rut._Bact.S 3353.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\10986528-88f0-40b1-87b9-1dd96eacfc55___Rutg._Bact.S 2380.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\d3d98000-30ff-4ed5-bdb8-42fc9abcaf5d___Rutg._HL 3582.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\94024b2d-547e-43b3-8a2a-762a1febc9da___Rutg._HL 3609.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\dd98ee21-3c19-4e7b-a252-377b78972797___Rutg._Bact.S 1689.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\04c14871-257f-4067-80f7-ecc5e50f42a4___Rutg._HL 3631.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\65f9c558-af8e-4346-aab7-77f7d353e75a___Rutg._HL 3665.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\3412d130-23e9-46eb-944a-82337b9555c6___Rutg._HL 3646.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\6a69def6-4b4d-463c-865a-7b932d487054___Rutg._HL 2429.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\0a4795b0-5144-4dea-a7ed-b6243416e8d0___Rutg._HL 3530.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\ac8bfb1d-95c7-46ae-9207-89b5c8606811___Rutg._Bact.S 2198.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\b596ae46-5248-4dc0-8028-6d2f3f43504c___Rutg._HL 3553.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\db647285-3411-49b3-b8d7-3670cf216e52___Rutg._HL 2418.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\30b5e155-096a-4a10-93e6-0c2bbf88e203___Rutg._HL 2438.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\3e2ae5f4-1c7f-493c-b377-1890dd9cba25___Rutg._Bact.S 2006.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\9d336e32-db0f-4139-bf2b-283f1a79d42e___Rutg._Bact.S 1321.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\5b926cc3-78fc-441c-908d-49b67d01b1ab___Rutg._Bact.S 1520.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\4ac10c27-25ba-4612-9351-13491106abf4___Rutg._HL 3741.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\078ed2fb-4a57-479e-888f-4dd573929d8d___Rut._Bact.S 1187.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\93a9f17c-7290-422e-a643-261587d4bab2___Rutg._HL 2475.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\a83faf6a-2aa7-4bc3-8709-f5acc6255bd7___Rutg._HL 3678.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\2e75c3a9-406e-4afa-a3f5-d9a686776539___Rutg._Bact.S 2217.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\20bc6354-137f-4418-ad54-37cd28ee80b5___Rutg._HL 3554.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\efa00530-b592-46d4-827a-1eb1a7498608___Rutg._HL 3619.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\40dc8e8c-0ff3-4ca2-af54-bae5563f4b7b___Rutg._HL 2454.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\e213f2f0-a4e7-4ae2-a1c2-5c0bad84b195___Rut._Bact.S 1091.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\bf5319b9-2b02-496b-bf0c-a767a90a8641___Rut._Bact.S 1170.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\ac94949a-32b1-427d-acb1-cb459c8b8d45___Rutg._Bact.S 1347.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\810f50b4-3625-4354-9b8e-e30b39e83db2___Rutg._Bact.S 1530.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\1150d1df-5db3-43fe-80fb-47b371ea22b4___Rut._Bact.S 1152.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\88025ed3-53e8-4f5d-b9a2-3c67a01cae05___Rutg._HL 3563.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\376521a0-fc29-441d-adfb-4fd31a02b643___Rutg._HL 2402.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\715cc508-e609-4ff4-968b-3953be3b9ace___Rut._Bact.S 0755.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\6a2f2cb0-1a49-47ea-97a0-10ef2704c97d___Rutg._HL 3687.JPG,Peach___healthy,Healthy
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\49739c44-199a-4420-b257-986abbe5d108___Rut._Bact.S 3456.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\84ea10c5-894d-44a3-9ae3-d750ded67bc2___Rut._Bact.S 3381.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\37c4a377-375d-400e-ae1a-2444f17d7724___Rutg._Bact.S 1962.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\2aee9d93-e544-4827-be5c-72fd733579d9___Rut._Bact.S 1226.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\a139dd11-8244-4949-a97e-192574056747___Rutg._Bact.S 1396.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\9fcc7e82-89f1-43d6-a7c3-3e87d7b3d96c___Rutg._Bact.S 1507.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___Bacterial_spot\40097990-d00b-4a0c-a46f-26283fe00f56___Rut._Bact.S 3368.JPG,Peach___Bacterial_spot,Bacterial spot
+Peach,datasets/PlantVillage/raw/color\Peach___healthy\9b46117f-ba00-490d-8af4-3878524300f7___Rutg._HL 3590.JPG,Peach___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\c563cf1c-da17-4c03-b3e8-b306334e0270___FREC_Scab 2933.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\4dadb9f1-27b1-4d3c-8111-d1602febd585___JR_FrgE.S 8632.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\052e3deb-0499-4685-bc39-cea7f1df0700___FREC_C.Rust 3742.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\6c213dbb-aa21-4334-a773-8dc69f4421d2___JR_FrgE.S 2909.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\edf726ff-0eff-46a5-90d3-23badf249c46___FREC_C.Rust 9972.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\1617e81b-190b-41e8-b258-cf432f65b7ab___RS_HL 6058.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\6519f187-e99f-4a02-9a28-eb4e167ea35c___RS_HL 6015.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\179ad6a1-385b-42a2-8232-538664869673___RS_HL 5771.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\d91b6c09-9022-4860-98fb-643c0ec85fe3___RS_HL 7965.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\188d8d1c-a33a-4513-b97f-466135939339___RS_HL 8151.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\88b51f59-08ed-41fe-8402-69f0964f87fe___FREC_Scab 3299.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\48420763-bd18-49b4-9ab4-69319b5733f2___FREC_Scab 3201.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\0cefbd12-c195-40cd-b2d1-be0f9ee550b4___JR_FrgE.S 8762.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\30fb7843-8e70-407e-b361-aa54a7473c32___RS_HL 6143.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\517d0958-b10e-4260-a736-7a4bbb9706c0___FREC_Scab 3497.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\c35175e9-8421-4af6-a6dd-fc8163d7ba73___RS_HL 7876.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\bb1f1f60-cd69-4661-aca2-bcb19eb1def2___JR_FrgE.S 8785.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\39be15a0-4c7f-4a8e-9938-829bec85fd1c___RS_HL 6209.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\3c412dc8-dbe2-43db-92ba-28ce72f835f6___FREC_C.Rust 9930.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\f3ff804e-bca4-4a23-9af9-1f5b8c5c9980___JR_FrgE.S 3053.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\a65ad047-7fcd-4059-a4fa-15cd09a284d4___RS_HL 7861.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\5dbcba87-93fa-4c21-8abd-bc20c93b359f___FREC_Scab 3258.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\44acd453-48a7-48db-997a-34b00a4d437a___RS_HL 7892.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\83d10707-6253-4717-8c8a-6ea3ebb1e0e1___FREC_Scab 3138.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\14c623e5-051c-42f6-9e4f-f7a93e6a723c___FREC_Scab 2965.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\ecfabcf4-106e-4357-8058-948dcb2f4798___JR_FrgE.S 8821.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\6c38e74e-6926-45f1-a1cf-c974d49491e4___JR_FrgE.S 3076.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\f85fb3d4-c93d-4ef3-8ff2-47171f8aea77___RS_HL 6132.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\9eab7829-c658-4544-b6ba-f7fb10035aab___FREC_Scab 3382.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\dbf6dab4-0765-454c-8cb9-6b4329bca971___FREC_Scab 3225.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\57113348-f0fa-49d9-9d53-46edc4ae7bdb___RS_HL 6215.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\a77bffea-c0d7-4c29-bf1a-9401fb8d42ad___JR_FrgE.S 2872.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\17b9f64c-4660-424f-9c8e-d9a49654e512___FREC_C.Rust 3776.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\bcc248dc-0c65-46f0-b80e-bac2b8db5045___FREC_C.Rust 0013.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\c475ca60-0635-4bd9-8d2f-d3e7003304c0___RS_HL 5814.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\4f9a2639-beb2-4e4c-a62d-805792a50f4e___JR_FrgE.S 2944.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\7ceb532d-1a58-4a25-bbff-8dd04a117744___FREC_Scab 3422.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\2824df6c-6e1e-4dc5-9035-098c32988662___FREC_C.Rust 4292.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\be00705f-de03-4448-b186-fc47e39859a2___JR_FrgE.S 8811.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\815d2612-ee00-407a-8a0d-d0d94c7e0a9f___FREC_Scab 3461.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\6dfd829f-aca0-459d-aa67-ed4636a66033___JR_FrgE.S 8653.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\276ed34e-9987-4b38-b83b-8626504fc204___FREC_Scab 3050.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\c95d4ca9-d33d-4cd6-b0da-31f327e8a5d6___RS_HL 7911.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\1ce9343f-125e-4abb-9cd4-fddf761504da___JR_FrgE.S 3096.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\b1a2c1e8-e1a6-4d25-9d5b-1488e9d8b0ee___FREC_C.Rust 3938.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\72fb58a6-e08c-4192-8c00-f5f5916c7ff8___JR_FrgE.S 8596.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\8817af29-8b64-4fae-be6d-f05a2eed6b85___FREC_C.Rust 3695.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\94ef739e-57a7-4f97-be8e-6ba2cfd16780___JR_FrgE.S 8664.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\ab55985d-4327-44d3-ac98-17d99f4bf18d___JR_FrgE.S 2754.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\d3355b6d-0a25-42b5-afb7-60b3471f9be7___JR_FrgE.S 2878.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\fb27b16c-4ac1-45e9-abd2-487a1a528fb0___FREC_C.Rust 0206.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\87ea6ae6-eaf6-468d-85cd-cded92ba526f___FREC_C.Rust 9963.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\0ce943e7-3fed-41cb-8430-0e0f54ff2bc4___FREC_C.Rust 0014.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\2b15f14f-6fa9-41fe-8b84-388a4d5bbc33___JR_FrgE.S 8578.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\32454154-edbf-464f-8097-e99a3d9a15af___FREC_Scab 2936.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\c1d81b03-9e29-4f99-813b-1a9578defbc8___FREC_C.Rust 3942.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\14009d84-bca8-4054-b09d-7fd4241c74a6___RS_HL 7907.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\7f1f4f8b-86cc-4cc5-bb70-8b1653cea8ae___JR_FrgE.S 8649.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\6d276438-7f26-4b65-b425-a18ce241ab04___RS_HL 6050.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\6cee3edf-8909-418f-a27f-5e175e7ccd77___FREC_Scab 2951.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\821d427b-7aff-475c-8d76-6c984e09463f___FREC_C.Rust 3760.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\03fd7154-2e33-4fb6-999d-bfc3a3f467fe___JR_FrgE.S 8681.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\8c916434-af92-4360-9833-0422aa510f7e___FREC_Scab 3245.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\d6485527-aab0-463c-b895-64d7612f45f1___FREC_C.Rust 0144.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\38e76f0a-63cb-460a-b0fa-f20e561dc2c0___FREC_Scab 3481.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\9ace7aaf-8950-43b5-bafb-2c63f8839c20___FREC_C.Rust 9867.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\cc73875e-54c2-49a1-91bb-f2bc85a93f8f___JR_FrgE.S 2747.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\51f4101a-e126-4e3f-a06d-67befea24921___JR_FrgE.S 2939.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\a16cfc1d-26ae-4bf8-bd37-5f1ba495447b___RS_HL 5905.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\a31b7944-c213-4b83-a586-004d0522e355___FREC_Scab 3341.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\eb94b818-0cd7-4233-8315-1138c258eb88___FREC_C.Rust 0164.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\77004cfa-f435-49af-8435-7986927228ca___RS_HL 7609.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\258ce9eb-2b67-475b-b09c-0bc83b0987f1___FREC_Scab 3033.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\1cf4ad6b-8c00-42de-aff0-ee2662c54df1___RS_HL 7462.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\f864bef8-0fb1-43e1-866f-a1e78336be9f___RS_HL 7521.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\2768d40f-209f-4f71-a90a-a5f748fe299a___RS_HL 5938.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\30ae56d0-6974-4ad2-b4bf-486a97dcff5f___FREC_C.Rust 4088.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\5c320c7a-e164-43d0-adab-b966ff9e2c1a___RS_HL 8055.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\42f558a0-c252-4949-ba12-232731aa9a6b___RS_HL 7543.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\f2391b26-b388-4ffc-b735-9b8d859d1ffa___FREC_Scab 3312.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\aa87fd23-a302-4e4e-80e7-18a261b17fd5___FREC_C.Rust 9989.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\c745cec0-6c89-4bee-b0c2-a71a925b7f1b___FREC_Scab 3227.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\097f37e1-d490-42e6-84d2-51e5385bf886___FREC_C.Rust 9861.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\4d7f4b74-59f6-431e-afa3-6fbbb9ac90ea___FREC_C.Rust 0145.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\1547f817-6a4d-4cbc-8ce0-7dff293562ee___FREC_Scab 3194.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\9db01900-2a71-4acc-a9e8-f1a462707cf8___JR_FrgE.S 3004.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\f79c50ef-d89d-4371-b581-810b37eb2ac9___FREC_Scab 3255.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\18ba5927-bf67-47ff-bdcf-11056e368b60___FREC_C.Rust 4258.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\99d2c488-dfa2-4dde-a3de-a9cbeca28583___RS_HL 5823.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\ff7087a7-3388-45dc-a9e9-0aed99539223___JR_FrgE.S 2979.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\7558e6ff-8441-4ed8-b881-54288ab95441___JR_FrgE.S 2920.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\e5d9029b-ba16-44c2-be95-66199f1a8a96___FREC_Scab 3317.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\46aef257-999e-4158-9107-c5f5c7c8016a___FREC_C.Rust 4147.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\2902e85c-1705-423b-bb02-80e2d93bc54e___JR_FrgE.S 2922.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\6a858b72-4061-4fa1-a83d-04d83f83ad77___FREC_C.Rust 4281.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\7671e6ca-f9a9-4657-a96a-1bcf0df3abe7___RS_HL 6231.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\e15e3b48-edda-485d-b5a0-0d876f441b73___FREC_C.Rust 3692.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\1962d1ec-fb66-4583-b631-81cd23ecf063___FREC_Scab 3238.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\5ba35826-8831-4638-a443-5c28f80c4de8___FREC_C.Rust 0212.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\68a4878f-c220-49ff-a858-5b026e56e7b0___FREC_C.Rust 9844.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\39c00da9-396e-4bd3-8e4a-f701c11d4fa7___FREC_C.Rust 3907.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\ad8d7957-d361-44cd-ab49-f58e23870614___FREC_C.Rust 0110.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\444c4ed0-3bee-4059-870a-a15a00f0e37e___FREC_Scab 3067.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\79e57aaf-f825-4818-9594-621327134e0b___FREC_C.Rust 4219.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\46b6b57e-9c90-4de7-9fb1-b8b674d51f38___FREC_C.Rust 9857.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\20c2fcd9-0df2-4a18-a976-5a4f2e3f22aa___RS_HL 7882.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\3fb3806c-db88-491d-b9b0-191b3d5964cd___FREC_C.Rust 4130.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\03109942-bfa2-4728-b375-4f02a95957de___RS_HL 8066.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\c035251c-a97e-4a3a-afb6-5e465bb23ba1___JR_FrgE.S 2906.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\7dd50c96-8c45-4a38-bb17-e382cd5a3578___JR_FrgE.S 2829.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\a38a8891-5883-4cfd-9718-2566dccfa114___JR_FrgE.S 8670.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\77843368-1495-4113-b865-83e381f0641e___JR_FrgE.S 8791.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\8306d4f0-6a4f-4f02-86ca-72b1a950f420___FREC_C.Rust 0175.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\536ce9e9-6c98-42c6-9447-f38073b3e9da___FREC_Scab 3222.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\fd35b750-8672-4801-895f-88a1bab1ac70___RS_HL 7277.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\d42691a9-d8a5-43f9-b9e6-7a2cd5bc8371___FREC_Scab 3224.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\c418f9e9-92e8-46ce-ba41-50b0f9b45d38___JR_FrgE.S 8585.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\4d02c4a9-4b0d-4b4b-9695-91f08228ee53___FREC_Scab 3274.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\60a8b7ad-7039-4c35-82da-ad011a1e856e___JR_FrgE.S 2805.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\73a2cc6f-1383-4f70-bda6-02f4c0944ee5___JR_FrgE.S 8692.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\a4e8bc4c-4522-4a7d-b7c9-70c4b220561e___FREC_C.Rust 3570.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\c0f4f71a-8f53-4a0a-816f-d400a445680a___FREC_Scab 3459.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\77f413dd-06cd-4e01-92f9-fdb8d0320b68___FREC_C.Rust 0089.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\f0d56524-1296-4a54-bafa-9b620baf9f1d___FREC_Scab 2942.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\5ac53fe2-9869-498b-b13c-fe8b3a5933b1___JR_FrgE.S 8678.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\a2d0df69-e2ee-4b7b-8b48-051027a83258___JR_FrgE.S 2936.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\e60576a0-8d11-4fe9-8efa-5fe763573dc7___RS_HL 7406.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\5069c246-1254-4396-a0f3-11bb6becd234___FREC_C.Rust 9868.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\246c33b0-fac8-4cca-ae8b-17947338b8b2___FREC_Scab 3091.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\f02732b5-5250-4c05-80cf-fa68e71fee69___FREC_C.Rust 0234.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\8cec684f-e301-4016-8bd8-4b686c6e4b9b___RS_HL 8075.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\7a13d83d-7511-41c5-9fd5-9fd18d3cf3b1___RS_HL 5685.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\ea119d19-1b3a-4767-af1d-e8b148a3bb8d___FREC_C.Rust 3579.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\88076c11-c60e-4aea-afca-a1f1187eff0a___RS_HL 5706.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\550b0aab-e777-4942-a186-fc910e0fa89b___FREC_Scab 3253.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\b122dc1b-a929-4b77-baa9-faf01744fd88___RS_HL 5657.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\32ba7e2f-7ad8-480e-9f37-28469e6802af___FREC_C.Rust 9811.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\b9e6aeac-899b-4f14-9e45-abb938f58ec1___RS_HL 8200.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\f33a08e5-03bb-4b97-991c-a1332866043d___FREC_Scab 2923.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\bceb695a-e877-4b2b-bf05-241661d511d4___FREC_Scab 3240.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\7eee2c9b-285a-411a-950b-7cd5547a9440___JR_FrgE.S 3028.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\848e865c-bdbb-41eb-a4d1-90f1d49d1d74___FREC_C.Rust 0067.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\c8ede452-70bd-45bf-b820-e06d19d541bd___JR_FrgE.S 8662.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\46597071-9826-4f76-b853-083b76c5ef63___FREC_C.Rust 3666.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\3fdbd8fe-f026-4fef-b02d-b451fb60cb86___RS_HL 7353.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\52c66129-6303-4aa4-97e7-8f1c0d24c57a___JR_FrgE.S 2759.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\a61c6603-0f78-4fb9-b917-99eaf0d67c3f___RS_HL 5853.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\27af3831-cc86-4c30-96a5-98d5a2375fcd___RS_HL 8183.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\0f33804a-5389-49cc-abb1-c414b243991b___RS_HL 7321.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\cb323687-3c3a-41d0-b5f8-445f15d9aa76___JR_FrgE.S 8688.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\8d911287-49a5-4b0b-b9e5-8d270baf40f0___JR_FrgE.S 8792.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\9b7399aa-1c3c-4137-ae4e-196cd23fe573___FREC_Scab 3468.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\453b09e4-6469-47f9-8599-f87e1d6eddf3___FREC_Scab 3048.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\a038a218-4c69-4f5a-9887-80fac9888782___FREC_Scab 3008.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Cedar_apple_rust\d4547913-b1ce-4620-b078-dbf24ea71764___FREC_C.Rust 4197.JPG,Apple___Cedar_apple_rust,Cedar apple rust
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\c21cf428-bfc3-4710-b5d2-69d1c0e94748___RS_HL 6268.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\7e64fdef-9cb7-40ed-9f40-f3c97d6e0e8a___FREC_Scab 3536.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\83636c4e-c4f1-47c4-81e8-0bcf7bac8995___RS_HL 5730.JPG,Apple___healthy,Healthy
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\a8037811-6ce4-4611-ace1-1b6492374135___FREC_Scab 3126.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\e3509da1-332c-4e43-977a-c57978ff6a38___FREC_Scab 3219.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\a2eb846a-da47-4d4d-97db-d954a20bb22a___JR_FrgE.S 2868.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\a157b760-a19d-4e6b-a319-29b63106de45___JR_FrgE.S 2751.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Black_rot\0c8432e0-0484-470c-a774-7cce596b9e64___JR_FrgE.S 2841.JPG,Apple___Black_rot,Black rot
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\be517ff5-5e63-4f6a-9f55-1522c9ec972b___FREC_Scab 3123.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___Apple_scab\f6144504-015b-426e-a967-0712cf7621e4___FREC_Scab 3420.JPG,Apple___Apple_scab,Apple scab
+Apple,datasets/PlantVillage/raw/color\Apple___healthy\a5121b4f-be3e-4911-9d15-2678a0ccf66d___RS_HL 7751.JPG,Apple___healthy,Healthy

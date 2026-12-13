@@ -1,0 +1,4 @@
+class,display_name,support,precision,recall,f1-score,specificity,TP,TN,FP,FN
+Potato___Early_blight,Early blight,17,1.0,0.9411764705882353,0.9696969696969697,1.0,16,33,0,1
+Potato___Late_blight,Late blight,17,0.9444444444444444,1.0,0.9714285714285714,0.9696969696969697,17,32,1,0
+Potato___healthy,Healthy,16,1.0,1.0,1.0,1.0,16,34,0,0

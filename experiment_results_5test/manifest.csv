@@ -1,0 +1,6 @@
+experiment_id,image_path,plant,actual_class,actual_disease
+1,datasets/PlantVillage/raw/color\Grape___healthy\e51ee2ab-a7f5-4558-83e3-7bf6d0364c63___Mt.N.V_HL 6064.JPG,Grape,Grape___healthy,Healthy
+2,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\0ac7f7a3-2748-4f58-ae8d-426cdc5113f4___FAM_B.Msls 4432.JPG,Grape,Grape___Esca,Esca
+3,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\f18ca6c7-365a-49a7-bea2-4b1928c1fedd___FAM_B.Msls 4470.JPG,Grape,Grape___Esca,Esca
+4,datasets/PlantVillage/raw/color\Grape___healthy\52bb5946-964f-4dce-a8b8-8c01bdd8737d___Mt.N.V_HL 6078.JPG,Grape,Grape___healthy,Healthy
+5,datasets/PlantVillage/raw/color\Grape___Esca_(Black_Measles)\29aa9647-37c9-4f10-8afd-1d06168d871c___FAM_B.Msls 4482.JPG,Grape,Grape___Esca,Esca

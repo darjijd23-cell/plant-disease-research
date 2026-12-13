@@ -1,0 +1,3 @@
+class,threshold,positive_images,negative_images,TP,TN,FP,FN,precision,recall,f1,specificity,accuracy
+Strawberry___Leaf_scorch,0.5,30,30,30,30,0,0,1.0,1.0,1.0,1.0,1.0
+Strawberry___healthy,0.5,30,30,30,30,0,0,1.0,1.0,1.0,1.0,1.0

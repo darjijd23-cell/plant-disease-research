@@ -1,0 +1,4 @@
+class,threshold,positive_images,negative_images,TP,TN,FP,FN,precision,recall,f1,specificity,accuracy
+Apple___Apple_scab,0.5,30,60,30,60,0,0,1.0,1.0,1.0,1.0,1.0
+Apple___Black_rot,0.5,30,60,29,60,0,1,1.0,0.9666666666666667,0.9830508474576272,1.0,0.9888888888888889
+Apple___Cedar_apple_rust,0.5,30,60,30,59,1,0,0.967741935483871,1.0,0.9836065573770492,0.9833333333333333,0.9888888888888889

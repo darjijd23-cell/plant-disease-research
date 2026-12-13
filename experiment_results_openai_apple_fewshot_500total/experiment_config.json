@@ -1,0 +1,16 @@
+{
+  "plant": "apple",
+  "model": "gpt-5.6-terra",
+  "protocol": "five labeled in-context reference images per class, one held-out query image per request; no weight fine-tuning",
+  "support_per_class": 5,
+  "support_images_total": 20,
+  "test_images_total": 166,
+  "test_images_by_class": {
+    "Apple___Apple_scab": 42,
+    "Apple___Black_rot": 42,
+    "Apple___Cedar_apple_rust": 41,
+    "Apple___healthy": 41
+  },
+  "seed": 42,
+  "planned_api_calls": 166
+}
